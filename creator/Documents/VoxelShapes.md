@@ -23,7 +23,10 @@ Voxel shapes combine one or more AABBs to define the boundaries of more complex 
 - A slab is a single 16×8×16 box, covering half of a block.
 - Stairs use _two_ boxes, one for the bottom half and one for the back step.
 
-In Minecraft: Bedrock Edition, voxel shapes are used for _face culling,_ determining which faces of adjacent blocks need to be rendered. When blocks are next to one another, the renderer uses voxel shapes to compute which faces (or parts of faces) are hidden by their neighbors. Hidden faces don't have to be rendered, improving performance.
+In Minecraft: Bedrock Edition, voxel shapes are used in two ways:
+
+- _Face culling_: Determines which faces of adjacent blocks need to be rendered. When blocks are next to one another, the renderer uses voxel shapes to compute which faces (or parts of faces) are hidden by their neighbors. Hidden faces don't have to be rendered, improving performance.
+- _Block collision_: Defines the area of a block that entities collide with. The `minecraft:collision_box` component can reference a voxel shape instead of listing boxes inline.
 
 > [!IMPORTANT]
 >
@@ -62,10 +65,10 @@ As with most Minecraft JSON files, we start with the `format_version`, then a ke
 
 Voxel shapes have constraints similar to [custom block geometries](./CustomBlockOversized.md):
 
-- Units are in pixels (1/16th of a block)
-- A standard block spans `0` to `16` on each axis
-- Boxes can extend from `-30` to `30` pixels
-- Boxes must have positive volume, and overlap the base 16×16×16 block region by at least 1 pixel
+- Units are in pixels (1/16th of a block).
+- A standard block spans `0` to `16` on each axis.
+- Boxes can extend from `-30` to `30` pixels.
+- Boxes must have positive volume and overlap the base 16×16×16 block region by at least 1 pixel.
 
 ### Voxel shape coordinates vs. geometry coordinates
 
@@ -121,10 +124,44 @@ Here's the voxel shape and the geometry for the previous example's bottom slab:
 
 Minecraft provides two built-in voxel shapes for reference:
 
-- `minecraft:empty`: an empty, non-occluding shape, used as the default
-- `minecraft:unit_cube`: a single 16×16×16 block
+- `minecraft:empty`: an empty shape. This is the default for culling. Using it for collision turns collision off.
+- `minecraft:unit_cube`: a single 16×16×16 block. This is the default for collision.
 
-### Referencing shapes in block JSON
+### How shapes are processed
+
+Like blocks, voxel shapes can be rotated, scaled, and translated by the [transformation component](../Reference/Content/BlockReference/Examples/BlockComponents/minecraftBlock_transformation.md).
+
+Custom voxel shapes are optimized, then deduplicated if they match an existing Vanilla or custom shape.
+
+:::image type="content" source="./Media/voxel-shapes/shape-optimization.png" alt-text="Image of two different representations of a stair stored internally as an optimized representation.":::
+
+The shape registry can store up to 4,500 unique custom shapes.
+
+> [!WARNING]
+>
+> If the 4,500 unique shape limit is reached, successive shapes will not be loaded:
+>
+> - The `culling_shape` property will be set to `minecraft:empty`.
+> - `minecraft:collision_box` components will be set to `minecraft:unit_cube`.
+
+## Collision
+
+The [`minecraft:collision_box`](../Reference/Content/BlockReference/Examples/BlockComponents/minecraftBlock_collision_box.md) component can also use a voxel shape identifier. If a voxel shape ID cannot be resolved, the default `minecraft:unit_cube` shape will be used for collision.
+
+```json
+"minecraft:collision_box": "custom:collision_shape"
+```
+
+Collision shapes have a range constraint of `[0,0,0]` to `[16,24,16]`. A voxel shape that extends beyond this range will be clamped and registered as a new shape with a content warning. This means that the same shape ID can be reused across components without making a variant specifically for collision.
+
+- If a given shape is entirely out of bounds, the component will use the default `minecraft:unit_cube` shape instead.
+- A clamped shape also counts as an additional shape for the 4,500 limit.
+
+> [!IMPORTANT]
+>
+> Using a voxel shape ID in the [`minecraft:collision_box`](../Reference/Content/BlockReference/Examples/BlockComponents/minecraftBlock_collision_box.md) component requires a format version of at least 1.26.70 and the Voxel Shapes experiment.
+
+## Culling
 
 The [`minecraft:geometry`](../Reference/Content/BlockReference/Examples/BlockComponents/minecraftBlock_geometry.md) component contains a `culling_shape` property, which applies a voxel shape to the block.
 
@@ -142,19 +179,7 @@ If `culling_shape` is omitted, the default `minecraft:empty` will be used.
 >
 > If you specify a full block with `minecraft:geometry.full_block`, then `minecraft:unit_cube` will automatically be selected as the `culling_shape`, and custom shapes will be ignored.
 
-Like blocks, voxel shapes can be rotated, scaled, and translated by the [transformation component](../Reference/Content/BlockReference/Examples/BlockComponents/minecraftBlock_transformation.md).
-
-Custom voxel shapes are optimized, then de-duplicated if they match an existing Vanilla or custom shape.
-
-:::image type="content" source="./Media/voxel-shapes/shape-optimization.png" alt-text="Image of two different representations of a stair stored internally as an optimized representation.":::
-
-The shape registry can store up to 4,500 unique custom shapes.
-
-> [!WARNING]
->
-> If the 4,500 unique shape limit is reached, successive shapes will not be loaded, and their `culling_shape` property will be set to `minecraft:empty`.
-
-## Culling rules
+### Culling rules
 
 For the renderer to optimize blocks within voxel shapes by calculating occlusion between shared faces, both of the blocks have to enable culling for the shared faces and be assigned voxel shapes. The basic culling logic works like this:
 
@@ -179,8 +204,8 @@ The six faces of a block have face slice boundaries based on one of their three 
 
 A block can skip out of voxel shape comparisons in one of two ways:
 
-- set `culling_shape` to `minecraft:empty` (which is the default)
-- provide a `condition`other than the default
+- set `culling_shape` to `minecraft:empty` (which is the default).
+- provide a `condition` other than the default.
 
 This is useful with block types such as foliage and glass, where adjacent blocks of the same type should cull one another, but blocks of different types should not. In this example, the `condition` and `culling_shape` are left at their defaults, so the foliage blocks will not be culled by the voxel shape comparison algorithm, and the `culling_layer` of `culling_layer:leaves` will be used.
 
@@ -200,27 +225,37 @@ This is useful with block types such as foliage and glass, where adjacent blocks
 
 - Match voxel shapes to block geometry where possible.
 - Use simpler shapes and fewer boxes.
-- When possible, use the buit-in `minecraft:unit_cube` and `minecraft:empty` shapes.
+- When possible, use the built-in `minecraft:unit_cube` and `minecraft:empty` shapes.
 - Test your shapes in rotated orientations.
 - Reuse voxel shapes when blocks have the same shape.
 
 ### Troubleshooting
 
+If a shape isn't working for culling or collision, start with these checks:
+
+- Make sure the shape file is in `behavior_pack/shapes/`.
+- Check the identifier spelling.
+- Check the content log for messages about missing shapes.
+- Make sure the shape still fits after any transformation is applied.
+
+#### Incorrect collision
+
+- Random offset can conflict with a collision shape if its range makes it go out of bounds.
+- Snowlogging in blocks is only allowed when there is no collision.
+
 #### Shape not culling
 
-- Ensure the shape file is in `behavior_pack/shapes/`
-- Check identifier spelling
-- Ensure both blocks define shapes or compatible layers
-- Confirm culling rules exist and are correct
+- Make sure that both blocks define shapes or compatible layers.
+- Confirm that culling rules exist and are correct.
 
 #### Incorrect culling
 
-- Shape mismatch with geometry
-- Transformation issues
-- Face slice not fully covered
-- Culling condition is incorrect or not met
+- The shape doesn't match the geometry.
+- The face slice is not fully covered.
+- The culling condition is incorrect or not met.
 
 ### Further reading
 
+- [Block Collision](../Reference/Content/BlockReference/Examples/BlockComponents/minecraftBlock_collision_box.md)
 - [Block Culling](../Reference/Content/BlockCullingReference/Examples/BlockCullingRules/block_culling.md)
 - [Custom Block Geometries](./CustomBlockOversized.md)
