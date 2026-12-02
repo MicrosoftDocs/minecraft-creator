@@ -19,13 +19,13 @@ monikerRange: "=minecraft-bedrock-experimental"
 ```json
 {
     "module_name": "@minecraft/server-editor",
-    "version": "0.1.0-beta.1.26.70-preview.26"
+    "version": "0.1.0-beta.1.27.0-preview.20"
 }
 ```
-This is version 0.x.x of this module, which is the latest as of version 1.26.70-beta.26 of Minecraft.
+This is version 0.x.x of this module, which is the latest as of version 1.27.0-beta.0 of Minecraft.
 
 ## Available Versions
-- `0.1.0-beta.1.26.70-preview.26`
+- `0.1.0-beta.1.27.0-preview.20`
 
 ## Enumerations
 - [ActionTypes](ActionTypes.md)
@@ -33,6 +33,7 @@ This is version 0.x.x of this module, which is the latest as of version 1.26.70-
 - [Axis](Axis.md)
 - [BlockMaskListType](BlockMaskListType.md)
 - [BlockPaletteItemType](BlockPaletteItemType.md)
+- [BlockTableDisplayMode](BlockTableDisplayMode.md)
 - [BlockTableOperationType](BlockTableOperationType.md)
 - [BlockUtilityExtrudeDirection](BlockUtilityExtrudeDirection.md)
 - [BlockUtilityFloodMatchCriteria](BlockUtilityFloodMatchCriteria.md)
@@ -100,6 +101,7 @@ This is version 0.x.x of this module, which is the latest as of version 1.26.70-
 - [SpeedSettingsProperty](SpeedSettingsProperty.md)
 - [SplineType](SplineType.md)
 - [StatusBarAlignment](StatusBarAlignment.md)
+- [StatusBarItemDisplayType](StatusBarItemDisplayType.md)
 - [StructureSource](StructureSource.md)
 - [SubPaneViewSortType](SubPaneViewSortType.md)
 - [TagContainerVariant](TagContainerVariant.md)

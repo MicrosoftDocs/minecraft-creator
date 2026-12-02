@@ -15,6 +15,7 @@ type BlockComponentTypeMap = {
   'climbable': BlockClimbablePropertiesComponent;
   'dynamic_properties': BlockDynamicPropertiesComponent;
   'entity_storage': BlockEntityStorageComponent;
+  'flammable': BlockFlammableComponent;
   'fluid_container': BlockFluidContainerComponent;
   'instrument_sound': BlockInstrumentComponent;
   'inventory': BlockInventoryComponent;
@@ -23,6 +24,7 @@ type BlockComponentTypeMap = {
   'minecraft:climbable': BlockClimbablePropertiesComponent;
   'minecraft:dynamic_properties': BlockDynamicPropertiesComponent;
   'minecraft:entity_storage': BlockEntityStorageComponent;
+  'minecraft:flammable': BlockFlammableComponent;
   'minecraft:fluid_container': BlockFluidContainerComponent;
   'minecraft:instrument_sound': BlockInstrumentComponent;
   'minecraft:inventory': BlockInventoryComponent;

@@ -16,7 +16,7 @@ An interface that is passed into [*@minecraft/server.PlayerSwingStartAfterEventS
 ### **heldItemOption**
 `heldItemOption?: HeldItemOption;`
 
-The held item option that the callback should be called for. If undefined, the callback will be called whether or not the player is holding an item in their hand.
+The held item option that the callback should be called for, based on the item in the swinging hand. If undefined, the callback will be called whether or not that hand is holding an item.
 
 Type: [*HeldItemOption*](HeldItemOption.md)
 

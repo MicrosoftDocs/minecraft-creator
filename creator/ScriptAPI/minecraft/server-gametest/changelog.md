@@ -10,7 +10,7 @@ description: Changelog of the `@minecraft/server-gametest` module
 # `@minecraft/server-gametest` Changelog
 
 ## Version Changes
-- [1.0.0-beta.1.26.70-preview.26](#100-beta12670-preview26)
+- [1.0.0-beta.1.27.0-preview.20](#100-beta1270-preview20)
 
-## 1.0.0-beta.1.26.70-preview.26
+## 1.0.0-beta.1.27.0-preview.20
 #### Added `@minecraft/server-gametest` Module

@@ -68,6 +68,36 @@ Notes:
   - This property can be read in early-execution mode.
 ::: moniker-end
 
+::: moniker range="=minecraft-bedrock-experimental"
+### **chunkLoad**
+`read-only chunkLoad: ChunkLoadAfterEventSignal;`
+
+Fires when a chunk on the server has both finished loading and begun ticking. This event is server-side only and does not indicate when clients load a chunk.
+
+Type: [*ChunkLoadAfterEventSignal*](ChunkLoadAfterEventSignal.md)
+
+> [!CAUTION]
+> This property is still in pre-release.  Its signature may change or it may be removed in future releases.
+
+Notes:
+  - This property can be read in early-execution mode.
+::: moniker-end
+
+::: moniker range="=minecraft-bedrock-experimental"
+### **chunkUnload**
+`read-only chunkUnload: ChunkUnloadAfterEventSignal;`
+
+Fires when a chunk on the server is no longer loaded and ticking. This event is server-side only and does not indicate when clients load a chunk.
+
+Type: [*ChunkUnloadAfterEventSignal*](ChunkUnloadAfterEventSignal.md)
+
+> [!CAUTION]
+> This property is still in pre-release.  Its signature may change or it may be removed in future releases.
+
+Notes:
+  - This property can be read in early-execution mode.
+::: moniker-end
+
 ### **dataDrivenEntityTrigger**
 `read-only dataDrivenEntityTrigger: DataDrivenEntityTriggerAfterEventSignal;`
 
@@ -632,7 +662,7 @@ Notes:
 ### **portalActivate**
 `read-only portalActivate: PortalActivateAfterEventSignal;`
 
-Fires after a portal is successfully activated, with an initiating player when known. Currently fires for Nether portals only, including activation by fire without a player. Does not fire merely for frame construction or for failed activation attempts.
+Fires after a portal has been successfully activated.
 
 Type: [*PortalActivateAfterEventSignal*](PortalActivateAfterEventSignal.md)
 

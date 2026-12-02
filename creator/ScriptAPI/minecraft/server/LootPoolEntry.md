@@ -14,6 +14,7 @@ description: Contents of the @minecraft/server.LootPoolEntry class.
 - [*LootItem*](LootItem.md)
 - [*LootTableEntry*](LootTableEntry.md)
 - [*LootTableReference*](LootTableReference.md)
+- [*LootAlternativesEntry*](LootAlternativesEntry.md)
 
 Represents one entry within Loot Table, which describes one possible drop when a loot drop occurs. Can contain an item, another loot table, a path to another loot table, or an empty drop.
 

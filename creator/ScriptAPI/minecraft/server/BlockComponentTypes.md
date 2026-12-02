@@ -18,6 +18,8 @@ The types of block components that are accessible via function Block.getComponen
 `DynamicProperties = "minecraft:dynamic_properties"`
 ### **EntityStorage**
 `EntityStorage = "minecraft:entity_storage"`
+### **Flammable**
+`Flammable = "minecraft:flammable"`
 ### **FluidContainer**
 `FluidContainer = "minecraft:fluid_container"`
 ### **Instrument**

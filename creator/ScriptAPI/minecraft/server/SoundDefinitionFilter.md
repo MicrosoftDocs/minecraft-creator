@@ -20,12 +20,36 @@ Artist names to match against the definition's music_info.artist. Comparison is 
 
 Type: *string*[]
 
+::: moniker range="=minecraft-bedrock-experimental"
+### **excludeNamespaces**
+`excludeNamespaces?: string[];`
+
+Namespaces to be excluded. If a sound definition has a namespace that is listed, it will be rejected by the filter. Excluded namespaces take priority over included namespaces.
+
+Type: *string*[]
+
+> [!CAUTION]
+> This property is still in pre-release.  Its signature may change or it may be removed in future releases.
+::: moniker-end
+
 ### **genres**
 `genres?: string[];`
 
 Genres to match against the definition's music_info.genres. Comparison is case-insensitive. When defined as a non-empty array, a definition passes only when at least one of its declared genres matches one of the supplied values. When undefined, no constraint on genres is applied.
 
 Type: *string*[]
+
+::: moniker range="=minecraft-bedrock-experimental"
+### **includeNamespaces**
+`includeNamespaces?: string[];`
+
+Namespaces to be included. If a sound definition has a namespace that is listed, it will be accepted by the filter. Excluded namespaces takes priority over included namespaces.
+
+Type: *string*[]
+
+> [!CAUTION]
+> This property is still in pre-release.  Its signature may change or it may be removed in future releases.
+::: moniker-end
 
 ### **maxDuration**
 `maxDuration?: number;`

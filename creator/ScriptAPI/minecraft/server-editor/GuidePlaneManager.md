@@ -21,6 +21,7 @@ Notes:
 
 ## Methods
 - [addPlane](#addplane)
+- [addTransientPlane](#addtransientplane)
 - [getPlane](#getplane)
 - [getPlanes](#getplanes)
 - [removePlane](#removeplane)
@@ -40,6 +41,21 @@ addPlane(origin: minecraftserver.Vector3, normal: minecraftserver.Vector3, visib
 - **visible**: *boolean*
 - **outlineColor**: [*@minecraft/server.RGBA*](../../../scriptapi/minecraft/server/RGBA.md)
 - **fillColor**: [*@minecraft/server.RGBA*](../../../scriptapi/minecraft/server/RGBA.md)
+
+**Returns** *string*
+  
+Notes:
+- This function can't be called in restricted-execution mode.
+- This function can throw errors.
+
+### **addTransientPlane**
+`
+addTransientPlane(origin: minecraftserver.Vector3, normal: minecraftserver.Vector3): string
+`
+
+#### **Parameters**
+- **origin**: [*@minecraft/server.Vector3*](../../../scriptapi/minecraft/server/Vector3.md)
+- **normal**: [*@minecraft/server.Vector3*](../../../scriptapi/minecraft/server/Vector3.md)
 
 **Returns** *string*
   

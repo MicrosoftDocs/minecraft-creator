@@ -16,6 +16,13 @@ Properties of block table item
 
 ## Properties
 
+### **displayMode**
+`displayMode?: BlockTableDisplayMode;`
+
+Table display mode enum value
+
+Type: *BlockTableDisplayMode*
+
 ### **entries**
 `entries?: Map<string, IBlockTableEntryInfo>;`
 
@@ -31,11 +38,11 @@ If true label text will be hidden. It will be visible by default.
 Type: *boolean*
 
 ### **onOperationClick**
-`onOperationClick?: (arg0: string, arg1: BlockTableOperationType) => void;`
+`onOperationClick?: (arg0: string, arg1: BlockTableOperationType, arg2: string) => void;`
 
 This callback is called when UI control operation is selected from the UI.
 
-Type: (arg0: *string*, arg1: *BlockTableOperationType*) => *void*
+Type: (arg0: *string*, arg1: *BlockTableOperationType*, arg2: *string*) => *void*
 
 ### **title**
 `title?: LocalizedString;`

@@ -30,6 +30,16 @@ The names for the items to exclude.
 
 Type: *string*[]
 
+::: moniker range="=minecraft-bedrock-experimental"
+### **excludeNamespaces**
+`excludeNamespaces?: string[];`
+
+Type: *string*[]
+
+> [!CAUTION]
+> This property is still in pre-release.  Its signature may change or it may be removed in future releases.
+::: moniker-end
+
 ### **excludeTags**
 `excludeTags?: string[];`
 
@@ -50,6 +60,16 @@ Type: *boolean*
 The item names to consider.
 
 Type: *string*[]
+
+::: moniker range="=minecraft-bedrock-experimental"
+### **includeNamespaces**
+`includeNamespaces?: string[];`
+
+Type: *string*[]
+
+> [!CAUTION]
+> This property is still in pre-release.  Its signature may change or it may be removed in future releases.
+::: moniker-end
 
 ### **includeTags**
 `includeTags?: string[];`

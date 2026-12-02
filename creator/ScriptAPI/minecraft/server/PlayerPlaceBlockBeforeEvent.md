@@ -41,6 +41,13 @@ Location relative to the bottom north-west corner of the block where the new blo
 
 Type: [*Vector3*](Vector3.md)
 
+### **handSlot**
+`read-only handSlot: HandSlot;`
+
+The hand slot used to place the block.
+
+Type: [*HandSlot*](HandSlot.md)
+
 ### **permutationToPlace**
 `read-only permutationToPlace: BlockPermutation;`
 

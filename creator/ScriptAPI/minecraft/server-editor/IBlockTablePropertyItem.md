@@ -18,6 +18,7 @@ A property item which supports Block Table properties
 - [addOrUpdateEntry](#addorupdateentry)
 - [deleteEntry](#deleteentry)
 - [getEntry](#getentry)
+- [setHighlightedBlock](#sethighlightedblock)
 - [setTitle](#settitle)
 - [updateEntries](#updateentries)
 
@@ -65,6 +66,20 @@ Read entry from the block table, by block name
   an entry in the block table.
 
 **Returns** *IBlockTableEntryInfo* | *undefined*
+
+### **setHighlightedBlock**
+`
+setHighlightedBlock(blockId?: string): void
+`
+
+Highlights the row for a block, or clears the highlight when undefined.
+
+#### **Parameters**
+- **blockId**?: *string*
+  
+  Block ID matching an entry key.
+
+**Returns** *void*
 
 ### **setTitle**
 `

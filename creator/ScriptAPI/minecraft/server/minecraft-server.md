@@ -20,10 +20,11 @@ Contains many types related to manipulating a Minecraft world, including entitie
     "version": "2.11.0"
 }
 ```
-This is version 2.x.x of this module, which is the latest as of version 1.26.70-beta.26 of Minecraft.
+This is version 2.x.x of this module, which is the latest as of version 1.27.0-beta.0 of Minecraft.
 
 ## Available Versions
-- `2.13.0-beta.1.26.70-preview.26`
+- `2.14.0-beta.1.27.0-preview.20`
+- `2.12.0-rc.1.27.0-preview.20`
 - `2.11.0`
 - `2.10.0`
 - `2.9.0`
@@ -96,6 +97,7 @@ The following API versions are from a major version that is documented here: [*@
 - [GameMode](GameMode.md)
 - [GameRule](GameRule.md)
 - [GraphicsMode](GraphicsMode.md)
+- [HandSlot](HandSlot.md)
 - [HeldItemOption](HeldItemOption.md)
 - [HudElement](HudElement.md)
 - [HudVisibility](HudVisibility.md)
@@ -105,6 +107,7 @@ The following API versions are from a major version that is documented here: [*@
 - [ItemComponentTypes](ItemComponentTypes.md)
 - [ItemFrameRotation](ItemFrameRotation.md)
 - [ItemLockMode](ItemLockMode.md)
+- [LavaFlammable](LavaFlammable.md)
 - [LiquidSettings](LiquidSettings.md)
 - [LiquidType](LiquidType.md)
 - [LocatorBarErrorReason](LocatorBarErrorReason.md)
@@ -122,6 +125,7 @@ The following API versions are from a major version that is documented here: [*@
 - [PlayerSplitScreenSlot](PlayerSplitScreenSlot.md)
 - [PlayerWaypointsMode](PlayerWaypointsMode.md)
 - [PoiBlockOccupancyFilter](PoiBlockOccupancyFilter.md)
+- [PortalType](PortalType.md)
 - [ScoreboardIdentityType](ScoreboardIdentityType.md)
 - [ScriptEventSource](ScriptEventSource.md)
 - [SignSide](SignSide.md)
@@ -190,6 +194,7 @@ The following API versions are from a major version that is documented here: [*@
 - [BlockEvent](BlockEvent.md)
 - [BlockExplodeAfterEvent](BlockExplodeAfterEvent.md)
 - [BlockExplodeAfterEventSignal](BlockExplodeAfterEventSignal.md)
+- [BlockFlammableComponent](BlockFlammableComponent.md)
 - [BlockFluidContainerComponent](BlockFluidContainerComponent.md)
 - [BlockInstrumentComponent](BlockInstrumentComponent.md)
 - [BlockInventoryComponent](BlockInventoryComponent.md)
@@ -221,6 +226,10 @@ The following API versions are from a major version that is documented here: [*@
 - [ChatSendAfterEventSignal](ChatSendAfterEventSignal.md)
 - [ChatSendBeforeEvent](ChatSendBeforeEvent.md)
 - [ChatSendBeforeEventSignal](ChatSendBeforeEventSignal.md)
+- [ChunkLoadAfterEvent](ChunkLoadAfterEvent.md)
+- [ChunkLoadAfterEventSignal](ChunkLoadAfterEventSignal.md)
+- [ChunkUnloadAfterEvent](ChunkUnloadAfterEvent.md)
+- [ChunkUnloadAfterEventSignal](ChunkUnloadAfterEventSignal.md)
 - [ClientSystemInfo](ClientSystemInfo.md)
 - [CommandResult](CommandResult.md)
 - [Component](Component.md)
@@ -444,6 +453,7 @@ The following API versions are from a major version that is documented here: [*@
 - [ListBlockVolume](ListBlockVolume.md)
 - [LocationWaypoint](LocationWaypoint.md)
 - [LocatorBar](LocatorBar.md)
+- [LootAlternativesEntry](LootAlternativesEntry.md)
 - [LootingEnchantFunction](LootingEnchantFunction.md)
 - [LootItem](LootItem.md)
 - [LootItemCondition](LootItemCondition.md)

@@ -16,6 +16,18 @@ Contains information regarding an event where a player places a block.
 
 ## Properties
 
+::: moniker range="=minecraft-bedrock-experimental"
+### **handSlot**
+`read-only handSlot: HandSlot;`
+
+The hand slot used to place the block.
+
+Type: [*HandSlot*](HandSlot.md)
+
+> [!CAUTION]
+> This property is still in pre-release.  Its signature may change or it may be removed in future releases.
+::: moniker-end
+
 ### **player**
 `read-only player: Player;`
 
