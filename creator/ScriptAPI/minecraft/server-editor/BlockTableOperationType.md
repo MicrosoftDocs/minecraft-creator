@@ -16,3 +16,5 @@ The possible operation types supported by BlockTable property item.
 `Deselect = deselect`
 ### **Replace**
 `Replace = replace`
+### **RevertReplacement**
+`RevertReplacement = resetReplacement`

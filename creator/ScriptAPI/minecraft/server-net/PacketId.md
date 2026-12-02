@@ -104,8 +104,12 @@ Represents the unique type of network packet.
 `ClientboundMusicPlaybackFailurePacket = "ClientboundMusicPlaybackFailurePacket"`
 ### **ClientboundOnlineMusicPlaybackResponsePacket**
 `ClientboundOnlineMusicPlaybackResponsePacket = "ClientboundOnlineMusicPlaybackResponsePacket"`
+### **ClientboundPackSettingsRemotePackCatalogPacket**
+`ClientboundPackSettingsRemotePackCatalogPacket = "ClientboundPackSettingsRemotePackCatalogPacket"`
 ### **ClientboundPlayAudioContentPacket**
 `ClientboundPlayAudioContentPacket = "ClientboundPlayAudioContentPacket"`
+### **ClientboundShiftCollectionsPacket**
+`ClientboundShiftCollectionsPacket = "ClientboundShiftCollectionsPacket"`
 ### **ClientboundStonecutterSetRecipePacket**
 `ClientboundStonecutterSetRecipePacket = "ClientboundStonecutterSetRecipePacket"`
 ### **ClientboundTextureShiftPacket**
@@ -236,8 +240,6 @@ Represents the unique type of network packet.
 `ModalFormRequestPacket = "ModalFormRequestPacket"`
 ### **ModalFormResponsePacket**
 `ModalFormResponsePacket = "ModalFormResponsePacket"`
-### **MotionPredictionHintsPacket**
-`MotionPredictionHintsPacket = "MotionPredictionHintsPacket"`
 ### **MoveActorAbsolutePacket**
 `MoveActorAbsolutePacket = "MoveActorAbsolutePacket"`
 ### **MoveActorDeltaPacket**

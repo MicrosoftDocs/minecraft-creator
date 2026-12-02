@@ -19,3 +19,8 @@ Block Table Entry info for block table property item
 The quantity number of the same block in the selection.
 
 Type: *number*
+
+### **replacementBlockId**
+`replacementBlockId?: string;`
+
+Type: *string*

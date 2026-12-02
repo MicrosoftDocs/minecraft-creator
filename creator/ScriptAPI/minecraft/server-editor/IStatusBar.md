@@ -12,33 +12,36 @@ description: Contents of the @minecraft/server-editor.IStatusBar class.
 Manager and container for IStatusBarItem objects
 
 ## Methods
-- [createItem](#createitem)
-- [removeItem](#removeitem)
+- [registerItem](#registeritem)
+- [unregisterItem](#unregisteritem)
 
-### **createItem**
+### **registerItem**
 `
-createItem(props: IStatusBarItemCreationParams): IStatusBarItem
-`
-
-Create a item in status bar
-
-#### **Parameters**
-- **props**: *IStatusBarItemCreationParams*
-  
-  Properties to create status bar item
-
-**Returns** *IStatusBarItem*
-
-### **removeItem**
-`
-removeItem(id: string): void
+registerItem(id: string, props: IStatusBarItemCreationParams): IStatusBarItem
 `
 
-Remove an existing status bar item
+Register a status bar item.
 
 #### **Parameters**
 - **id**: *string*
   
-  Status bar item identifier
+  Unique item identifier.
+- **props**: *IStatusBarItemCreationParams*
+  
+  Configuration for the item to create.
+
+**Returns** *IStatusBarItem*
+
+### **unregisterItem**
+`
+unregisterItem(id: string): void
+`
+
+Remove a status bar item from the collection.
+
+#### **Parameters**
+- **id**: *string*
+  
+  Unique item identifier.
 
 **Returns** *void*

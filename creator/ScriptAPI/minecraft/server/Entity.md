@@ -251,6 +251,12 @@ Type: *string*
 - [getEffects](#geteffects)
 - [getEntitiesFromViewDirection](#getentitiesfromviewdirection)
 - [getHeadLocation](#getheadlocation)
+::: moniker range="=minecraft-bedrock-experimental"
+- [getHitboxes](#gethitboxes)
+::: moniker-end
+::: moniker range="=minecraft-bedrock-experimental"
+- [getItemInHandSlot](#getiteminhandslot)
+::: moniker-end
 - [getProperty](#getproperty)
 - [getRotation](#getrotation)
 - [getTags](#gettags)
@@ -258,6 +264,9 @@ Type: *string*
 - [getViewDirection](#getviewdirection)
 - [hasComponent](#hascomponent)
 - [hasTag](#hastag)
+::: moniker range="=minecraft-bedrock-experimental"
+- [isHoldingItem](#isholdingitem)
+::: moniker-end
 - [kill](#kill)
 - [lookAt](#lookat)
 - [matches](#matches)
@@ -269,6 +278,9 @@ Type: *string*
 - [runCommand](#runcommand)
 - [setDynamicProperties](#setdynamicproperties)
 - [setDynamicProperty](#setdynamicproperty)
+::: moniker range="=minecraft-bedrock-experimental"
+- [setItemInHandSlot](#setiteminhandslot)
+::: moniker-end
 - [setOnFire](#setonfire)
 - [setProperty](#setproperty)
 - [setRotation](#setrotation)
@@ -645,9 +657,9 @@ function setOnFire(log: (message: string, status?: number) => void, targetLocati
 getAABB(): AABB
 `
 
-Gets the entity's collision bounds.
+Gets the entity's movement collision box in world coordinates. The [minecraft:collision_box](https://learn.microsoft.com/en-us/minecraft/creator/reference/content/entityreference/examples/entitycomponents/minecraftcomponent_collision_box) JSON component defines its base width and height.
 
-**Returns** [*AABB*](AABB.md) - An axis-aligned bounding box.
+**Returns** [*AABB*](AABB.md) - The current movement bounds, with a world-space center and half-size extents.
   
 Notes:
 - This function can throw errors.
@@ -844,6 +856,52 @@ Notes:
 - This function can throw errors.
   - Throws [*InvalidEntityError*](InvalidEntityError.md)
 
+::: moniker range="=minecraft-bedrock-experimental"
+### **getHitboxes**
+`
+getHitboxes(): AABB[]
+`
+
+Gets the entity's hitboxes in world coordinates for projectile hits and entity selection. These can differ from the movement bounds returned by [*@minecraft/server.Entity.getAABB*](../../../scriptapi/minecraft/server/Entity.md#getaabb). Uses built-in hitboxes if present. Otherwise, uses [minecraft:custom_hit_test](https://learn.microsoft.com/en-us/minecraft/creator/reference/content/entityreference/examples/entitycomponents/minecraftcomponent_custom_hit_test) boxes. If neither source has boxes, returns one box equal to [*@minecraft/server.Entity.getAABB*](../../../scriptapi/minecraft/server/Entity.md#getaabb).
+
+
+
+Excludes collision margins. Box order is not guaranteed. Boxes have no identifiers.
+
+**Returns** [*AABB*](AABB.md)[] - The current hit-detection boxes. Each extent is half the box size.
+
+> [!CAUTION]
+> This function is still in pre-release.  Its signature may change or it may be removed in future releases.
+  
+Notes:
+- This function can throw errors.
+  - Throws [*InvalidEntityError*](InvalidEntityError.md)
+::: moniker-end
+
+::: moniker range="=minecraft-bedrock-experimental"
+### **getItemInHandSlot**
+`
+getItemInHandSlot(handSlot: HandSlot): ItemStack | undefined
+`
+
+Gets a copy of the item stack in the specified hand slot. Changing the returned item stack does not change the entity's held item.
+
+#### **Parameters**
+- **handSlot**: [*HandSlot*](HandSlot.md)
+  
+  The hand slot to read.
+
+**Returns** [*ItemStack*](ItemStack.md) | *undefined* - The item stack in the hand slot, or undefined if the slot is empty.
+
+> [!CAUTION]
+> This function is still in pre-release.  Its signature may change or it may be removed in future releases.
+  
+Notes:
+- This function can't be called in restricted-execution mode.
+- This function can throw errors.
+  - Throws [*InvalidEntityError*](InvalidEntityError.md)
+::: moniker-end
+
 ### **getProperty**
 `
 getProperty(identifier: string): boolean | number | string | undefined
@@ -970,6 +1028,30 @@ Returns whether an entity has a particular tag.
 Notes:
 - This function can throw errors.
   - Throws [*InvalidEntityError*](InvalidEntityError.md)
+
+::: moniker range="=minecraft-bedrock-experimental"
+### **isHoldingItem**
+`
+isHoldingItem(predicate: (arg0: ItemStack) => boolean): boolean
+`
+
+Checks whether an item in either hand matches the supplied predicate. Non-empty hands are read and checked in mainhand then offhand order, stopping at the first match. The predicate receives a copy of each item; modifying that copy does not change the entity's held item. Changes made to the entity's offhand during the mainhand predicate are observed when the offhand is checked.
+
+#### **Parameters**
+- **predicate**: (arg0: [*ItemStack*](ItemStack.md)) => *boolean*
+  
+  A callback that receives an ItemStack and returns true if it matches. The callback is not called for empty hand slots.
+
+**Returns** *boolean* - True if a held item matches the predicate, otherwise false.
+
+> [!CAUTION]
+> This function is still in pre-release.  Its signature may change or it may be removed in future releases.
+  
+Notes:
+- This function can't be called in restricted-execution mode.
+- This function can throw errors.
+  - Throws *Error*, [*InvalidEntityError*](InvalidEntityError.md)
+::: moniker-end
 
 ### **kill**
 `
@@ -1191,6 +1273,31 @@ Sets a specified property to a value.
 Notes:
 - This function can throw errors.
   - Throws [*@minecraft/common.ArgumentOutOfBoundsError*](../../../scriptapi/minecraft/common/ArgumentOutOfBoundsError.md), [*InvalidEntityError*](InvalidEntityError.md)
+
+::: moniker range="=minecraft-bedrock-experimental"
+### **setItemInHandSlot**
+`
+setItemInHandSlot(handSlot: HandSlot, itemStack?: ItemStack): void
+`
+
+Replaces the item in the specified hand slot with a copy of the supplied item stack.
+
+#### **Parameters**
+- **handSlot**: [*HandSlot*](HandSlot.md)
+  
+  The hand slot to change.
+- **itemStack**?: [*ItemStack*](ItemStack.md) = `null`
+  
+  The item stack to place in the hand slot. If omitted or undefined, clears the slot.
+
+> [!CAUTION]
+> This function is still in pre-release.  Its signature may change or it may be removed in future releases.
+  
+Notes:
+- This function can't be called in restricted-execution mode.
+- This function can throw errors.
+  - Throws [*InvalidEntityError*](InvalidEntityError.md)
+::: moniker-end
 
 ### **setOnFire**
 `

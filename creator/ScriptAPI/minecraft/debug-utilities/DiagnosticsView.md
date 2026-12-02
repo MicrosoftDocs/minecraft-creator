@@ -19,7 +19,7 @@ Represents a registered diagnostics view that can receive stat data to display i
 pushStats(stats: DiagnosticsStat[]): void
 `
 
-Pushes a new set of stats to this diagnostics view to be displayed.
+Pushes a new set of stats to this diagnostics view to be displayed. For tables, each stat name is a row key: pushing the same name again replaces that row's values without removing other rows. Chart values are samples over time. Stats are scoped to this view and can be pushed at most once per tick.
 
 #### **Parameters**
 - **stats**: [*DiagnosticsStat*](DiagnosticsStat.md)[]
