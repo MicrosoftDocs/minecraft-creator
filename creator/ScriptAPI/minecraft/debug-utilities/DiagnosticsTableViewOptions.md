@@ -20,6 +20,13 @@ Optional label for the key column of the table.
 
 Type: *string*
 
+### **showSearchBox**
+`showSearchBox?: boolean;`
+
+Whether to show a search box that filters table rows by their key or displayed values using case-insensitive matching. Applies to both Table and MultiColumnTable views. Defaults to false.
+
+Type: *boolean*
+
 ### **tableType**
 `tableType: DiagnosticsTableDisplayType;`
 

@@ -42,6 +42,15 @@ Notes:
   - This property can throw errors when used.
     - Throws [*LocationInUnloadedChunkError*](LocationInUnloadedChunkError.md), [*LocationOutOfWorldBoundariesError*](LocationOutOfWorldBoundariesError.md)
 
+### **speedModifier**
+`read-only speedModifier: number;`
+
+Type: *number*
+
+Notes:
+  - This property can throw errors when used.
+    - Throws [*LocationInUnloadedChunkError*](LocationInUnloadedChunkError.md), [*LocationOutOfWorldBoundariesError*](LocationOutOfWorldBoundariesError.md)
+
 ## Constants
 
 ### **componentId**

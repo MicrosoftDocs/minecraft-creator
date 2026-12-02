@@ -20,6 +20,8 @@
       href: minecraft/debug-utilities/DiagnosticsErrorReason.md
     - name: DiagnosticsTableDisplayType
       href: minecraft/debug-utilities/DiagnosticsTableDisplayType.md
+    - name: ProfilerErrorReason
+      href: minecraft/debug-utilities/ProfilerErrorReason.md
     - name: DebugArrow
       href: minecraft/debug-utilities/DebugArrow.md
     - name: DebugBox
@@ -50,6 +52,8 @@
       href: minecraft/debug-utilities/DiagnosticsTab.md
     - name: DiagnosticsView
       href: minecraft/debug-utilities/DiagnosticsView.md
+    - name: ProfilerManager
+      href: minecraft/debug-utilities/ProfilerManager.md
     - name: DiagnosticsChartViewOptions
       href: minecraft/debug-utilities/DiagnosticsChartViewOptions.md
     - name: DiagnosticsStat
@@ -148,6 +152,8 @@
       href: minecraft/server/GameRule.md
     - name: GraphicsMode
       href: minecraft/server/GraphicsMode.md
+    - name: HandSlot
+      href: minecraft/server/HandSlot.md
     - name: HeldItemOption
       href: minecraft/server/HeldItemOption.md
     - name: HudElement
@@ -166,6 +172,8 @@
       href: minecraft/server/ItemFrameRotation.md
     - name: ItemLockMode
       href: minecraft/server/ItemLockMode.md
+    - name: LavaFlammable
+      href: minecraft/server/LavaFlammable.md
     - name: LiquidSettings
       href: minecraft/server/LiquidSettings.md
     - name: LiquidType
@@ -200,6 +208,8 @@
       href: minecraft/server/PlayerWaypointsMode.md
     - name: PoiBlockOccupancyFilter
       href: minecraft/server/PoiBlockOccupancyFilter.md
+    - name: PortalType
+      href: minecraft/server/PortalType.md
     - name: ScoreboardIdentityType
       href: minecraft/server/ScoreboardIdentityType.md
     - name: ScriptEventSource
@@ -310,6 +320,8 @@
       href: minecraft/server/BlockExplodeAfterEvent.md
     - name: BlockExplodeAfterEventSignal
       href: minecraft/server/BlockExplodeAfterEventSignal.md
+    - name: BlockFlammableComponent
+      href: minecraft/server/BlockFlammableComponent.md
     - name: BlockFluidContainerComponent
       href: minecraft/server/BlockFluidContainerComponent.md
     - name: BlockInstrumentComponent
@@ -372,6 +384,14 @@
       href: minecraft/server/ChatSendBeforeEvent.md
     - name: ChatSendBeforeEventSignal
       href: minecraft/server/ChatSendBeforeEventSignal.md
+    - name: ChunkLoadAfterEvent
+      href: minecraft/server/ChunkLoadAfterEvent.md
+    - name: ChunkLoadAfterEventSignal
+      href: minecraft/server/ChunkLoadAfterEventSignal.md
+    - name: ChunkUnloadAfterEvent
+      href: minecraft/server/ChunkUnloadAfterEvent.md
+    - name: ChunkUnloadAfterEventSignal
+      href: minecraft/server/ChunkUnloadAfterEventSignal.md
     - name: ClientSystemInfo
       href: minecraft/server/ClientSystemInfo.md
     - name: CommandResult
@@ -818,6 +838,8 @@
       href: minecraft/server/LocationWaypoint.md
     - name: LocatorBar
       href: minecraft/server/LocatorBar.md
+    - name: LootAlternativesEntry
+      href: minecraft/server/LootAlternativesEntry.md
     - name: LootingEnchantFunction
       href: minecraft/server/LootingEnchantFunction.md
     - name: LootItem
@@ -1502,6 +1524,8 @@
       href: minecraft/server-editor/BlockMaskListType.md
     - name: BlockPaletteItemType
       href: minecraft/server-editor/BlockPaletteItemType.md
+    - name: BlockTableDisplayMode
+      href: minecraft/server-editor/BlockTableDisplayMode.md
     - name: BlockTableOperationType
       href: minecraft/server-editor/BlockTableOperationType.md
     - name: BlockUtilityExtrudeDirection
@@ -1636,6 +1660,8 @@
       href: minecraft/server-editor/SplineType.md
     - name: StatusBarAlignment
       href: minecraft/server-editor/StatusBarAlignment.md
+    - name: StatusBarItemDisplayType
+      href: minecraft/server-editor/StatusBarItemDisplayType.md
     - name: StructureSource
       href: minecraft/server-editor/StructureSource.md
     - name: SubPaneViewSortType

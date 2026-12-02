@@ -13,37 +13,86 @@ Properties required to create a status bar item
 
 ## Properties
 
-### **alignment**
-`alignment?: StatusBarAlignment;`
+### **clipboardValue**
+`clipboardValue?: LocalizedString;`
 
-Alignment of item within status bar. If undefined, it will be left aligned.
+Value copied to the clipboard. If omitted, the display value is copied.
 
-Type: *StatusBarAlignment*
+Type: *LocalizedString*
 
-### **icon**
-`icon?: string;`
+### **description**
+`description?: LocalizedString;`
 
-Optional icon image resource of the item.
+Description shown when hovering over the item in Status Bar Options.
+
+Type: *LocalizedString*
+
+### **displayIcon**
+`displayIcon: string;`
+
+Icon resource displayed in the status bar.
 
 Type: *string*
 
-### **size**
-`size?: number;`
+### **displayType**
+`displayType: StatusBarItemDisplayType;`
 
-Size of the status bar item. If undefined, it will wrap text content.
+Fields shown for this item. Values can be combined as a bitmask.
+
+Type: *StatusBarItemDisplayType*
+
+### **enabled**
+`enabled?: boolean;`
+
+Initial enabled state. If not defined, defaults to true.
+
+Type: *boolean*
+
+### **fixedWidthEnabled**
+`fixedWidthEnabled?: boolean;`
+
+Whether the item uses a fixed width. If not defined, defaults to false.
+
+Type: *boolean*
+
+### **fixedWidthRatio**
+`fixedWidthRatio?: number;`
+
+Desired width as a fraction of the status bar. If not defined, defaults to 0.1 when enabled.
 
 Type: *number*
 
-### **text**
-`text?: LocalizedString;`
+### **label**
+`label: LocalizedString;`
 
-Default localized display text of the item. If undefined, it will be empty string.
+Text label for the item.
+
+Type: *LocalizedString*
+
+### **registryIcon**
+`registryIcon?: string;`
+
+Icon resource displayed in the status bar controls. Defaults to informationIcon.
+
+Type: *string*
+
+### **sortOrder**
+`sortOrder?: number;`
+
+Sort order for the item. If not defined, defaults to 0.
+
+Type: *number*
+
+### **value**
+`value: LocalizedString;`
+
+Display value for the item.
 
 Type: *LocalizedString*
 
 ### **visible**
 `visible?: boolean;`
 
-Default visibility of the item. If undefined, it will be true.
+Initial selection in the status bar controls. If not defined, defaults to true.
 
 Type: *boolean*

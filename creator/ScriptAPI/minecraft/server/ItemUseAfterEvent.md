@@ -16,6 +16,18 @@ Contains information related to an item being used on a block. This event fires 
 
 ## Properties
 
+::: moniker range="=minecraft-bedrock-experimental"
+### **handSlot**
+`read-only handSlot: HandSlot;`
+
+The hand slot used to use the item.
+
+Type: [*HandSlot*](HandSlot.md)
+
+> [!CAUTION]
+> This property is still in pre-release.  Its signature may change or it may be removed in future releases.
+::: moniker-end
+
 ### **itemStack**
 `itemStack: ItemStack;`
 

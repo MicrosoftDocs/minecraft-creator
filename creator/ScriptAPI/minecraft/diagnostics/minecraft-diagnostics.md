@@ -21,13 +21,13 @@ Contains diagnostics functionality for discovering and diagnosing issues with co
 ```json
 {
     "module_name": "@minecraft/diagnostics",
-    "version": "1.0.0-beta.1.26.70-preview.26"
+    "version": "1.0.0-beta.1.27.0-preview.20"
 }
 ```
-This is version 1.x.x of this module, which is the latest as of version 1.26.70-beta.26 of Minecraft.
+This is version 1.x.x of this module, which is the latest as of version 1.27.0-beta.0 of Minecraft.
 
 ## Available Versions
-- `1.0.0-beta.1.26.70-preview.26`
+- `1.0.0-beta.1.27.0-preview.20`
 
 ## Enumerations
 - [SentryEventLevel](SentryEventLevel.md)

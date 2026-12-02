@@ -19,48 +19,69 @@ Unique ID for the item.
 Type: *string*
 
 ## Methods
-- [getText](#gettext)
-- [hide](#hide)
-- [setText](#settext)
-- [show](#show)
+- [getValue](#getvalue)
+- [setClipboardValue](#setclipboardvalue)
+- [setDisplayIcon](#setdisplayicon)
+- [setEnabled](#setenabled)
+- [setValue](#setvalue)
 
-### **getText**
+### **getValue**
 `
-getText(): LocalizedString
+getValue(): LocalizedString
 `
 
-Returns display text of the item.
+Returns the current display value of the item.
 
 **Returns** *LocalizedString*
 
-### **hide**
+### **setClipboardValue**
 `
-hide(): void
-`
-
-Hide the Status Bar Item.
-
-**Returns** *void*
-
-### **setText**
-`
-setText(text: LocalizedString): void
+setClipboardValue(value: LocalizedString | undefined): void
 `
 
-Updates display text of the item.
+Updates the value copied to the clipboard. Set to undefined to copy the display value.
 
 #### **Parameters**
-- **text**: *LocalizedString*
+- **value**: *LocalizedString* | *undefined*
   
-  New display text
+  New clipboard value, or undefined to use the display value.
 
 **Returns** *void*
 
-### **show**
+### **setDisplayIcon**
 `
-show(): void
+setDisplayIcon(icon: string): void
 `
 
-Show the Status Bar Item.
+Updates the icon displayed in the status bar.
+
+#### **Parameters**
+- **icon**: *string*
+
+**Returns** *void*
+
+### **setEnabled**
+`
+setEnabled(enabled: boolean): void
+`
+
+Updates whether the item is displayed in the status bar.
+
+#### **Parameters**
+- **enabled**: *boolean*
+
+**Returns** *void*
+
+### **setValue**
+`
+setValue(value: LocalizedString): void
+`
+
+Updates the display value of the item.
+
+#### **Parameters**
+- **value**: *LocalizedString*
+  
+  New display value.
 
 **Returns** *void*

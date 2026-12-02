@@ -87,7 +87,7 @@ Notes:
 createView(statName: string, options?: DiagnosticsChartViewOptions | DiagnosticsTableViewOptions): DiagnosticsView
 `
 
-Creates a new DiagnosticsView. This view will not be added to the live diagnostics display automatically, please use DiagnosticsTab.addView to do so.
+Creates a new DiagnosticsView. This view will not be added to the live diagnostics display automatically, please use DiagnosticsTab.addView to do so. A tab can display multiple views, each receiving its own stats.
 
 #### **Parameters**
 - **statName**: *string*

@@ -13,7 +13,7 @@ monikerRange: "=minecraft-bedrock-experimental"
 > [!CAUTION]
 > This class is still in pre-release.  Its signature may change or it may be removed in future releases.
 
-Contains information about a successfully activated Nether portal, including its dimension, ignition location, and initiating player (when known).
+Contains information about a successfully activated portal, including its type, dimension, location, and initiating player (when known).
 
 ## Properties
 
@@ -27,13 +27,20 @@ Type: [*Dimension*](Dimension.md)
 ### **location**
 `read-only location: Vector3;`
 
-The coordinates of the ignition position used to activate the portal. This is not necessarily the center or corner of the portal.
+The coordinates of the position where the portal was activated.
 
 Type: [*Vector3*](Vector3.md)
 
 ### **player**
 `read-only player?: Player;`
 
-The player who directly activated the portal using an item, if known. Undefined for fire-based activation without a known initiating player, including dispenser-fired fire charges. Nearby players are not used for attribution.
+The player who directly activated the portal using an item, if known. Undefined without a known initiating player. Nearby players are not used for attribution.
 
 Type: [*Player*](Player.md)
+
+### **portalType**
+`read-only portalType: PortalType;`
+
+The type of portal that was activated.
+
+Type: [*PortalType*](PortalType.md)

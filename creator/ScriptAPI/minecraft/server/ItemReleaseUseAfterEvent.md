@@ -13,6 +13,18 @@ Contains information related to a chargeable item when the player has finished u
 
 ## Properties
 
+::: moniker range="=minecraft-bedrock-experimental"
+### **handSlot**
+`read-only handSlot?: HandSlot;`
+
+The hand slot in which the item was being used, or undefined if no item was being used.
+
+Type: [*HandSlot*](HandSlot.md)
+
+> [!CAUTION]
+> This property is still in pre-release.  Its signature may change or it may be removed in future releases.
+::: moniker-end
+
 ### **itemStack**
 `read-only itemStack?: ItemStack;`
 

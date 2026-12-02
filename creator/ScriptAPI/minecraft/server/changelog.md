@@ -10,7 +10,8 @@ description: Changelog of the `@minecraft/server` module
 # `@minecraft/server` Changelog
 
 ## Version Changes
-- [2.13.0-beta.1.26.70-preview.26](#2130-beta12670-preview26)
+- [2.14.0-beta.1.27.0-preview.20](#2140-beta1270-preview20)
+- [2.12.0-rc.1.27.0-preview.20](#2120-rc1270-preview20)
 - [2.11.0](#2110)
 - [2.10.0](#2100)
 - [2.9.0](#290)
@@ -44,7 +45,7 @@ description: Changelog of the `@minecraft/server` module
 - [1.1.0](#110)
 - [1.0.0](#100)
 
-## 2.13.0-beta.1.26.70-preview.26
+## 2.14.0-beta.1.27.0-preview.20
 #### Changed *[`AimAssistCategorySettings`](AimAssistCategorySettings.md)*
 - Changed function *[`setBlockPriorities`](AimAssistCategorySettings.md#setblockpriorities)*
   - Changed return type from *void* to *void*
@@ -85,27 +86,22 @@ description: Changelog of the `@minecraft/server` module
 #### Changed *[`Block`](Block.md)*
 - Added property *[`isSolid`](Block.md#issolid)*
 - Added function *[`canPlace`](Block.md#canplace)*
-- Added function *[`getAllScheduledNamedTicks`](Block.md#getallschedulednamedticks)*
 - Added function *[`getMapColor`](Block.md#getmapcolor)*
-- Added function *[`getScheduledNamedTickCount`](Block.md#getschedulednamedtickcount)*
-- Added function *[`hasScheduledNamedTick`](Block.md#hasschedulednamedtick)*
-- Added function *[`removeScheduledNamedTicks`](Block.md#removeschedulednamedticks)*
-- Added function *[`scheduleNamedTick`](Block.md#schedulenamedtick)*
 - Added function *[`trySetPermutation`](Block.md#trysetpermutation)*
 #### Added *[`BlockBoundingBoxUtils`](BlockBoundingBoxUtils.md)*
 #### Added *[`BlockClimbablePropertiesComponent`](BlockClimbablePropertiesComponent.md)*
-#### Added *[`BlockComponentNamedTickEvent`](BlockComponentNamedTickEvent.md)*
-#### Added *[`BlockComponentNeighborChangedAfterEvent`](BlockComponentNeighborChangedAfterEvent.md)*
+#### Changed *[`BlockComponentPlayerInteractEvent`](BlockComponentPlayerInteractEvent.md)*
+- Added property *[`handSlot`](BlockComponentPlayerInteractEvent.md#handslot)*
+#### Changed *[`BlockComponentPlayerPlaceBeforeEvent`](BlockComponentPlayerPlaceBeforeEvent.md)*
+- Added property *[`handSlot`](BlockComponentPlayerPlaceBeforeEvent.md#handslot)*
 #### Changed *[`BlockComponentRedstoneUpdateEvent`](BlockComponentRedstoneUpdateEvent.md)*
 - Added property *[`firstUpdate`](BlockComponentRedstoneUpdateEvent.md#firstupdate)*
 #### Added *[`BlockEntityStorageComponent`](BlockEntityStorageComponent.md)*
 #### Added *[`BlockEntityStorageInfo`](BlockEntityStorageInfo.md)*
+#### Added *[`BlockFlammableComponent`](BlockFlammableComponent.md)*
 #### Added *[`BlockItemFrameComponent`](BlockItemFrameComponent.md)*
 #### Changed *[`BlockLocationIterator`](BlockLocationIterator.md)*
 - Added function *[`isValid`](BlockLocationIterator.md#isvalid)*
-#### Added *[`BlockRecipeCraftingComponent`](BlockRecipeCraftingComponent.md)*
-#### Added *[`BlockRecipeProcessingComponent`](BlockRecipeProcessingComponent.md)*
-#### Added *[`BlockVibrationPropertiesComponent`](BlockVibrationPropertiesComponent.md)*
 #### Changed *[`BlockVolumeBase`](BlockVolumeBase.md)*
 - Added function *[`getBoundingBox`](BlockVolumeBase.md#getboundingbox)*
 #### Changed *[`Camera`](Camera.md)*
@@ -115,8 +111,11 @@ description: Changelog of the `@minecraft/server` module
 #### Added *[`ChatSendAfterEventSignal`](ChatSendAfterEventSignal.md)*
 #### Added *[`ChatSendBeforeEvent`](ChatSendBeforeEvent.md)*
 #### Added *[`ChatSendBeforeEventSignal`](ChatSendBeforeEventSignal.md)*
+#### Added *[`ChunkLoadAfterEvent`](ChunkLoadAfterEvent.md)*
+#### Added *[`ChunkLoadAfterEventSignal`](ChunkLoadAfterEventSignal.md)*
+#### Added *[`ChunkUnloadAfterEvent`](ChunkUnloadAfterEvent.md)*
+#### Added *[`ChunkUnloadAfterEventSignal`](ChunkUnloadAfterEventSignal.md)*
 #### Changed *[`Dimension`](Dimension.md)*
-- Added property *[`poiManager`](Dimension.md#poimanager)*
 - Added function *[`getGeneratedStructures`](Dimension.md#getgeneratedstructures)*
 - Added function *[`getWeather`](Dimension.md#getweather)*
 - Changed function *[`playSound`](Dimension.md#playsound)*
@@ -131,6 +130,10 @@ description: Changelog of the `@minecraft/server` module
 #### Changed *[`Entity`](Entity.md)*
 - Added property *[`isPassengerOfBlock`](Entity.md#ispassengerofblock)*
 - Added property *[`target`](Entity.md#target)*
+- Added function *[`getHitboxes`](Entity.md#gethitboxes)*
+- Added function *[`getItemInHandSlot`](Entity.md#getiteminhandslot)*
+- Added function *[`isHoldingItem`](Entity.md#isholdingitem)*
+- Added function *[`setItemInHandSlot`](Entity.md#setiteminhandslot)*
 - Added function *[`startPassengerOfBlock`](Entity.md#startpassengerofblock)*
 - Added function *[`stopPassengerOfBlock`](Entity.md#stoppassengerofblock)*
 #### Changed *[`EntityBreathableComponent`](EntityBreathableComponent.md)*
@@ -144,7 +147,22 @@ description: Changelog of the `@minecraft/server` module
 #### Changed *[`GameRules`](GameRules.md)*
 - Added property *[`playerWaypoints`](GameRules.md#playerwaypoints)*
 #### Added *[`ItemBlockEntityStorageComponent`](ItemBlockEntityStorageComponent.md)*
+#### Changed *[`ItemCompleteUseAfterEvent`](ItemCompleteUseAfterEvent.md)*
+- Added property *[`handSlot`](ItemCompleteUseAfterEvent.md#handslot)*
 #### Added *[`ItemComponentReleaseUseEvent`](ItemComponentReleaseUseEvent.md)*
+#### Changed *[`ItemComponentUseEvent`](ItemComponentUseEvent.md)*
+- Added property *[`handSlot`](ItemComponentUseEvent.md#handslot)*
+#### Changed *[`ItemComponentUseOnEvent`](ItemComponentUseOnEvent.md)*
+- Added property *[`handSlot`](ItemComponentUseOnEvent.md#handslot)*
+#### Changed *[`ItemReleaseUseAfterEvent`](ItemReleaseUseAfterEvent.md)*
+- Added property *[`handSlot`](ItemReleaseUseAfterEvent.md#handslot)*
+#### Changed *[`ItemStartUseAfterEvent`](ItemStartUseAfterEvent.md)*
+- Added property *[`handSlot`](ItemStartUseAfterEvent.md#handslot)*
+#### Changed *[`ItemStopUseAfterEvent`](ItemStopUseAfterEvent.md)*
+- Added property *[`handSlot`](ItemStopUseAfterEvent.md#handslot)*
+#### Changed *[`ItemUseAfterEvent`](ItemUseAfterEvent.md)*
+- Added property *[`handSlot`](ItemUseAfterEvent.md#handslot)*
+#### Added *[`LootAlternativesEntry`](LootAlternativesEntry.md)*
 #### Added *[`MessageReceiveAfterEvent`](MessageReceiveAfterEvent.md)*
 #### Added *[`PackSettingChangeAfterEvent`](PackSettingChangeAfterEvent.md)*
 #### Added *[`PackSettingChangeAfterEventSignal`](PackSettingChangeAfterEventSignal.md)*
@@ -163,22 +181,24 @@ description: Changelog of the `@minecraft/server` module
 - Added function *[`postClientMessage`](Player.md#postclientmessage)*
 - Added function *[`stopAllSounds`](Player.md#stopallsounds)*
 - Added function *[`stopSound`](Player.md#stopsound)*
-#### Added *[`PlayerCraftRecipeAfterEvent`](PlayerCraftRecipeAfterEvent.md)*
-#### Added *[`PlayerCraftRecipeAfterEventSignal`](PlayerCraftRecipeAfterEventSignal.md)*
-#### Added *[`PlayerCursorItemGrabAfterEvent`](PlayerCursorItemGrabAfterEvent.md)*
-#### Added *[`PlayerCursorItemGrabAfterEventSignal`](PlayerCursorItemGrabAfterEventSignal.md)*
-#### Added *[`PlayerCursorItemReleaseAfterEvent`](PlayerCursorItemReleaseAfterEvent.md)*
-#### Added *[`PlayerCursorItemReleaseAfterEventSignal`](PlayerCursorItemReleaseAfterEventSignal.md)*
 #### Changed *[`PlayerDimensionChangeAfterEvent`](PlayerDimensionChangeAfterEvent.md)*
 - Added property *[`source`](PlayerDimensionChangeAfterEvent.md#source)*
+#### Changed *[`PlayerInteractWithBlockAfterEvent`](PlayerInteractWithBlockAfterEvent.md)*
+- Added property *[`handSlot`](PlayerInteractWithBlockAfterEvent.md#handslot)*
+#### Changed *[`PlayerInteractWithBlockBeforeEvent`](PlayerInteractWithBlockBeforeEvent.md)*
+- Added property *[`handSlot`](PlayerInteractWithBlockBeforeEvent.md#handslot)*
+#### Changed *[`PlayerInteractWithEntityAfterEvent`](PlayerInteractWithEntityAfterEvent.md)*
+- Added property *[`handSlot`](PlayerInteractWithEntityAfterEvent.md#handslot)*
+#### Changed *[`PlayerInteractWithEntityBeforeEvent`](PlayerInteractWithEntityBeforeEvent.md)*
+- Added property *[`handSlot`](PlayerInteractWithEntityBeforeEvent.md#handslot)*
+#### Changed *[`PlayerPlaceBlockAfterEvent`](PlayerPlaceBlockAfterEvent.md)*
+- Added property *[`handSlot`](PlayerPlaceBlockAfterEvent.md#handslot)*
 #### Added *[`PlayerPlaceBlockBeforeEvent`](PlayerPlaceBlockBeforeEvent.md)*
 #### Added *[`PlayerPlaceBlockBeforeEventSignal`](PlayerPlaceBlockBeforeEventSignal.md)*
+#### Changed *[`PlayerSwingStartAfterEvent`](PlayerSwingStartAfterEvent.md)*
+- Added property *[`handSlot`](PlayerSwingStartAfterEvent.md#handslot)*
 #### Added *[`PlayerUseNameTagAfterEvent`](PlayerUseNameTagAfterEvent.md)*
 #### Added *[`PlayerUseNameTagAfterEventSignal`](PlayerUseNameTagAfterEventSignal.md)*
-#### Added *[`PoiBlockInstance`](PoiBlockInstance.md)*
-#### Added *[`PoiBlockManager`](PoiBlockManager.md)*
-#### Added *[`PoiBlockType`](PoiBlockType.md)*
-#### Added *[`PoiManager`](PoiManager.md)*
 #### Added *[`PortalActivateAfterEvent`](PortalActivateAfterEvent.md)*
 #### Added *[`PortalActivateAfterEventSignal`](PortalActivateAfterEventSignal.md)*
 #### Changed *[`Potions`](Potions.md)*
@@ -186,10 +206,6 @@ description: Changelog of the `@minecraft/server` module
   - Changed return type from [*ItemStack*](ItemStack.md) (throws exceptions) to *ItemStack* (throws exceptions)
   - Changed argument `potionEffectType` type from [*PotionEffectType*](PotionEffectType.md) | *string* to *PotionEffectType* | *T*
   - Changed argument `potionDeliveryType` type from [*PotionDeliveryType*](PotionDeliveryType.md) | *string* to *PotionDeliveryType* | *U*
-#### Changed *[`PrimitiveShape`](PrimitiveShape.md)*
-- Added property *[`defaultVisibleToAll`](PrimitiveShape.md#defaultvisibletoall)*
-- Added property *[`hiddenFrom`](PrimitiveShape.md#hiddenfrom)*
-#### Added *[`RecipeCraftingContext`](RecipeCraftingContext.md)*
 #### Added *[`ServerMessageAfterEventSignal`](ServerMessageAfterEventSignal.md)*
 #### Changed *[`SetBannerDetailsFunction`](SetBannerDetailsFunction.md)*
 - Added property *[`baseColor`](SetBannerDetailsFunction.md#basecolor)*
@@ -215,11 +231,10 @@ description: Changelog of the `@minecraft/server` module
   - Changed argument `trackId` type from *string* to [*SoundDefinition*](SoundDefinition.md) | *string*
 #### Changed *[`WorldAfterEvents`](WorldAfterEvents.md)*
 - Added property *[`chatSend`](WorldAfterEvents.md#chatsend)*
+- Added property *[`chunkLoad`](WorldAfterEvents.md#chunkload)*
+- Added property *[`chunkUnload`](WorldAfterEvents.md#chunkunload)*
 - Added property *[`messageReceive`](WorldAfterEvents.md#messagereceive)*
 - Added property *[`packSettingChange`](WorldAfterEvents.md#packsettingchange)*
-- Added property *[`playerCraftRecipe`](WorldAfterEvents.md#playercraftrecipe)*
-- Added property *[`playerCursorItemGrab`](WorldAfterEvents.md#playercursoritemgrab)*
-- Added property *[`playerCursorItemRelease`](WorldAfterEvents.md#playercursoritemrelease)*
 - Added property *[`playerUseNameTag`](WorldAfterEvents.md#playerusenametag)*
 - Added property *[`portalActivate`](WorldAfterEvents.md#portalactivate)*
 - Added property *[`virtualContainerClose`](WorldAfterEvents.md#virtualcontainerclose)*
@@ -230,10 +245,8 @@ description: Changelog of the `@minecraft/server` module
 #### Changed enum [`BlockComponentTypes`](BlockComponentTypes.md)
 - Added value `ClimbableProperties`
 - Added value `EntityStorage`
+- Added value `Flammable`
 - Added value `ItemFrame`
-- Added value `RecipeCrafting`
-- Added value `RecipeProcessing`
-- Added value `VibrationProperties`
 #### Changed enum [`CustomCommandErrorReason`](CustomCommandErrorReason.md)
 - Added value `UnexpectedEnumName`
 #### Changed enum [`EntityComponentTypes`](EntityComponentTypes.md)
@@ -242,18 +255,57 @@ description: Changelog of the `@minecraft/server` module
 - Added value `Body`
 #### Changed enum [`GameRule`](GameRule.md)
 - Added value `PlayerWaypoints`
-#### Changed enum [`InputMode`](InputMode.md)
-- Added value `GamepadAndMouse`
+#### Added enum [`HandSlot`](HandSlot.md)
 #### Changed enum [`ItemComponentTypes`](ItemComponentTypes.md)
 - Added value `BlockEntityStorage`
 #### Added enum [`ItemFrameRotation`](ItemFrameRotation.md)
+#### Added enum [`LavaFlammable`](LavaFlammable.md)
 #### Added enum [`PassengerOfBlockEmoteType`](PassengerOfBlockEmoteType.md)
 #### Added enum [`PlayerDimensionChangeSource`](PlayerDimensionChangeSource.md)
 #### Added enum [`PlayerWaypointsMode`](PlayerWaypointsMode.md)
-#### Added enum [`PoiBlockOccupancyFilter`](PoiBlockOccupancyFilter.md)
+#### Added enum [`PortalType`](PortalType.md)
 #### Added enum [`VirtualContainerCloseReason`](VirtualContainerCloseReason.md)
 #### Added enum [`VirtualContainerOpenErrorReason`](VirtualContainerOpenErrorReason.md)
 #### Added enum [`WatchdogTerminateReason`](WatchdogTerminateReason.md)
+## 2.12.0-rc.1.27.0-preview.20
+#### Changed *[`Block`](Block.md)*
+- Added function *[`getAllScheduledNamedTicks`](Block.md#getallschedulednamedticks)*
+- Added function *[`getScheduledNamedTickCount`](Block.md#getschedulednamedtickcount)*
+- Added function *[`hasScheduledNamedTick`](Block.md#hasschedulednamedtick)*
+- Added function *[`removeScheduledNamedTicks`](Block.md#removeschedulednamedticks)*
+- Added function *[`scheduleNamedTick`](Block.md#schedulenamedtick)*
+#### Added *[`BlockComponentNamedTickEvent`](BlockComponentNamedTickEvent.md)*
+#### Added *[`BlockComponentNeighborChangedAfterEvent`](BlockComponentNeighborChangedAfterEvent.md)*
+#### Added *[`BlockRecipeCraftingComponent`](BlockRecipeCraftingComponent.md)*
+#### Added *[`BlockRecipeProcessingComponent`](BlockRecipeProcessingComponent.md)*
+#### Added *[`BlockVibrationPropertiesComponent`](BlockVibrationPropertiesComponent.md)*
+#### Changed *[`Dimension`](Dimension.md)*
+- Added property *[`poiManager`](Dimension.md#poimanager)*
+#### Added *[`PlayerCraftRecipeAfterEvent`](PlayerCraftRecipeAfterEvent.md)*
+#### Added *[`PlayerCraftRecipeAfterEventSignal`](PlayerCraftRecipeAfterEventSignal.md)*
+#### Added *[`PlayerCursorItemGrabAfterEvent`](PlayerCursorItemGrabAfterEvent.md)*
+#### Added *[`PlayerCursorItemGrabAfterEventSignal`](PlayerCursorItemGrabAfterEventSignal.md)*
+#### Added *[`PlayerCursorItemReleaseAfterEvent`](PlayerCursorItemReleaseAfterEvent.md)*
+#### Added *[`PlayerCursorItemReleaseAfterEventSignal`](PlayerCursorItemReleaseAfterEventSignal.md)*
+#### Added *[`PoiBlockInstance`](PoiBlockInstance.md)*
+#### Added *[`PoiBlockManager`](PoiBlockManager.md)*
+#### Added *[`PoiBlockType`](PoiBlockType.md)*
+#### Added *[`PoiManager`](PoiManager.md)*
+#### Changed *[`PrimitiveShape`](PrimitiveShape.md)*
+- Added property *[`defaultVisibleToAll`](PrimitiveShape.md#defaultvisibletoall)*
+- Added property *[`hiddenFrom`](PrimitiveShape.md#hiddenfrom)*
+#### Added *[`RecipeCraftingContext`](RecipeCraftingContext.md)*
+#### Changed *[`WorldAfterEvents`](WorldAfterEvents.md)*
+- Added property *[`playerCraftRecipe`](WorldAfterEvents.md#playercraftrecipe)*
+- Added property *[`playerCursorItemGrab`](WorldAfterEvents.md#playercursoritemgrab)*
+- Added property *[`playerCursorItemRelease`](WorldAfterEvents.md#playercursoritemrelease)*
+#### Changed enum [`BlockComponentTypes`](BlockComponentTypes.md)
+- Added value `RecipeCrafting`
+- Added value `RecipeProcessing`
+- Added value `VibrationProperties`
+#### Changed enum [`InputMode`](InputMode.md)
+- Added value `GamepadAndMouse`
+#### Added enum [`PoiBlockOccupancyFilter`](PoiBlockOccupancyFilter.md)
 ## 2.11.0
 #### Changed *[`Dimension`](Dimension.md)*
 - Added function *[`spawnXp`](Dimension.md#spawnxp)*

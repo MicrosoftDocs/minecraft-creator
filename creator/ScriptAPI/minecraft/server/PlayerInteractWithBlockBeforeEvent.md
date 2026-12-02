@@ -41,6 +41,18 @@ Location relative to the bottom north-west corner of the block where the item is
 
 Type: [*Vector3*](Vector3.md)
 
+::: moniker range="=minecraft-bedrock-experimental"
+### **handSlot**
+`read-only handSlot: HandSlot;`
+
+The hand slot used to interact with the block.
+
+Type: [*HandSlot*](HandSlot.md)
+
+> [!CAUTION]
+> This property is still in pre-release.  Its signature may change or it may be removed in future releases.
+::: moniker-end
+
 ### **isFirstEvent**
 `read-only isFirstEvent: boolean;`
 

@@ -20,6 +20,30 @@ If this value is set, this event will only fire if the impacted block's type mat
 
 Type: *string*[]
 
+::: moniker range="=minecraft-bedrock-experimental"
+### **excludeNamespaces**
+`excludeNamespaces?: string[];`
+
+If this array is set, this event will not fire if the namespace of the impacted block is listed.
+
+Type: *string*[]
+
+> [!CAUTION]
+> This property is still in pre-release.  Its signature may change or it may be removed in future releases.
+::: moniker-end
+
+::: moniker range="=minecraft-bedrock-experimental"
+### **includeNamespaces**
+`includeNamespaces?: string[];`
+
+If this array is set, this event will only fire if the namespace of the impacted block is listed.
+
+Type: *string*[]
+
+> [!CAUTION]
+> This property is still in pre-release.  Its signature may change or it may be removed in future releases.
+::: moniker-end
+
 ### **permutations**
 `permutations?: BlockPermutation[];`
 

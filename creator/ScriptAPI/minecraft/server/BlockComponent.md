@@ -25,12 +25,13 @@ description: Contents of the @minecraft/server.BlockComponent class.
 - [*BlockInstrumentComponent*](BlockInstrumentComponent.md)
 - [*BlockPrecipitationInteractionsComponent*](BlockPrecipitationInteractionsComponent.md)
 - [*BlockRedstoneProducerComponent*](BlockRedstoneProducerComponent.md)
-- [*BlockClimbablePropertiesComponent*](BlockClimbablePropertiesComponent.md)
-- [*BlockEntityStorageComponent*](BlockEntityStorageComponent.md)
-- [*BlockItemFrameComponent*](BlockItemFrameComponent.md)
 - [*BlockRecipeCraftingComponent*](BlockRecipeCraftingComponent.md)
 - [*BlockRecipeProcessingComponent*](BlockRecipeProcessingComponent.md)
 - [*BlockVibrationPropertiesComponent*](BlockVibrationPropertiesComponent.md)
+- [*BlockClimbablePropertiesComponent*](BlockClimbablePropertiesComponent.md)
+- [*BlockEntityStorageComponent*](BlockEntityStorageComponent.md)
+- [*BlockFlammableComponent*](BlockFlammableComponent.md)
+- [*BlockItemFrameComponent*](BlockItemFrameComponent.md)
 
 Base type for components associated with blocks.
 
