@@ -4,7 +4,7 @@ ms.author: ropoer
 title: Minecraft Bedrock Editor Publish to Realms
 description: "An overview of Publishing to Realms in Minecraft Bedrock Editor"
 ms.service: minecraft-bedrock-edition
-ms.date: 10/14/2026
+ms.date: 11/18/2026
 ---
 
 # Publish to Realms
@@ -73,3 +73,7 @@ Publishing to Realms uploads your current project to a chosen Realm slot so you 
 - Use a spare slot for testing to avoid interrupting an active Realm.
 
 - If you’re using a Preview build, verify your Preview Realm is active before opening the Editor.
+
+## Editing a Realm-hosted project
+
+When you're editing a project hosted on Realms, use **View** > **Realms Hub** to open the Realms Hub. This command is specific to a Realm-hosted editing session. It isn't the **Publish to Realms** panel used to upload a local project.

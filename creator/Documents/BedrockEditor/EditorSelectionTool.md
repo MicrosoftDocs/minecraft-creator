@@ -4,7 +4,7 @@ ms.author: ropoer
 title: Minecraft Bedrock Editor Selection Tool
 description: "An overview of the Selection Tool in Minecraft Bedrock Editor"
 ms.service: minecraft-bedrock-edition
-ms.date: 10/14/2026
+ms.date: 11/18/2026
 ---
 
 # Selection Tool
@@ -207,9 +207,9 @@ Changes the selection to the enclosed interior blocks. This action changes only 
 
     3. Next, roll the mouse's scroll wheel back and forth to zoom in and out.
 
-    4. Next, hold Shift while your repeat step 3. See how the fixed distance pre-selection cube changes size and position?
+    4. Next, hold **Shift** while you repeat step 3. See how the fixed distance pre-selection cube changes size and position?
 
-    5. Click to make a selection where the pre-seletion cube is on the screen.
+    5. Click to make a selection where the pre-selection cube is on the screen.
 
     6. Click the Deselect button (or **Ctrl+D**) before moving on to the next practice.
 

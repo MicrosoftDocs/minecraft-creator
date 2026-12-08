@@ -330,7 +330,7 @@ Then, find the button and press it with a right click...
 
 ## Using the Bedrock Editor to create splines
 
-While you can define spline control points the way we did in this example, there's an alternative which can be easier, especially the more control points you have. The [Camera Tool](../BedrockEditor/EditorCameraTool.md) offers a GUI-based, interactive way to define the control points for splines. After you define the spline to make the moves you want, you can export the code from the Editor to use in your own add-on.
+While you can define spline control points the way we did in this example, there's an alternative which can be easier, especially the more control points you have. The [Cinematic Tool](../BedrockEditor/EditorCameraTool.md) offers a GUI-based, interactive way to define the control points for splines. After you define the spline to make the moves you want, you can export the code from the Editor to use in your own add-on.
 
 ## Attach the camera to an entity
 

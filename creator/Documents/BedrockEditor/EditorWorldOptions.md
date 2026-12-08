@@ -4,7 +4,7 @@ ms.author: brisch
 title: Minecraft Bedrock Editor World Options
 description: "An overview of the World Options in Minecraft Bedrock Editor"
 ms.service: minecraft-bedrock-edition
-ms.date: 10/14/2026
+ms.date: 11/18/2026
 ---
 
 # Editor World Options
@@ -27,14 +27,18 @@ Changes the active editing dimension. Go here to switch to the Nether or the End
 
 ## Test World
 
-Opens the Test World panel, where you can test your Editor project as a playable Minecraft world. While you are playing, you can press **Esc** and click **Return to Editor** at any time to end your test and resume editing your project. No changes you make while testing will be saved to your project.
+Opens the Test World panel, where you can test your Editor project as a playable Minecraft world. While you are playing, you can press **Esc** and click **Return to Editor** at any time to end your test and resume editing your project. Gameplay changes made while testing aren't saved to your project. Annotation comments are an exception: comments made during testing can persist when you return to Editor.
 
 > [!Note]
 > Test World is available when hosting a local single-player project. It isn't available while editing a project hosted on Realms or a Bedrock Dedicated Server.
 
 Run `/reload all` while testing to reload Test World content without requiring a separate vanilla client connection.
 
-![Test world settings window](Media/editor_test_settings.png)
+![Test Settings panel with Advanced Settings expanded and Keep Annotations enabled](Media/test-world-keep-annotations.png)
+
+- ### Keep Annotations
+
+    Enabled by default. Keeps annotations available while testing. See [Annotations](EditorAnnotations.md) for comment and collaboration workflows.
 
 - ### Game Mode
     
@@ -87,6 +91,10 @@ Opens **Time Settings**, where you can:
 Contains a toggle that reveals a bird's-eye view minimap that you can click to teleport to specific coordinates. Hover over the map to see user-friendly biome and block names.
 
 You can add markers to locations in your world, and they'll appear as colored flags in **Stored Locations**. Locations are stored separately for each dimension and shared with all clients in the project. In the Nether, the minimap scans below the bedrock ceiling so useful terrain is visible.
+
+## Annotations
+
+Select **World** > **Annotations** to open **Annotation Management** and organize shared text, drawings, and comments. Use the **Annotations** tool to place and edit them in the world. See [Annotations](EditorAnnotations.md).
 
 
 ## Weather

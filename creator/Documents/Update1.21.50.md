@@ -17,7 +17,7 @@ Minecraft Bedrock has been updated to 1.21.50 and there are a number of changes 
 Editor is now available on stable builds and is accessible via the Minecraft Launcher on Windows PC.
 
 Editor v0.8 added a number of new capabilities including:
-- Sculpting tools: [Flatten](./BedrockEditor/EditorFlattenTool.md), [Fill](./BedrockEditor/EditorFillTool.md), [Extrude](./BedrockEditor/EditorExtrudeTool.md), [Repeater](./BedrockEditor/EditorRepeaterTool.md)
+- Sculpting tools: [Flatten](./BedrockEditor/EditorTerrainTool.md#flatten-settings), [Fill](./BedrockEditor/EditorFillTool.md), [Extrude](./BedrockEditor/EditorExtrudeTool.md), [Repeater](./BedrockEditor/EditorRepeaterTool.md)
 - [Farm tool](./BedrockEditor/EditorFarmTool.md)
 - Compass & Fly Speed
 - Improved Block Picker
@@ -77,9 +77,9 @@ Another set of Creator APIs have been released out of beta and into stable (see:
     - [fillBlocks](../ScriptAPI/minecraft/server/Dimension.md#fillblocks)
 - **ItemUse Event API Improvements**
   - ItemUseOnBeforeEvent
-    - [isFirstEvent](../ScriptAPI/minecraft/server/ItemUseOnBeforeEvent.md#isfirstevent)
+    - [isFirstEvent](../PriorScriptAPI/minecraft/server-1xx/ItemUseOnAfterEvent.md#isfirstevent)
   - ItemUseOnAfterEvent
-    - [isFirstEvent](../ScriptAPI/minecraft/server/ItemUseOnAfterEvent.md#isfirstevent)
+    - [isFirstEvent](../PriorScriptAPI/minecraft/server-1xx/ItemUseOnAfterEvent.md#isfirstevent)
     
 ## What's Next
 

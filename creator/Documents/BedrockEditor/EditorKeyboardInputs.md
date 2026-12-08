@@ -4,7 +4,7 @@ ms.author: brisch
 title: Minecraft Bedrock Editor Hotkeys
 description: "An overview of the keyboard input shortcuts in Minecraft Bedrock Editor"
 ms.service: minecraft-bedrock-edition
-ms.date: 10/14/2026
+ms.date: 11/18/2026
 ---
 
 # Editor Hotkeys
@@ -73,6 +73,9 @@ Input Maps fall into one of two main groups &mdash; Core Tools and Modal Tools.
 | Go To Previous Navigation Position | Ctrl+[ | - |
 | Control Help | F1 | - |
 | Open Console | / | On |
+| Annotations | Ctrl+Shift+A | - |
+| Annotation Management | Ctrl+Alt+Shift+A | - |
+| Toggle Annotation Visibility | Ctrl+Alt+Shift+I | - |
 | Paste Preview| Ctrl+V | - |
 | Paste | Ctrl+Shift+V | - |
 | Select Hotbar 1 | 1 | On |
@@ -107,6 +110,25 @@ Input Maps fall into one of two main groups &mdash; Core Tools and Modal Tools.
 
 
 ## Modal Tools
+
+### Annotations
+
+| Action | Shortcut |
+| :--- | :--- |
+| **Place** mode | **Shift+P** |
+| **Edit** mode | **Shift+E** |
+| **Delete** mode | **Shift+X** |
+| **Text** type | **Shift+T** |
+| **Drawing** type | **Shift+D** |
+| **Comment** type | **Shift+C** |
+| Place at the cursor | **Enter** |
+| Delete the selected annotation in **Edit** mode | **Delete** |
+
+For placement, editing, and comment workflows, see [Annotations](EditorAnnotations.md).
+
+### Guide Planes
+
+Press **Ctrl+;** in the viewport to toggle guide visibility. Opening the panel has no default shortcut; use **View** > **Guide Planes** or the Action Bar. See [Guide Planes](EditorGuidePlanes.md).
 
 
 ### Selection
@@ -144,6 +166,59 @@ Input Maps fall into one of two main groups &mdash; Core Tools and Modal Tools.
 | Name | Shortcut | Exclusive |
 |:----|:----|:----|
 | Brush Tool | Ctrl+B | - |
+| Paint at Cursor | Enter | - |
+
+### Pencil
+
+| Action | Shortcut |
+| :--- | :--- |
+| Toggle Pencil/Brush | **Space Bar** |
+| Toggle **Draw Type** | **Shift+D** |
+| Toggle **Draw**/**Erase** | **Shift+E** |
+| Paint at the cursor | **Enter** |
+
+Tool-local shortcuts take precedence over viewport shortcuts when the active tool handles them. In **Pencil**, **Shift+E** toggles **Draw**/**Erase** rather than increasing movement speed. To change speed without switching tools, select **File** > **Settings** > **Control** and adjust **Move Speed Multiplier**.
+
+### Farm
+
+Press **Ctrl+P** to activate [Farm](EditorFarmTool.md).
+
+### Smart Fill
+
+Press **Ctrl+Shift+M** to activate [Smart Fill](EditorFillTool.md). **Ctrl+F** fills the current selection; it doesn't activate Smart Fill.
+
+### Repeater
+
+Press **Ctrl+R** to activate [Repeater](EditorRepeaterTool.md).
+
+### Ruler
+
+| Action | Shortcut |
+| :--- | :--- |
+| Activate Ruler | **Ctrl+Shift+R** |
+| Toggle X-axis lock | **Ctrl+Shift+X** |
+| Toggle Y-axis lock | **Ctrl+Shift+Y** |
+| Toggle Z-axis lock | **Ctrl+Shift+Z** |
+| Select or deselect all points | **Ctrl+A** |
+| Delete selected lines | **Delete** |
+
+The measurement and axis-lock commands apply while [Ruler](EditorRulerTool.md) is active.
+
+### Flood
+
+| Action | Shortcut |
+| :--- | :--- |
+| Activate Flood | **Ctrl+Shift+F** |
+| Raise water level | **Page Up** |
+| Lower water level | **Page Down** |
+| Apply flood | **Ctrl+F** |
+| Delete water level indicator | **Ctrl+D** |
+
+The water-level and apply commands are local to [Flood](EditorFlood.md). The activation key combination is also assigned to **Fly to Selection** in the viewport map; use the tool rail or Action Bar if you need an unambiguous way to open **Flood**.
+
+### Entity Inspector
+
+Press **Ctrl+Shift+I** to activate [Entity Inspector](EditorEntityInspector.md). While the tool is active, **Ctrl+D** clears its selection.
 
 ### Primitives
 
@@ -153,6 +228,21 @@ Input Maps fall into one of two main groups &mdash; Core Tools and Modal Tools.
 | Cancel Placement | Esc or Delete | - |
 | Nudge Forward/Back/Left/Right | Arrow keys | - |
 | Nudge Up/Down | PgUp/PgDn | - |
+
+### Layout Editor
+
+These shortcuts edit structures inside a layout, not placed world instances.
+
+| Action | Shortcut |
+| :--- | :--- |
+| Move selected structure one block along X or Z | **Arrow keys** |
+| Move selected structure up/down | **Page Up** / **Page Down** |
+| Rotate 90 degrees clockwise | **R** |
+| Mirror X / Z | **Ctrl+Shift+X** / **Ctrl+Shift+Z** |
+| Deselect | **Ctrl+D** |
+| Remove selected structure | **Delete** |
+
+See [Layouts](EditorLayouts.md#layout-editor-shortcuts) for the exact axis directions.
 
 
 ### Paste Preview
@@ -223,6 +313,9 @@ Input Maps fall into one of two main groups &mdash; Core Tools and Modal Tools.
 | Flatten: Both | Shift+F | - |
 | Flatten: Down | Shift+D | - |
 | Flatten: Up | Shift+U | - |
+| Elevation: Raise | Shift+R | - |
+| Elevation: Lower | Shift+L | - |
+| Apply Terrain Effect at Cursor | Enter | - |
 
 
 ### Extrude
@@ -250,6 +343,7 @@ Input Maps fall into one of two main groups &mdash; Core Tools and Modal Tools.
 | Summon Tool | Ctrl+Shift+S | - |
 | Clear Selection | Ctrl+D | - |
 | Delete Entity | Delete | On |
+| Rotate Entity (10-degree steps) | Shift+Mouse Wheel | On |
 | Move Selected Back | Down Arrow | On |
 | Move Selected Down | PgDn | On |
 | Move Selected Forward |Up Arrow  | On |

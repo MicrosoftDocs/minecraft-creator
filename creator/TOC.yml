@@ -568,6 +568,10 @@
               href: Documents/BedrockEditor/EditorRealms.md
             - name: World Options
               href: Documents/BedrockEditor/EditorWorldOptions.md
+            - name: Annotations
+              href: Documents/BedrockEditor/EditorAnnotations.md
+            - name: Guide Planes
+              href: Documents/BedrockEditor/EditorGuidePlanes.md
 
             - name: Tools
               items:
