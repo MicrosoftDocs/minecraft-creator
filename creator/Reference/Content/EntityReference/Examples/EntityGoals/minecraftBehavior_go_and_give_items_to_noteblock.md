@@ -15,17 +15,17 @@ The entity will attempt to toss the items from its inventory to a nearby recentl
 
 ## Entity Go And Give Items To Noteblock Behavior Properties
 
-|Name       |Default Value |Type |Description |Example Values |
-|:----------|:-------------|:----|:-----------|:------------- |
-| control_flags | [] | [Control Flags](#control-flags-choices) choices |  |  | 
-| listen_time | 30 | Integer number | Sets the time an entity should continue delivering items to a noteblock after hearing it. |  | 
-| on_item_throw | [] | Array of [Item Throw](#entity-actordefinitiontrigger) items | Event(s) to run when this mob throws items. | Allay: `[{"event":"pickup_item_delay","target":"self"}]` | 
-| priority | 0 | Integer number | As priority approaches 0, the priority is increased. The higher the priority, the sooner this behavior will be executed as a goal. | Allay: `3` | 
-| reach_block_distance | 3 | Decimal number | Sets the desired distance to be reached before throwing the items towards the block. |  | 
-| run_speed | 1 | Decimal number | Sets the entity's speed when running toward the block. | Allay: `8` | 
-| throw_force | 0.20000000298023224 | Decimal number | Sets the throw force. |  | 
-| throw_sound | charge | [Throw Sound](#throw-sound-choices) choices | Sound to play when this mob throws an item. | Allay: `"item_thrown"` | 
-| vertical_throw_mul | 1.5 | Decimal number | Sets the vertical throw multiplier that is applied on top of the throw force in the vertical direction. |  | 
+|Name       |Default Value |Type |Description |
+|:----------|:-------------|:----|:-----------|
+| control_flags | [] | [Control Flags](#control-flags-choices) choices |  | 
+| listen_time | 30 | Integer number | Sets the time an entity should continue delivering items to a noteblock after hearing it. | 
+| on_item_throw | [] | Array of [Item Throw](#entity-actordefinitiontrigger) items | Event(s) to run when this mob throws items. | 
+| priority | 0 | Integer number | As priority approaches 0, the priority is increased. The higher the priority, the sooner this behavior will be executed as a goal. | 
+| reach_block_distance | 3 | Decimal number | Sets the desired distance to be reached before throwing the items towards the block. | 
+| run_speed | 1 | Decimal number | Sets the entity's speed when running toward the block. | 
+| throw_force | 0.20000000298023224 | Decimal number | Sets the throw force. | 
+| throw_sound | charge | [Throw Sound](#throw-sound-choices) choices | Sound to play when this mob throws an item. | 
+| vertical_throw_mul | 1.5 | Decimal number | Sets the vertical throw multiplier that is applied on top of the throw force in the vertical direction. | 
 
 ### Control Flags choices
 
@@ -666,20 +666,3 @@ Filters allow data objects to specify test criteria which allows their use. Filt
 | wind_charge.burst | Wind charge.burst | |
 
 ## Samples
-
-#### [Allay](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json)
-
-
-```json
-"minecraft:behavior.go_and_give_items_to_noteblock": {
-  "on_item_throw": [
-    {
-      "event": "pickup_item_delay",
-      "target": "self"
-    }
-  ],
-  "priority": 3,
-  "run_speed": 8,
-  "throw_sound": "item_thrown"
-}
-```

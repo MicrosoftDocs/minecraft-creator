@@ -18,18 +18,9 @@ Defines the maximum range, in blocks, that a mob will pursue a target. This affe
 |Name       |Default Value |Type |Description |Example Values |
 |:----------|:-------------|:----|:-----------|:------------- |
 | max | *not set* | Integer number | Maximum follow distance in blocks. The entity will not pursue targets beyond this range. | Blaze: `48`, Elder Guardian: `16` | 
-| value | *not set* | Integer number | The default follow range in blocks. Entities will attempt to stay within this radius of their target. | Allay: `1024`, Blaze: `48`, Breeze: `32` | 
+| value | *not set* | Integer number | The default follow range in blocks. Entities will attempt to stay within this radius of their target. | Blaze: `48`, Breeze: `32`, Elder Guardian: `16` | 
 
 ## Samples
-
-#### [Allay](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json)
-
-
-```json
-"minecraft:follow_range": {
-  "value": 1024
-}
-```
 
 #### [Blaze](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/blaze.json)
 

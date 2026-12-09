@@ -19,7 +19,7 @@
   "generated_doNotEdit": {
     "id": "query.get_equipped_item_name",
     "title": "Get Equipped Item Name",
-    "description": "DEPRECATED (Use query.is_item_name_any instead if possible so names can be changed later without breaking content.) Returns the name of the Item in the specified hand slot, or '' if empty. Takes two optional parameters: The first to specify hand slot (0 or 'main_hand' for main hand, 1 or 'off_hand' for off-hand. Defaults to main hand). The second parameter allows selecting the currently equipped item over the rendered item in a first-person context. These will only be different during item swap animations where the previously held item is still rendered while animating out.",
+    "description": "DEPRECATED (Use query.is_item_name_any instead if possible so names can be changed later without breaking content.) Returns the name of the Item in the specified hand slot, or '' if empty. Takes two optional parameters: The first to specify hand slot (0, 'main_hand' or 'slot.weapon.mainhand' for main hand, 1, 'off_hand' or 'slot.weapon.offhand' for off hand. Defaults to main hand). The second parameter allows selecting the currently equipped item over the rendered item in a first-person context. These will only be different during item swap animations where the previously held item is still rendered while animating out.",
     "fields": []
   }
 }

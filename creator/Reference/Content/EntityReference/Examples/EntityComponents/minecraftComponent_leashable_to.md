@@ -25,7 +25,7 @@ Allows players to leash entities to this entity, retrieve entities already leash
 
 ## Samples
 
-#### [Allay](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json)
+#### [Boat](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/boat.json)
 
 
 ```json

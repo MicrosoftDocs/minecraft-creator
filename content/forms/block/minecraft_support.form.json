@@ -36,65 +36,10 @@
         "id": "shape",
         "title": "Shape",
         "description": "Required field. The type of support shape for this block. Currently, the options are: `fence` and `stair`.",
-        "dataType": "string",
-        "samples": {
-          "/vanilla/behavior_pack/blocks/black_concrete_stairs.block.json": [
-            {
-              "path": "/minecraft:block/components/minecraft:support/",
-              "content": "stair"
-            }
-          ],
-          "/vanilla/behavior_pack/blocks/black_wool_stairs.block.json": [
-            {
-              "path": "/minecraft:block/components/minecraft:support/",
-              "content": "stair"
-            }
-          ]
-        }
+        "dataType": "string"
       }
     ],
-    "samples": {
-      "/vanilla/behavior_pack/blocks/black_concrete_stairs.block.json": [
-        {
-          "path": "/minecraft:block/components/minecraft:support/",
-          "content": {
-            "shape": "stair"
-          }
-        }
-      ],
-      "/vanilla/behavior_pack/blocks/black_wool_stairs.block.json": [
-        {
-          "path": "/minecraft:block/components/minecraft:support/",
-          "content": {
-            "shape": "stair"
-          }
-        }
-      ],
-      "/vanilla/behavior_pack/blocks/blue_concrete_stairs.block.json": [
-        {
-          "path": "/minecraft:block/components/minecraft:support/",
-          "content": {
-            "shape": "stair"
-          }
-        }
-      ],
-      "/vanilla/behavior_pack/blocks/blue_wool_stairs.block.json": [
-        {
-          "path": "/minecraft:block/components/minecraft:support/",
-          "content": {
-            "shape": "stair"
-          }
-        }
-      ],
-      "/vanilla/behavior_pack/blocks/brown_concrete_stairs.block.json": [
-        {
-          "path": "/minecraft:block/components/minecraft:support/",
-          "content": {
-            "shape": "stair"
-          }
-        }
-      ]
-    }
+    "samples": {}
   },
   "generatedFromSchema_doNotEdit": {
     "id": "Support",

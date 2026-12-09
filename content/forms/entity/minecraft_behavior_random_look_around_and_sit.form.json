@@ -199,6 +199,32 @@
         "description": "The cooldown in seconds before the goal can be used again.",
         "dataType": "int",
         "defaultValue": 0
+      },
+      {
+        "id": "turn_speed_horizontal",
+        "title": "Turn Speed Horizontal",
+        "description": "The maximum speed, in degrees per second, at which the mob turns its head left or right (yaw) toward the random direction.",
+        "dataType": "float",
+        "defaultValue": 3600,
+        "validity": [
+          {
+            "comparison": "<=",
+            "value": 3600
+          }
+        ]
+      },
+      {
+        "id": "turn_speed_vertical",
+        "title": "Turn Speed Vertical",
+        "description": "The maximum speed, in degrees per second, at which the mob turns its head up or down (pitch) toward the random direction.",
+        "dataType": "float",
+        "defaultValue": 3600,
+        "validity": [
+          {
+            "comparison": "<=",
+            "value": 3600
+          }
+        ]
       }
     ],
     "dataVersion": "1.26.30",

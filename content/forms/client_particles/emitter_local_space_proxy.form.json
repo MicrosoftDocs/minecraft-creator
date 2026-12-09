@@ -36,7 +36,7 @@
         "defaultValue": false
       }
     ],
-    "dataVersion": "1.26.70"
+    "dataVersion": "1.27.0"
   },
   "description": "Controls whether particles inherit emitter position and rotation."
 }

@@ -48,10 +48,24 @@
   href: particle_appearance_billboard_flipbook_data_1.21.0.md
 - name: particle_appearance_tinting
   href: particle_appearance_tinting.md
+- name: particle_curve_bezier
+  href: particle_curve_bezier.md
 - name: particle_curve_bezier_chain
   href: particle_curve_bezier_chain.md
+- name: particle_curve_bezier_chain node
+  href: particle_curve_bezier_chain_node.md
 - name: particle_curve_bezier_chain node_proxy
   href: particle_curve_bezier_chain_node_proxy.md
+- name: particle_curve_catmull_rom
+  href: particle_curve_catmull_rom.md
+- name: particle_curve_chain_entry
+  href: particle_curve_chain_entry.md
+- name: particle_curve_legacy_bezier_nodes
+  href: particle_curve_legacy_bezier_nodes.md
+- name: particle_curve_legacy_catmull_rom_nodes
+  href: particle_curve_legacy_catmull_rom_nodes.md
+- name: particle_curve_legacy_linear_nodes
+  href: particle_curve_legacy_linear_nodes.md
 - name: particle_curve_linear
   href: particle_curve_linear.md
 - name: particle_document

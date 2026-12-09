@@ -25,13 +25,15 @@ Compels an entity to look at the target by rotating the head bone pose within a 
 
 |Name       |Default Value |Type |Description |Example Values |
 |:----------|:-------------|:----|:-----------|:------------- |
-| angle_of_view_horizontal | 360 | Integer number | The angle in degrees that the mob can see rotated on the Y-axis (left-right). Value must be <= 360. |  | 
-| angle_of_view_vertical | 360 | Integer number | The angle in degrees that the mob can see rotated on the X-axis (up-down). Value must be <= 360. |  | 
+| angle_of_view_horizontal | 360 | Integer number | The horizontal (left-right) angle of view, in degrees, within which the mob can see a target. Value must be <= 360. |  | 
+| angle_of_view_vertical | 360 | Integer number | The vertical (up-down) angle of view, in degrees, within which the mob can see a target. Value must be <= 360. |  | 
 | control_flags | [] | [Control Flags](#control-flags-choices) choices |  |  | 
-| look_distance | 8 | Decimal number | The distance in blocks from which the entity will look at the nearest entity. | Axe Turret: `12`, Bow Turret: `19`, Crossbow Turret: `15` | 
-| look_time | {"max":4,"min":2} | [Look Time](#legacy-floatrange) item | Time range to look at the nearest entity. | Axe Turret: `[1,5]` | 
+| look_distance | 8 | Decimal number | The maximum distance, in blocks, at which the mob will look at the nearest entity matching the filters. | Axe Turret: `12`, Bow Turret: `19`, Crossbow Turret: `15` | 
+| look_time | {"max":4,"min":2} | [Look Time](#legacy-floatrange) item | The range of time, in seconds, that the mob keeps looking at the nearest entity matching the filters. | Axe Turret: `[1,5]` | 
 | priority | 0 | Integer number | As priority approaches 0, the priority is increased. The higher the priority, the sooner this behavior will be executed as a goal. | Wither: `5`, Axe Turret: `2`, Bow Turret: `1` | 
-| probability | 0.019999999552965164 | Decimal number | The probability of looking at the target. A value of 1.00 is 100%. Value must be <= 1. | Axe Turret: `1` | 
+| probability | 0.019999999552965164 | Decimal number | The probability, from 0.0 to 1.0, that the mob starts looking at a target. A value of 1.0 is 100%. Value must be <= 1. | Axe Turret: `1` | 
+| turn_speed_horizontal | 200 | Decimal number | The maximum speed, in degrees per second, at which the mob turns its head left or right (yaw) toward the target. Value must be <= 3600. |  | 
+| turn_speed_vertical | 800 | Decimal number | The maximum speed, in degrees per second, at which the mob turns its head up or down (pitch) toward the target. Value must be <= 3600. |  | 
 
 ### Control Flags choices
 

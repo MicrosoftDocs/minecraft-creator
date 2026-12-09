@@ -361,7 +361,7 @@
   "generatedFromSchema_doNotEdit": {
     "id": "minecraft:behavior.summon_entity",
     "title": "Entity Summon Entity Behavior",
-    "description": "Allows the mob to attack the player by summoning other entities.",
+    "description": "Allows a mob to select and perform a weighted sequence of entity summons.",
     "fields": [
       {
         "id": "control_flags",
@@ -385,21 +385,42 @@
         "mustMatchChoices": true
       },
       {
+        "id": "look_at_target",
+        "title": "Look At Target",
+        "description": "If true, the goal controls the mob's look direction while summoning at a target. Disable this to allow another concurrent goal to control where the mob looks.",
+        "dataType": "boolean",
+        "defaultValue": true
+      },
+      {
         "id": "priority",
         "title": "Priority",
         "dataType": "int",
         "defaultValue": 0
       },
       {
+        "id": "require_target_to_continue",
+        "title": "Require Target To Continue",
+        "description": "If false, a summon sequence that has already started continues after the target is lost, using the target position captured when it started.",
+        "dataType": "boolean",
+        "defaultValue": true
+      },
+      {
+        "id": "require_target_to_start",
+        "title": "Require Target To Start",
+        "description": "If false, a summon can start without a target, using the summoner's position and facing direction in place of the target's; steps anchored on the target are anchored on the summoner instead. A target acquired during that sequence is ignored until the next one.",
+        "dataType": "boolean",
+        "defaultValue": true
+      },
+      {
         "id": "summon_choices",
         "title": "Summon Choices",
-        "description": "List of spells for the mob to use to summon entities. Each spell has the following parameters:",
+        "description": "Summon choices the summoner can select, filtered by target range, filters, and summon caps, then selected by weight.",
         "dataType": "objectArray",
         "defaultValue": [],
-        "subFormId": "entity/summonactorgoaldefinition_spelldata"
+        "subFormId": "entity/summonactorgoaldefinition_summonchoice"
       }
     ],
-    "dataVersion": "1.26.40",
+    "dataVersion": "1.27.0",
     "samples": {}
   }
 }

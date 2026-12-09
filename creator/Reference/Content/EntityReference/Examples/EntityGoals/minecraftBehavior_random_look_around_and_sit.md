@@ -29,6 +29,8 @@ Allows the mob to randomly sit and look around for a duration. Note: Must have a
 | priority | 0 | Integer number | As priority approaches 0, the priority is increased. The higher the priority, the sooner this behavior will be executed as a goal. | 
 | probability | 0.019999999552965164 | Decimal number | The probability of randomly looking around. | 
 | random_look_around_cooldown | 0 | Integer number | The cooldown in seconds before the goal can be used again. | 
+| turn_speed_horizontal | 3600 | Decimal number | The maximum speed, in degrees per second, at which the mob turns its head left or right (yaw) toward the random direction. Value must be <= 3600. | 
+| turn_speed_vertical | 3600 | Decimal number | The maximum speed, in degrees per second, at which the mob turns its head up or down (pitch) toward the random direction. Value must be <= 3600. | 
 
 ### Control Flags choices
 

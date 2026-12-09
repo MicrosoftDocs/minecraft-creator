@@ -46,13 +46,13 @@
         "defaultValue": "ambient",
         "dataType": "string",
         "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
+          "/vanilla/behavior_pack/entities/breeze.json": [
             {
               "path": "/minecraft:entity/components/minecraft:ambient_sound_interval/",
               "content": "ambient"
             }
           ],
-          "/vanilla/behavior_pack/entities/breeze.json": [
+          "/vanilla/behavior_pack/entities/chicken.json": [
             {
               "path": "/minecraft:entity/components/minecraft:ambient_sound_interval/",
               "content": "ambient"
@@ -84,21 +84,6 @@
           ]
         },
         "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
-            {
-              "path": "/minecraft:entity/components/minecraft:ambient_sound_interval/",
-              "content": [
-                {
-                  "condition": "query.is_using_item",
-                  "event_name": "ambient.tame"
-                },
-                {
-                  "condition": "!query.is_using_item",
-                  "event_name": "ambient"
-                }
-              ]
-            }
-          ],
           "/vanilla/behavior_pack/entities/breeze.json": [
             {
               "path": "/minecraft:entity/components/minecraft:ambient_sound_interval/",
@@ -106,6 +91,17 @@
                 {
                   "condition": "!query.is_on_ground",
                   "event_name": "ambient.in.air"
+                }
+              ]
+            }
+          ],
+          "/vanilla/behavior_pack/entities/chicken.json": [
+            {
+              "path": "/minecraft:entity/components/minecraft:ambient_sound_interval/",
+              "content": [
+                {
+                  "condition": "query.is_baby",
+                  "event_name": "ambient.baby"
                 }
               ]
             }
@@ -128,26 +124,6 @@
       }
     ],
     "samples": {
-      "/vanilla/behavior_pack/entities/allay.json": [
-        {
-          "path": "/minecraft:entity/components/minecraft:ambient_sound_interval/",
-          "content": {
-            "event_name": "ambient",
-            "event_names": [
-              {
-                "condition": "query.is_using_item",
-                "event_name": "ambient.tame"
-              },
-              {
-                "condition": "!query.is_using_item",
-                "event_name": "ambient"
-              }
-            ],
-            "range": 5,
-            "value": 5
-          }
-        }
-      ],
       "/vanilla/behavior_pack/entities/breeze.json": [
         {
           "path": "/minecraft:entity/components/minecraft:ambient_sound_interval/",
@@ -197,6 +173,22 @@
         }
       ],
       "/vanilla/behavior_pack/entities/drowned.json": [
+        {
+          "path": "/minecraft:entity/components/minecraft:ambient_sound_interval/",
+          "content": {
+            "event_name": "ambient",
+            "event_names": [
+              {
+                "condition": "query.head_is_in_water",
+                "event_name": "ambient.in.water"
+              }
+            ],
+            "range": 16,
+            "value": 8
+          }
+        }
+      ],
+      "/vanilla/behavior_pack/entities/elder_guardian.json": [
         {
           "path": "/minecraft:entity/components/minecraft:ambient_sound_interval/",
           "content": {

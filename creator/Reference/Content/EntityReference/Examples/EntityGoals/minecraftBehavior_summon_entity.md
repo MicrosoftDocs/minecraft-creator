@@ -10,7 +10,7 @@ ms.date: 02/11/2025
 
 # Entity Documentation - minecraft:behavior.summon_entity
 
-Allows the mob to attack the player by summoning other entities.
+Allows a mob to select and perform a weighted sequence of entity summons.
 
 > [!Note]
 > This item requires a format version of at least 1.21.50.
@@ -21,8 +21,16 @@ Allows the mob to attack the player by summoning other entities.
 |Name       |Default Value |Type |Description |
 |:----------|:-------------|:----|:-----------|
 | control_flags | [] | [Control Flags](#control-flags-choices) choices |  | 
+| look_at_target | true | Boolean true/false | If true, the goal controls the mob's look direction while summoning at a target. Disable this to allow another concurrent goal to control where the mob looks. | 
 | priority | 0 | Integer number | As priority approaches 0, the priority is increased. The higher the priority, the sooner this behavior will be executed as a goal. | 
-| summon_choices | [] | Array of [Summon Choices](#entity-summonactorgoaldefinition-spelldata) items | List of spells for the mob to use to summon entities. | 
+| require_target_to_continue | true | Boolean true/false | If false, a summon sequence that has already started continues after the target is lost, using the target position captured when it started. | 
+| require_target_to_start | true | Boolean true/false | If false, a summon can start without a target, using the summoner's position and facing direction in place of the target's; steps anchored on the target are anchored on the summoner instead. | 
+| summon_choices | [] | Array of [Summon Choices](#entity-summonactorgoaldefinition-summonchoice) items | List of spells for the mob to use to summon entities. | 
+
+### require_target_to_start
+
+If false, a summon can start without a target, using the summoner's position and facing direction in place of the target's; steps anchored on the target are anchored on the summoner instead. A target acquired during that sequence is ignored until the next one.
+
 
 ### Control Flags choices
 
@@ -32,30 +40,34 @@ Allows the mob to attack the player by summoning other entities.
 | look | Look | |
 | move | Move | |
 
-### Entity SummonActorGoalDefinition SpellData
+### Entity SummonActorGoalDefinition SummonChoice
 
-#### Entity SummonActorGoalDefinition SpellData Properties
+#### Entity SummonActorGoalDefinition SummonChoice Properties
 
 **JSON path:** `summon_choices`
 
 |Name       |Default Value |Type |Description |
 |:----------|:-------------|:----|:-----------|
-| cast_duration | -1 | Decimal number | Time in seconds the spell casting will take | 
-| cooldown_time | 0 | Decimal number | Time in seconds the mob has to wait before using the spell again | 
-| do_casting | true | Boolean true/false | If true, the mob will do the casting animations and render spell particles | 
-| filters (Filters) | {"AND":null,"NOT":null,"OR":null,"all":null,"all_of":null,"any":null,"any_of":null,"none_of":null} | [Filters](#filters) item | Filters allow data objects to specify test criteria which allows their use. | 
+| cast_duration | -1 | Decimal number | Duration in seconds of the summoner's casting state, during which the goal also takes control of its movement and look direction, and the casting animation plays if `do_casting` is true. | 
+| cooldown_time | 0 | Decimal number | Time in seconds to wait after this summon choice before the goal can run again. | 
+| do_casting | true | Boolean true/false | If true, the summoner plays the casting animation and emits casting particles while casting. | 
+| filters (Filters) | {"AND":null,"NOT":null,"OR":null,"all":null,"all_of":null,"any":null,"any_of":null,"none_of":null} | [Filters](#filters) item | Filters that must pass for this summon choice to be eligible. | 
 | filters (Alternate 1) | *not set* | Object |  | 
-| max_activation_range | 32 | Decimal number | Upper bound of the activation distance in blocks for this spell, must not be negative. | 
-| min_activation_range | 1 | Decimal number | Lower bound of the activation distance in blocks for this spell, must not be negative. | 
-| particle_color | [255, 255, 255, 255] | String | The color of the particles for this spell | 
+| max_activation_range | 32 | Decimal number | Maximum target distance in blocks at which this summon choice is eligible. Ignored when summoning without a target. | 
+| min_activation_range | 1 | Decimal number | Minimum target distance in blocks at which this summon choice is eligible. Ignored when summoning without a target. | 
+| particle_color | [255, 255, 255, 255] | String | Color of the casting particles emitted while casting. | 
 | particle_color (as Array of numbers) | *not set* | Array of numbers |  | 
-| sequence | [] | Array of [Sequence](#entity-summonactorgoaldefinition-spellstage) items | List of steps for the spell. Each step has the following parameters: | 
-| start_sound_event | undefined | [Start Sound Event](#sound-event-choices) choices | The sound event to play when using this spell | 
-| weight | 0 | Decimal number | The weight of this spell. Controls how likely the mob is to choose this spell when casting one | 
+| sequence | [] | Array of [Sequence](#entity-summonactorgoaldefinition-sequencestep) items | Ordered summon steps performed by this summon choice. | 
+| start_sound_event | undefined | [Start Sound Event](#sound-event-choices) choices | Sound event played when this summon choice starts. | 
+| weight | 1 | Integer number | Weight of this summon choice when one is picked at random among eligible summon choices. | 
 
-#### filters
+#### cast_duration
 
-Filters allow data objects to specify test criteria which allows their use. Filters can be defined by a single object of type (Filter Test), an array of tests, collection groups, or a combination of these objects.
+Duration in seconds of the summoner's casting state, during which the goal also takes control of its movement and look direction, and the casting animation plays if `do_casting` is true. The sequence runs concurrently. If negative, the duration is derived from the delays of the sequence.
+
+#### weight
+
+Weight of this summon choice when one is picked at random among eligible summon choices. Its chance of being picked is its weight divided by the total weight of the eligible summon choices. Must be a whole number from 1 to 10000000, and the weights of all summon choices must add up to at most 2147483647. Value must be >= 1. Value must be <= 10000000.
 
 
 #### Filters
@@ -72,26 +84,109 @@ Filters allow data objects to specify test criteria which allows their use. Filt
 | test | *not set* | String | The name of the test to apply. | 
 | value | *not set* | Object | The value being compared with the test. | 
 
-#### Entity SummonActorGoalDefinition SpellStage
+#### Entity SummonActorGoalDefinition SequenceStep
 
-##### Entity SummonActorGoalDefinition SpellStage Properties
+##### Entity SummonActorGoalDefinition SequenceStep Properties
 
 **JSON path:** `summon_choices > sequence`
 
 |Name       |Default Value |Type |Description |
 |:----------|:-------------|:----|:-----------|
-| base_delay | 0 | Decimal number | Amount of time in seconds to wait before this step starts | 
-| delay_per_summon | 0 | Decimal number | Amount of time in seconds before each entity is summoned in this step | 
-| entity_lifespan | -1 | Decimal number | Amount of time in seconds that the spawned entity will be alive for. A value of -1.0 means it will remain alive for as long as it can | 
-| entity_type |  | String | The entity type of the entities we will spawn in this step | 
-| num_entities_spawned | 1 | Integer number | Number of entities that will be spawned in this step | 
-| shape | line | [Shape](#shape-choices) choices | The base shape of this step. Valid values are circle and line | 
-| size | 1 | Decimal number | The base size of the entity | 
-| sound_event | undefined | [Sound Event](#sound-event-choices) choices | The sound event to play for this step | 
-| summon_cap | 0 | Integer number | Maximum number of summoned entities at any given time | 
-| summon_cap_radius | 0 | Decimal number |  | 
-| summon_event |  | String | Event to invoke on each summoned entity on spawn | 
-| target | self | [Target](#target-choices) choices | The target of the spell. This is where the spell will start (line will start here, circle will be centered here) | 
+| base_delay | 0 | Decimal number | Time in seconds to wait after the previous step completes before this step starts. | 
+| delay_per_summon | 0 | Decimal number | Time in seconds between entities summoned by this step. A value of 0 summons them together. | 
+| entity_lifespan | -1 | Decimal number | How long, in seconds, each summoned entity can live. Values less than or equal to 0 apply no lifetime limit. | 
+| entity_type |  | String | Entity type to summon in this step. | 
+| facing | default | [Facing](#facing-choices) choices | Direction each summoned entity faces once placed: toward or away from the center of the summoner or of the target, or straight up or down. | 
+| num_entities_spawned | 1 | Integer number | Number of entities to summon in this step. | 
+| on_step_start | {"event":"","filters":{"AND":null,"NOT":null,"OR":null,"all":null,"all_of":null,"any":null,"any_of":null,"none_of":null},"target":"self"} | [Step Start](#entity-actordefinitiontrigger) item | Event triggered on the summoner when this step summons its first entity. | 
+| random_offset | [0, 0] | Array of numbers | Maximum random [horizontal, vertical] offset in blocks applied independently to each spawn position before ground snapping. Value must be <= 16. | 
+| random_offset (Random Offset) | *not set* | [Random Offset (Random Offset)](#random-offset-random-offset) item |  | 
+| randomize_rotation | false | Boolean true/false | If true, the shape gets a new random orientation each time this step runs: a random rotation around the vertical axis for `circle` and `line`, and random rotations around each of the X, Y and Z axes for `sphere`. | 
+| shape | line | [Shape](#shape-choices) choices | Arrangement used to calculate spawn positions. `circle` and `line` operate in the X/Z plane; `sphere` distributes positions over a spherical surface whose radius is `size`. | 
+| shape_y_offset | 0 | Decimal number | Vertical offset in blocks applied to the shape, which otherwise starts at the position of the entity used as its origin. | 
+| size | 1 | Decimal number | Radius of the `circle` and `sphere` shapes, or length of the `line` shape, in blocks. | 
+| snap_to_ground_reach | *not set* | Integer number | Maximum number of blocks searched from each spawn position for the ground surface to place the entity on: downward from a position in the open, upward from a position inside the ground. | 
+| sound_event | undefined | [Sound Event](#sound-event-choices) choices | Sound event played when this step completes. The first step's sound event also plays when the summon choice starts. | 
+| spawn_particle | none | [Spawn Particle](#spawn-particle-choices) choices | Particle type emitted at the center of each successfully summoned entity. | 
+| summon_cap | 0 | Integer number | Number of entities of `entity_type` in the summon cap area, owned by the summoner or not, at which this summon choice can no longer be picked. | 
+| summon_cap_radius | 0 | Decimal number | Distance in blocks by which the area used to count entities against `summon_cap` extends beyond the summoner's collision box, in every direction. | 
+| summon_event |  | String | Event triggered on each summoned entity when it spawns. | 
+| target | self | [Target](#target-choices) choices | Entity used as the shape origin. A `circle` or `sphere` is centered on it; a `line` starts there and extends toward the other entity. Valid values are `self` and `target`. | 
+
+##### facing
+
+Direction each summoned entity faces once placed: toward or away from the center of the summoner or of the target, or straight up or down. Summoned projectiles are launched in that direction. With `default`, entities keep their default rotation and projectiles are not launched. `toward_target` and `away_from_target` require `require_target_to_start` and `require_target_to_continue` to be `true`.
+
+##### randomize_rotation
+
+If true, the shape gets a new random orientation each time this step runs: a random rotation around the vertical axis for `circle` and `line`, and random rotations around each of the X, Y and Z axes for `sphere`.
+
+##### snap_to_ground_reach
+
+Maximum number of blocks searched from each spawn position for the ground surface to place the entity on: downward from a position in the open, upward from a position inside the ground. Nothing is summoned if no surface is found. 0 disables snapping, but still skips positions inside the ground. If omitted, the search covers the heights between the summoner and its target. Required when the step uses `shape_y_offset` or the `sphere` shape. Value must be <= 64.
+
+##### summon_cap
+
+Number of entities of `entity_type` in the summon cap area, owned by the summoner or not, at which this summon choice can no longer be picked. Only checked when a summon choice is picked, so a summon can exceed it. A value of 0 disables the cap.
+
+
+### Facing choices
+
+|Value       |Title |Description |
+|:-----------|:-----|:-----------|
+| away_from_self | Away from self | |
+| away_from_target | Away from target | |
+| default | Default | |
+| down | Down | |
+| toward_self | Toward self | |
+| toward_target | Toward target | |
+| up | Up | |
+
+##### Entity ActorDefinitionTrigger
+Triggers an entity event when specified conditions are met. Events activate component groups that change entity behavior—transforming villagers into zombie villagers, switching mobs to aggressive mode, or triggering growth stages. Combine with filters to create conditional state machines that respond to gameplay.
+
+
+###### Entity ActorDefinitionTrigger Properties
+
+**JSON path:** `summon_choices > sequence > on_step_start`
+
+|Name       |Default Value |Type |Description |
+|:----------|:-------------|:----|:-----------|
+| event |  | String |  | 
+| filters (Filters) | {"AND":null,"NOT":null,"OR":null,"all":null,"all_of":null,"any":null,"any_of":null,"none_of":null} | [Filters](#filters) item | Filters allow data objects to specify test criteria which allows their use. | 
+| filters (Alternate 1) | *not set* | Object |  | 
+| target | self | [Target](#target-choices) choices |  | 
+
+###### filters
+
+Filters allow data objects to specify test criteria which allows their use. Filters can be defined by a single object of type (Filter Test), an array of tests, collection groups, or a combination of these objects.
+
+
+### Target choices
+
+|Value       |Title |Description |
+|:-----------|:-----|:-----------|
+| baby | Baby | |
+| block | Block | |
+| damager | Damager | |
+| holder | Holder | |
+| item | Item | |
+| other | Other | |
+| parent | Parent | |
+| player | Player | |
+| self | Self | |
+| target | Target | |
+
+##### Random Offset (Random Offset)
+
+###### Random Offset Properties
+
+**JSON path:** `summon_choices > sequence > random_offset`
+
+|Name       |Default Value |Type |Description |
+|:----------|:-------------|:----|:-----------|
+| x | 0 | Decimal number |  | 
+| y | 0 | Decimal number |  | 
 
 ### Shape choices
 
@@ -99,6 +194,7 @@ Filters allow data objects to specify test criteria which allows their use. Filt
 |:-----------|:-----|:-----------|
 | circle | Circle | |
 | line | Line | |
+| sphere | Sphere | |
 
 ### Sound Event choices
 
@@ -680,6 +776,109 @@ Filters allow data objects to specify test criteria which allows their use. Filt
 | water | Water | |
 | whine | Whine | |
 | wind_charge.burst | Wind charge.burst | |
+
+### Spawn Particle choices
+
+|Value       |Title |Description |
+|:-----------|:-----|:-----------|
+| balloongas | Balloongas | |
+| bleach | Bleach | |
+| blockforcefield | Blockforcefield | |
+| blueflame | Blueflame | |
+| breezewindexplosion | Breezewindexplosion | |
+| bubble | Bubble | |
+| bubblecolumndown | Bubblecolumndown | |
+| bubblecolumnup | Bubblecolumnup | |
+| bubblemanual | Bubblemanual | |
+| campfiresmoke | Campfiresmoke | |
+| campfiresmoketall | Campfiresmoketall | |
+| candleflame | Candleflame | |
+| carrotboost | Carrotboost | |
+| coloredflame | Coloredflame | |
+| conduit | Conduit | |
+| creakingcrumble | Creakingcrumble | |
+| crit | Crit | |
+| dragonbreath | Dragonbreath | |
+| dragonbreathfire | Dragonbreathfire | |
+| dragonbreathtrail | Dragonbreathtrail | |
+| dragondestroyblock | Dragondestroyblock | |
+| driphoney | Driphoney | |
+| driplava | Driplava | |
+| dripwater | Dripwater | |
+| dustplume | Dustplume | |
+| electricspark | Electricspark | |
+| enchantingtable | Enchantingtable | |
+| endrod | Endrod | |
+| evaporation | Evaporation | |
+| explode | Explode | |
+| eyeblossomclose | Eyeblossomclose | |
+| eyeblossomopen | Eyeblossomopen | |
+| fallingborderdust | Fallingborderdust | |
+| fallingdust | Fallingdust | |
+| fireworks | Fireworks | |
+| fireworksoverlay | Fireworksoverlay | |
+| fireworksstarter | Fireworksstarter | |
+| flame | Flame | |
+| food | Food | |
+| greenflame | Greenflame | |
+| heart | Heart | |
+| hugeexplosion | Hugeexplosion | |
+| iceballbreak | Iceballbreak | |
+| iconcrack | Iconcrack | |
+| ink | Ink | |
+| largeexplode | Largeexplode | |
+| largesmoke | Largesmoke | |
+| lava | Lava | |
+| mobappearance | Mobappearance | |
+| mobflame | Mobflame | |
+| mobspell | Mobspell | |
+| mobspellambient | Mobspellambient | |
+| mobspellinstantaneous | Mobspellinstantaneous | |
+| myceliumdust | Myceliumdust | |
+| none | None | |
+| note | Note | |
+| obsidiantear | Obsidiantear | |
+| orangepoplarleaves | Orangepoplarleaves | |
+| paleoakleaves | Paleoakleaves | |
+| pausemobgrowth | Pausemobgrowth | |
+| portal | Portal | |
+| portalreverse | Portalreverse | |
+| rainsplash | Rainsplash | |
+| reddust | Reddust | |
+| redpoplarleaves | Redpoplarleaves | |
+| resetmobgrowth | Resetmobgrowth | |
+| risingborderdust | Risingborderdust | |
+| sculksoul | Sculksoul | |
+| shriek | Shriek | |
+| shulkerbullet | Shulkerbullet | |
+| slime | Slime | |
+| smoke | Smoke | |
+| sneeze | Sneeze | |
+| snowballpoof | Snowballpoof | |
+| snowflake | Snowflake | |
+| sonicexplosion | Sonicexplosion | |
+| soul | Soul | |
+| sparkler | Sparkler | |
+| spit | Spit | |
+| stalactitedriplava | Stalactitedriplava | |
+| stalactitedripwater | Stalactitedripwater | |
+| sulfurcube | Sulfurcube | |
+| terrain | Terrain | |
+| totem | Totem | |
+| townaura | Townaura | |
+| trackingemitter | Trackingemitter | |
+| vaultconnection | Vaultconnection | |
+| villagerangry | Villagerangry | |
+| villagerhappy | Villagerhappy | |
+| watersplash | Watersplash | |
+| watersplashmanual | Watersplashmanual | |
+| waterwake | Waterwake | |
+| wax | Wax | |
+| whitesmoke | Whitesmoke | |
+| windexplosion | Windexplosion | |
+| witchspell | Witchspell | |
+| wolfarmorcrack | Wolfarmorcrack | |
+| yellowpoplarleaves | Yellowpoplarleaves | |
 
 ### Target choices
 

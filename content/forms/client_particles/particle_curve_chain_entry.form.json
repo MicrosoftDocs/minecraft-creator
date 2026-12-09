@@ -1,0 +1,27 @@
+{
+  "id": "particle_curve_chain_entry",
+  "fields": [],
+  "generatedFromSchema_doNotEdit": {
+    "id": "particle_curve_chain_entry",
+    "title": "Client Particles Particle Curve Chain Entry",
+    "fields": [
+      {
+        "id": "node",
+        "title": "Node",
+        "description": "Requires `value` or both `left_value`/`right_value`, and `slope` or both `left_slope`/`right_slope`; combined fields take precedence.",
+        "dataType": "object",
+        "technicalDescription": "Requires `value` or both `left_value`/`right_value`, and `slope` or both `left_slope`/`right_slope`.",
+        "subFormId": "client_particles/particle_curve_bezier_chain_node",
+        "isRequired": true
+      },
+      {
+        "id": "time",
+        "title": "Time",
+        "dataType": "string",
+        "technicalDescription": "Node times use numeric prefixes representable as finite floats.",
+        "isRequired": true
+      }
+    ],
+    "dataVersion": "1.27.0"
+  }
+}

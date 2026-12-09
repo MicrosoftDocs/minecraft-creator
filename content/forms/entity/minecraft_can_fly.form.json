@@ -19,12 +19,6 @@
     "description": "Marks the entity as being able to fly, the pathfinder won't be restricted to paths where a solid block is required underneath it.",
     "fields": [],
     "samples": {
-      "/vanilla/behavior_pack/entities/allay.json": [
-        {
-          "path": "/minecraft:entity/components/minecraft:can_fly/",
-          "content": {}
-        }
-      ],
       "/vanilla/behavior_pack/entities/bat.json": [
         {
           "path": "/minecraft:entity/components/minecraft:can_fly/",

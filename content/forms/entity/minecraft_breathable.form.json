@@ -350,36 +350,9 @@
             }
           ]
         }
-      },
-      {
-        "id": "suffocateTime",
-        "title": "SuffocateTime",
-        "dataType": "number"
-      },
-      {
-        "id": "totalSupply",
-        "title": "TotalSupply",
-        "dataType": "number",
-        "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
-            {
-              "path": "/minecraft:entity/components/minecraft:breathable/",
-              "content": 15
-            }
-          ]
-        }
       }
     ],
     "samples": {
-      "/vanilla/behavior_pack/entities/allay.json": [
-        {
-          "path": "/minecraft:entity/components/minecraft:breathable/",
-          "content": {
-            "suffocateTime": 0,
-            "totalSupply": 15
-          }
-        }
-      ],
       "/vanilla/behavior_pack/entities/bat.json": [
         {
           "path": "/minecraft:entity/components/minecraft:breathable/",
@@ -414,6 +387,15 @@
           "content": {
             "suffocate_time": 0,
             "total_supply": 15
+          }
+        }
+      ],
+      "/vanilla/behavior_pack/entities/chicken.json": [
+        {
+          "path": "/minecraft:entity/components/minecraft:breathable/",
+          "content": {
+            "total_supply": 15,
+            "suffocate_time": 0
           }
         }
       ]

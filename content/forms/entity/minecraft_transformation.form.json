@@ -2708,7 +2708,9 @@
           "/vanilla/behavior_pack/entities/pig.json": [
             {
               "path": "/minecraft:entity/component_groups/minecraft:pig_transform/minecraft:transformation/",
-              "content": 0.5
+              "content": {
+                "value": 0.5
+              }
             }
           ],
           "/vanilla/behavior_pack/entities/stray.json": [
@@ -2763,7 +2765,7 @@
           "/vanilla/behavior_pack/entities/pig.json": [
             {
               "path": "/minecraft:entity/component_groups/minecraft:pig_transform/minecraft:transformation/",
-              "content": "minecraft:pig_zombie"
+              "content": "minecraft:zombie_pigman"
             }
           ],
           "/vanilla/behavior_pack/entities/skeleton.json": [
@@ -5152,7 +5154,9 @@
           "/vanilla/behavior_pack/entities/pig.json": [
             {
               "path": "/minecraft:entity/component_groups/minecraft:pig_transform/minecraft:transformation/",
-              "content": "mob.pig.death"
+              "content": [
+                "mob.pig.death"
+              ]
             }
           ],
           "/vanilla/behavior_pack/entities/skeleton.json": [
@@ -5200,9 +5204,13 @@
         {
           "path": "/minecraft:entity/component_groups/minecraft:pig_transform/minecraft:transformation/",
           "content": {
-            "into": "minecraft:pig_zombie",
-            "transformation_sound": "mob.pig.death",
-            "delay": 0.5
+            "into": "minecraft:zombie_pigman",
+            "transformation_sound": [
+              "mob.pig.death"
+            ],
+            "delay": {
+              "value": 0.5
+            }
           }
         }
       ],

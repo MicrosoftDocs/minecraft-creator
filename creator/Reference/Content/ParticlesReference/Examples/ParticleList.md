@@ -36,8 +36,15 @@ ms.date: 02/11/2025
 | [particle_appearance_billboard flipbook_data](ParticleComponents/particle_appearance_billboard_flipbook_data.md)| Enables sprite sheet animation for particle billboards, cycling through frames over the particle's lifetime. |
 | [Particle Appearance Billboard Flipbook Data 1.21.0 Misc](ParticleComponents/particle_appearance_billboard_flipbook_data_1.21.0.md)| Particle Appearance Billboard Flipbook Data 1.21.0 Misc |
 | [particle_appearance_tinting](ParticleComponents/particle_appearance_tinting.md)| Applies color tinting to particle textures, from simple solid colors to complex gradients. |
+| [particle_curve_bezier](ParticleComponents/particle_curve_bezier.md)|  |
 | [particle_curve_bezier_chain](ParticleComponents/particle_curve_bezier_chain.md)| Creates smooth, organic animation curves using chained bezier segments. |
+| [particle_curve_bezier_chain node](ParticleComponents/particle_curve_bezier_chain_node.md)| Requires `value` or both `left_value`/`right_value`, and `slope` or both `left_slope`/`right_slope`; combined fields take precedence. |
 | [particle_curve_bezier_chain node_proxy](ParticleComponents/particle_curve_bezier_chain_node_proxy.md)| Defines a control point in a bezier chain curve, specifying position and slope at that point. |
+| [particle_curve_catmull_rom](ParticleComponents/particle_curve_catmull_rom.md)|  |
+| [particle_curve_chain_entry](ParticleComponents/particle_curve_chain_entry.md)|  |
+| [particle_curve_legacy_bezier_nodes](ParticleComponents/particle_curve_legacy_bezier_nodes.md)|  |
+| [particle_curve_legacy_catmull_rom_nodes](ParticleComponents/particle_curve_legacy_catmull_rom_nodes.md)|  |
+| [particle_curve_legacy_linear_nodes](ParticleComponents/particle_curve_legacy_linear_nodes.md)|  |
 | [particle_curve_linear](ParticleComponents/particle_curve_linear.md)| Creates animation curves using linear interpolation between keyframe values. |
 | [particle_document](ParticleComponents/particle_document.md)| A resource pack particle effect definition document for Minecraft Bedrock Edition. |
 | [particle_effect](ParticleComponents/particle_effect.md)| Defines a particle effect that can be spawned by entities, blocks, or scripts. |

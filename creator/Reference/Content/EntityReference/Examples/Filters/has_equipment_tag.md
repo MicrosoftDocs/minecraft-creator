@@ -35,6 +35,7 @@ Tests for the presence of an item with the named tag in the designated slot of t
 | feet | Feet | |
 | hand | Hand | |
 | head | Head | |
+| interaction_hand | Interaction Hand | |
 | inventory | Inventory | |
 | leg | Leg | |
 | main_hand | Main Hand | |

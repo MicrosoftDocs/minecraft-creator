@@ -45,12 +45,6 @@
       }
     ],
     "samples": {
-      "/vanilla/behavior_pack/entities/allay.json": [
-        {
-          "path": "/minecraft:entity/components/minecraft:leashable_to/",
-          "content": {}
-        }
-      ],
       "/vanilla/behavior_pack/entities/boat.json": [
         {
           "path": "/minecraft:entity/components/minecraft:leashable_to/",
@@ -75,6 +69,14 @@
         {
           "path": "/minecraft:entity/component_groups/minecraft:cow_adult/minecraft:leashable_to/",
           "content": {}
+        }
+      ],
+      "/vanilla/behavior_pack/entities/frog.json": [
+        {
+          "path": "/minecraft:entity/components/minecraft:leashable_to/",
+          "content": {
+            "unleash_on_removal": false
+          }
         }
       ]
     }

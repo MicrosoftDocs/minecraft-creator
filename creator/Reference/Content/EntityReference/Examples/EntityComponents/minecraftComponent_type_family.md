@@ -17,7 +17,7 @@ Defines the family categories this entity belongs to. Type families are used by 
 
 |Name       |Default Value |Type |Description |Example Values |
 |:----------|:-------------|:----|:-----------|:------------- |
-| family | *not set* | [Family](#family-choices) choices | A set of tags that describe the categories of this entity. | Allay: `["allay","mob"]`, Armor Stand: `["armor_stand","inanimate","mob"]`, Arrow: `["projectile","arrow"]` | 
+| family | *not set* | [Family](#family-choices) choices | A set of tags that describe the categories of this entity. | Armor Stand: `["armor_stand","inanimate","mob"]`, Arrow: `["projectile","arrow"]`, Bat: `["bat","mob"]` | 
 
 ### family
 
@@ -41,18 +41,6 @@ A set of tags that describe the categories of this entity. In addition to typica
 | player | Player | |
 
 ## Samples
-
-#### [Allay](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json)
-
-
-```json
-"minecraft:type_family": {
-  "family": [
-    "allay",
-    "mob"
-  ]
-}
-```
 
 #### [Armor Stand](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/armor_stand.json)
 
@@ -100,6 +88,18 @@ A set of tags that describe the categories of this entity. In addition to typica
     "blaze",
     "monster",
     "mob"
+  ]
+}
+```
+
+#### [Boat](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/boat.json)
+
+
+```json
+"minecraft:type_family": {
+  "family": [
+    "boat",
+    "inanimate"
   ]
 }
 ```

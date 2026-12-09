@@ -78,6 +78,7 @@ ms.date: 02/11/2025
 | [is_missing_health](Filters/is_missing_health.md)| Tests if the subject is not at full health. |
 | [is_moving](Filters/is_moving.md)| Returns true if the subject entity is moving. |
 | [is_navigating](Filters/is_navigating.md)| Tests if the subject is currently pathfinding. |
+| [is_owned_by_self](Filters/is_owned_by_self.md)| Returns true if the subject entity is owned by the calling entity. |
 | [is_owner](Filters/is_owner.md)| Returns true if the subject entity is the owner of the calling entity. |
 | [is_panicking](Filters/is_panicking.md)| Tests if the subject is panicking. |
 | [is_persistent](Filters/is_persistent.md)| Tests if the subject's persistence matches the bool value passed in. |

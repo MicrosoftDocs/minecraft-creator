@@ -29,7 +29,7 @@ This entity can be ridden.
 | pull_in_entities | false | Boolean true/false | If true, this entity will pull entities matching the specified "family_types" into any available seats. | Minecart: `true` | 
 | rider_can_interact | false | Boolean true/false | If true, this entity will be picked when looked at by the rider. |  | 
 | seat_count | 1 | Integer number | The number of entities that can ride this entity at the same time. | Chicken: `1` | 
-| seats (Entity SeatDescription) | [] | Array of [Seats](#entity-seatdescription) items | The list of positions and number of riders for each position for entities riding this entity. | Chicken: `{"position":[0,0.48,0]}`, Cow: `{"position":[0,1,0]}`, `{"position":[0,1.15,0]}` | 
+| seats (Entity SeatDescription) | [] | Array of [Seats](#entity-seatdescription) items | The list of positions and number of riders for each position for entities riding this entity. | Chicken: `{"position":[0,0.48,0]}`, Cow: `[{"position":[0,1,0]}]`, `[{"position":[0,1.15,0]}]` | 
 | seats (as Object) | *not set* | Object |  |  | 
 | pulls_in_entities | *not set* | Boolean true/false |  |  | 
 
@@ -59,12 +59,12 @@ If true, this entity will pull entities matching the specified "family_types" in
 |Name       |Default Value |Type |Description |
 |:----------|:-------------|:----|:-----------|
 | camera_relax_distance_smoothing | *not set* | Decimal number | When the camera relaxes to the full distance after being pushed by an obstacle, this value can override the default movement. | 
-| lock_rider_rotation | 181 | Decimal number | Angle in degrees that a rider is allowed to rotate while riding this entity. Omit this property for no limit. | 
+| lock_rider_rotation | *not set* | Decimal number | Angle in degrees that a rider is allowed to rotate while riding this entity. Omit this property for no limit. | 
 | max_rider_count | *not set* | Integer number | Defines the maximum number of riders that can be riding this entity for this seat to be valid. | 
 | min_rider_count | 0 | Integer number | Defines the minimum number of riders that need to be riding this entity before this seat can be used. | 
 | position | [0, 0, 0] | Array of numbers | Position of this seat relative to this entity's position. | 
 | position (Position) | *not set* | [Position (Position)](#position-position) item |  | 
-| rotate_rider_by | 0 | Keyed set of strings | Offset to rotate riders by. | 
+| rotate_rider_by | *not set* | Keyed set of strings | Offset to rotate riders by. | 
 | rotate_rider_by (as Named set of objects) | *not set* | Key/item pairs of [Rotate Rider By (Legacy Molang Expression)](#legacy-molang-expression) items |  | 
 | rotate_rider_by (as Decimal number) | *not set* | Decimal number |  | 
 | third_person_camera_radius | *not set* | Decimal number | A different radius that the third_person and third_person_front cameras should use for the player is in this seat. Negative values are ignored. Value must be >= 1. Value must be <= 64. | 
@@ -128,13 +128,15 @@ At /minecraft:entity/component_groups/minecraft:cow_baby/minecraft:rideable/:
   "family_types": [
     "baby_undead"
   ],
-  "seats": {
-    "position": [
-      0,
-      1,
-      0
-    ]
-  }
+  "seats": [
+    {
+      "position": [
+        0,
+        1,
+        0
+      ]
+    }
+  ]
 }
 ```
 
@@ -146,13 +148,15 @@ At /minecraft:entity/component_groups/minecraft:cow_adult/minecraft:rideable/:
   "family_types": [
     "baby_undead"
   ],
-  "seats": {
-    "position": [
-      0,
-      1.15,
-      0
-    ]
-  }
+  "seats": [
+    {
+      "position": [
+        0,
+        1.15,
+        0
+      ]
+    }
+  ]
 }
 ```
 

@@ -406,7 +406,7 @@
         "title": "Minecraft Projectile",
         "description": "Projectile items shoot out, like an arrow.",
         "dataType": "object",
-        "subFormId": "item/minecraft_projectile"
+        "subFormId": "item/item_minecraft_projectile"
       },
       {
         "id": "minecraft:rarity",
@@ -592,6 +592,6 @@
         "subFormId": "item/minecraft_wearable"
       }
     ],
-    "dataVersion": "1.26.50"
+    "dataVersion": "1.26.70"
   }
 }

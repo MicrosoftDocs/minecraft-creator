@@ -31,6 +31,7 @@ Fires an event when this behavior starts, then waits for a duration before stopp
 | on_end | {"event":"","filters":{"AND":null,"NOT":null,"OR":null,"all":null,"all_of":null,"any":null,"any_of":null,"none_of":null},"target":"self"} | [End](#entity-actordefinitiontrigger) item | Event(s) to run when the goal ends. | Sniffer: `{"event":"on_feeling_happy_end","target":"self"}` | 
 | on_start | {"event":"","filters":{"AND":null,"NOT":null,"OR":null,"all":null,"all_of":null,"any":null,"any_of":null,"none_of":null},"target":"self"} | [Start](#entity-actordefinitiontrigger) item | Event(s) to run when the goal starts. |  | 
 | priority | 0 | Integer number | As priority approaches 0, the priority is increased. The higher the priority, the sooner this behavior will be executed as a goal. | Sniffer: `5` | 
+| trigger_on_end_when_interrupted | true | Boolean true/false | Whether the 'on_end' events run when another goal interrupts this goal before its duration elapses. |  | 
 
 ### Control Flags choices
 
