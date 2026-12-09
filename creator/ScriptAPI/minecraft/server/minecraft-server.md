@@ -17,14 +17,14 @@ Contains many types related to manipulating a Minecraft world, including entitie
 ```json
 {
     "module_name": "@minecraft/server",
-    "version": "2.11.0"
+    "version": "2.12.0"
 }
 ```
-This is version 2.x.x of this module, which is the latest as of version 1.27.0-beta.0 of Minecraft.
+This is version 2.x.x of this module, which is the latest as of version 1.27.0-beta.22 of Minecraft.
 
 ## Available Versions
-- `2.14.0-beta.1.27.0-preview.20`
-- `2.12.0-rc.1.27.0-preview.20`
+- `2.14.0-beta.1.27.0-preview.22`
+- `2.12.0`
 - `2.11.0`
 - `2.10.0`
 - `2.9.0`

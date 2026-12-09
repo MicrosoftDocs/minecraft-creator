@@ -87,17 +87,23 @@ Notes:
 
 ### **readFromWorld**
 `
-readFromWorld(source: minecraftserver.BlockVolumeBase | RelativeVolumeListBlockVolume): void
+readFromWorld(source: minecraftserver.BlockVolumeBase | RelativeVolumeListBlockVolume, options?: ClipboardReadOptions): void
 `
 
-Copy the contents of a rectangular volume into the Clipboard Item
+Copy the contents of a volume in the world into the Clipboard Item.
 
 #### **Parameters**
 - **source**: [*@minecraft/server.BlockVolumeBase*](../../../scriptapi/minecraft/server/BlockVolumeBase.md) | [*RelativeVolumeListBlockVolume*](RelativeVolumeListBlockVolume.md)
   
+  The block volume in the world to copy into the ClipboardItem.
+- **options**?: [*ClipboardReadOptions*](ClipboardReadOptions.md) = `null`
+  
+  Optional settings controlling whether blocks and/or entities are captured.
+  
 Notes:
 - This function can't be called in restricted-execution mode.
 - This function can throw errors.
+  - Throws *Error*, [*@minecraft/common.InvalidArgumentError*](../../../scriptapi/minecraft/common/InvalidArgumentError.md)
 
 ### **writeToWorld**
 `
@@ -120,3 +126,4 @@ Apply the contents of a ClipboardItem to the world at a given location using a s
 Notes:
 - This function can't be called in restricted-execution mode.
 - This function can throw errors.
+  - Throws [*@minecraft/common.ArgumentOutOfBoundsError*](../../../scriptapi/minecraft/common/ArgumentOutOfBoundsError.md), *Error*, [*@minecraft/common.InvalidArgumentError*](../../../scriptapi/minecraft/common/InvalidArgumentError.md)

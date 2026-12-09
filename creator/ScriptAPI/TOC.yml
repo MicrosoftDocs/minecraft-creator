@@ -1938,6 +1938,8 @@
       href: minecraft/server-editor/BrushShapeTaskRequest.md
     - name: BuiltInUIManager
       href: minecraft/server-editor/BuiltInUIManager.md
+    - name: ClipboardReadOptions
+      href: minecraft/server-editor/ClipboardReadOptions.md
     - name: ClipboardWriteOptions
       href: minecraft/server-editor/ClipboardWriteOptions.md
     - name: ConeBrushShapeSettings
@@ -1954,6 +1956,8 @@
       href: minecraft/server-editor/CursorRay.md
     - name: CylinderBrushShapeSettings
       href: minecraft/server-editor/CylinderBrushShapeSettings.md
+    - name: EditorStructureCreateOptions
+      href: minecraft/server-editor/EditorStructureCreateOptions.md
     - name: EditorStructureSearchOptions
       href: minecraft/server-editor/EditorStructureSearchOptions.md
     - name: EllipsoidBrushShapeSettings

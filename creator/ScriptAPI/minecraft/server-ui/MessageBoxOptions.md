@@ -13,14 +13,9 @@ Options for configuring a message box.
 
 ## Properties
 
-::: moniker range="=minecraft-bedrock-experimental"
 ### **showHorizontalButtons**
 `showHorizontalButtons: boolean;`
 
 Sets the desired layout for the buttons. True displays the buttons horizontally, false displays them vertically. Defaults to false.
 
 Type: *boolean*
-
-> [!CAUTION]
-> This property is still in pre-release.  Its signature may change or it may be removed in future releases.
-::: moniker-end

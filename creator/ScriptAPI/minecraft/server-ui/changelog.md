@@ -10,9 +10,9 @@ description: Changelog of the `@minecraft/server-ui` module
 # `@minecraft/server-ui` Changelog
 
 ## Version Changes
-- [2.6.0-beta.1.27.0-preview.20](#260-beta1270-preview20)
-- [2.5.0-rc.1.27.0-preview.20](#250-rc1270-preview20)
-- [2.4.0-rc.1.27.0-preview.20](#240-rc1270-preview20)
+- [2.6.0-beta.1.27.0-preview.22](#260-beta1270-preview22)
+- [2.5.0-rc.1.27.0-preview.22](#250-rc1270-preview22)
+- [2.4.0](#240)
 - [2.3.0](#230)
 - [2.2.0](#220)
 - [2.1.0](#210)
@@ -22,13 +22,13 @@ description: Changelog of the `@minecraft/server-ui` module
 - [1.1.0](#110)
 - [1.0.0](#100)
 
-## 2.6.0-beta.1.27.0-preview.20
-#### Added module peer dependency `@minecraft/server@2.14.0-beta.1.27.0-preview.20`
+## 2.6.0-beta.1.27.0-preview.22
+#### Added module peer dependency `@minecraft/server@2.14.0-beta.1.27.0-preview.22`
 #### Changed *[`MessageBox`](MessageBox.md)*
 - Changed function *[`body`](MessageBox.md#body)*
   - Added argument `options`
-## 2.5.0-rc.1.27.0-preview.20
-## 2.4.0-rc.1.27.0-preview.20
+## 2.5.0-rc.1.27.0-preview.22
+## 2.4.0
 #### Changed *[`CustomForm`](CustomForm.md)*
 - Added function *[`multiButtonRow`](CustomForm.md#multibuttonrow)*
 #### Changed *[`MessageBox`](MessageBox.md)*

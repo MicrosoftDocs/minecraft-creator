@@ -6,12 +6,8 @@ ms.service: minecraft-bedrock-edition
 ms.date: 02/10/2025
 title: minecraft/server.PoiDistancePair Interface
 description: Contents of the @minecraft/server.PoiDistancePair class.
-monikerRange: "=minecraft-bedrock-experimental"
 ---
 # PoiDistancePair Interface
-
-> [!CAUTION]
-> This interface is still in pre-release.  Its signature may change or it may be removed in future releases.
 
 Associates a block point-of-interest instance with its squared distance from a query center.
 

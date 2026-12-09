@@ -1397,13 +1397,13 @@ Starts the entity as being a passenger of a block with the specified configurati
   The integer block position to ride.
 - **offset**: [*Vector3*](Vector3.md)
   
-  The offset from the block position.
+  The offset from the block position. Each component must be within the range [-5, 5].
 - **rotation**: *number*
   
   The rotation of the passenger on the block.
 - **rotationLimit**: *number*
   
-  The maximum rotation range of the passenger on the block.
+  The maximum rotation range of the passenger on the block. The value must be within the range [0, 360].
 - **emote**: [*PassengerOfBlockEmoteType*](PassengerOfBlockEmoteType.md)
   
   The pose of the passenger on the block.
@@ -1414,7 +1414,7 @@ Starts the entity as being a passenger of a block with the specified configurati
 Notes:
 - This function can't be called in restricted-execution mode.
 - This function can throw errors.
-  - Throws [*InvalidEntityError*](InvalidEntityError.md)
+  - Throws [*@minecraft/common.ArgumentOutOfBoundsError*](../../../scriptapi/minecraft/common/ArgumentOutOfBoundsError.md), [*InvalidEntityError*](InvalidEntityError.md)
 ::: moniker-end
 
 ::: moniker range="=minecraft-bedrock-experimental"

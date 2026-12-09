@@ -6,12 +6,8 @@ ms.service: minecraft-bedrock-edition
 ms.date: 02/10/2025
 title: minecraft/server.PoiBlockOccupancyFilter Enumeration
 description: Contents of the @minecraft/server.PoiBlockOccupancyFilter enumeration.
-monikerRange: "=minecraft-bedrock-experimental"
 ---
 # PoiBlockOccupancyFilter Enumeration
-
-> [!CAUTION]
-> This enum is still in pre-release.  Its signature may change or it may be removed in future releases.
 
 Specifies how a block point-of-interest query filters instances by ticket occupancy.
 
