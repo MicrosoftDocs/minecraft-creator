@@ -6,12 +6,8 @@ ms.service: minecraft-bedrock-edition
 ms.date: 02/10/2025
 title: minecraft/server.PlayerCursorItemGrabAfterEventSignal Class
 description: Contents of the @minecraft/server.PlayerCursorItemGrabAfterEventSignal class.
-monikerRange: "=minecraft-bedrock-experimental"
 ---
 # PlayerCursorItemGrabAfterEventSignal Class
-
-> [!CAUTION]
-> This class is still in pre-release.  Its signature may change or it may be removed in future releases.
 
 Manages callbacks for items grabbed from a container to a player's cursor.
 

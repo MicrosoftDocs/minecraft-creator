@@ -6,12 +6,8 @@ ms.service: minecraft-bedrock-edition
 ms.date: 02/10/2025
 title: minecraft/server.NeighborChange Interface
 description: Contents of the @minecraft/server.NeighborChange class.
-monikerRange: "=minecraft-bedrock-experimental"
 ---
 # NeighborChange Interface
-
-> [!CAUTION]
-> This interface is still in pre-release.  Its signature may change or it may be removed in future releases.
 
 Contains information regarding a block change in one neighboring direction.
 

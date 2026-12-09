@@ -10,7 +10,7 @@ description: Changelog of the `@minecraft/debug-utilities` module
 # `@minecraft/debug-utilities` Changelog
 
 ## Version Changes
-- [1.0.0-beta.1.27.0-preview.20](#100-beta1270-preview20)
+- [1.0.0-beta.1.27.0-preview.22](#100-beta1270-preview22)
 
-## 1.0.0-beta.1.27.0-preview.20
+## 1.0.0-beta.1.27.0-preview.22
 #### Added `@minecraft/debug-utilities` Module

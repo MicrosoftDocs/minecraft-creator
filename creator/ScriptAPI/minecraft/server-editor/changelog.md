@@ -10,7 +10,7 @@ description: Changelog of the `@minecraft/server-editor` module
 # `@minecraft/server-editor` Changelog
 
 ## Version Changes
-- [0.1.0-beta.1.27.0-preview.20](#010-beta1270-preview20)
+- [0.1.0-beta.1.27.0-preview.22](#010-beta1270-preview22)
 
-## 0.1.0-beta.1.27.0-preview.20
+## 0.1.0-beta.1.27.0-preview.22
 #### Added `@minecraft/server-editor` Module

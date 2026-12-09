@@ -16,7 +16,37 @@ Interface used to specify the options when a clipboard item is being written to 
 ### **excludeAirBlocks**
 `excludeAirBlocks?: boolean;`
 
+When true, air blocks in the clipboard item are skipped instead of overwriting destination blocks. Defaults to false.
+
 Type: *boolean*
+
+### **includeBlocks**
+`includeBlocks?: boolean;`
+
+Whether blocks should be placed when writing the clipboard item to the world. Defaults to true.
+
+Type: *boolean*
+
+### **includeEntities**
+`includeEntities?: boolean;`
+
+Whether entities contained in the clipboard item should be spawned when writing to the world. Defaults to true.
+
+Type: *boolean*
+
+### **integrity**
+`integrity?: number;`
+
+Proportion of blocks to place, from 0.0 (none) to 1.0 (100%). Defaults to 1.0.
+
+Type: *number*
+
+### **integritySeed**
+`integritySeed?: string;`
+
+Seed string used to randomly choose blocks when integrity is less than 1.0. Defaults to a random seed.
+
+Type: *string*
 
 ### **mirror**
 `mirror?: minecraftserver.StructureMirrorAxis;`
@@ -49,3 +79,10 @@ Type: [*@minecraft/server.Vector3*](../../../scriptapi/minecraft/server/Vector3.
 An enum representing the rotation around the Y-Axis which should be applied while the clipboard item is being written
 
 Type: [*@minecraft/server.StructureRotation*](../../../scriptapi/minecraft/server/StructureRotation.md)
+
+### **waterlogged**
+`waterlogged?: boolean;`
+
+Whether blocks placed underwater should be waterlogged. Defaults to false.
+
+Type: *boolean*

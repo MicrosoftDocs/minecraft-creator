@@ -6,12 +6,8 @@ ms.service: minecraft-bedrock-edition
 ms.date: 02/10/2025
 title: minecraft/server-ui.ButtonData Interface
 description: Contents of the @minecraft/server-ui.ButtonData class.
-monikerRange: "=minecraft-bedrock-experimental"
 ---
 # ButtonData Interface
-
-> [!CAUTION]
-> This interface is still in pre-release.  Its signature may change or it may be removed in future releases.
 
 Data used to configure a button.
 

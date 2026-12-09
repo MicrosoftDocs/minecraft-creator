@@ -6,12 +6,8 @@ ms.service: minecraft-bedrock-edition
 ms.date: 02/10/2025
 title: minecraft/server.RecipeCraftingContext Class
 description: Contents of the @minecraft/server.RecipeCraftingContext class.
-monikerRange: "=minecraft-bedrock-experimental"
 ---
 # RecipeCraftingContext Class
-
-> [!CAUTION]
-> This class is still in pre-release.  Its signature may change or it may be removed in future releases.
 
 Provides access to the slots and recipe of a players active crafting UI ie. stonecutter.
 

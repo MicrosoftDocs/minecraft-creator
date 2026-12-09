@@ -21,13 +21,13 @@ Contains debug utility functions.
 ```json
 {
     "module_name": "@minecraft/debug-utilities",
-    "version": "1.0.0-beta.1.27.0-preview.20"
+    "version": "1.0.0-beta.1.27.0-preview.22"
 }
 ```
-This is version 1.x.x of this module, which is the latest as of version 1.27.0-beta.0 of Minecraft.
+This is version 1.x.x of this module, which is the latest as of version 1.27.0-beta.22 of Minecraft.
 
 ## Available Versions
-- `1.0.0-beta.1.27.0-preview.20`
+- `1.0.0-beta.1.27.0-preview.22`
 
 ## Enumerations
 - [DiagnosticsChartDisplayType](DiagnosticsChartDisplayType.md)
