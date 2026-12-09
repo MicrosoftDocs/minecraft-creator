@@ -19,13 +19,13 @@ monikerRange: "=minecraft-bedrock-experimental"
 ```json
 {
     "module_name": "@minecraft/server-editor",
-    "version": "0.1.0-beta.1.27.0-preview.20"
+    "version": "0.1.0-beta.1.27.0-preview.22"
 }
 ```
-This is version 0.x.x of this module, which is the latest as of version 1.27.0-beta.0 of Minecraft.
+This is version 0.x.x of this module, which is the latest as of version 1.27.0-beta.22 of Minecraft.
 
 ## Available Versions
-- `0.1.0-beta.1.27.0-preview.20`
+- `0.1.0-beta.1.27.0-preview.22`
 
 ## Enumerations
 - [ActionTypes](ActionTypes.md)
@@ -315,6 +315,7 @@ This is version 0.x.x of this module, which is the latest as of version 1.27.0-b
 - [BlockUtilityManifestEntry](BlockUtilityManifestEntry.md)
 - [BrushShapeTaskRequest](BrushShapeTaskRequest.md)
 - [BuiltInUIManager](BuiltInUIManager.md)
+- [ClipboardReadOptions](ClipboardReadOptions.md)
 - [ClipboardWriteOptions](ClipboardWriteOptions.md)
 - [ConeBrushShapeSettings](ConeBrushShapeSettings.md)
 - [ContiguousSelectionProperties](ContiguousSelectionProperties.md)
@@ -323,6 +324,7 @@ This is version 0.x.x of this module, which is the latest as of version 1.27.0-b
 - [CursorProperties](CursorProperties.md)
 - [CursorRay](CursorRay.md)
 - [CylinderBrushShapeSettings](CylinderBrushShapeSettings.md)
+- [EditorStructureCreateOptions](EditorStructureCreateOptions.md)
 - [EditorStructureSearchOptions](EditorStructureSearchOptions.md)
 - [EllipsoidBrushShapeSettings](EllipsoidBrushShapeSettings.md)
 - [EventSink](EventSink.md)

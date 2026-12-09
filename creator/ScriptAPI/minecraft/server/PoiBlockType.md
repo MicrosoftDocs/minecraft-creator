@@ -6,12 +6,8 @@ ms.service: minecraft-bedrock-edition
 ms.date: 02/10/2025
 title: minecraft/server.PoiBlockType Class
 description: Contents of the @minecraft/server.PoiBlockType class.
-monikerRange: "=minecraft-bedrock-experimental"
 ---
 # PoiBlockType Class
-
-> [!CAUTION]
-> This class is still in pre-release.  Its signature may change or it may be removed in future releases.
 
 Describes a block point-of-interest type.
 

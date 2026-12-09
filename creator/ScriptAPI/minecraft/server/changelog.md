@@ -10,8 +10,8 @@ description: Changelog of the `@minecraft/server` module
 # `@minecraft/server` Changelog
 
 ## Version Changes
-- [2.14.0-beta.1.27.0-preview.20](#2140-beta1270-preview20)
-- [2.12.0-rc.1.27.0-preview.20](#2120-rc1270-preview20)
+- [2.14.0-beta.1.27.0-preview.22](#2140-beta1270-preview22)
+- [2.12.0](#2120)
 - [2.11.0](#2110)
 - [2.10.0](#2100)
 - [2.9.0](#290)
@@ -45,7 +45,7 @@ description: Changelog of the `@minecraft/server` module
 - [1.1.0](#110)
 - [1.0.0](#100)
 
-## 2.14.0-beta.1.27.0-preview.20
+## 2.14.0-beta.1.27.0-preview.22
 #### Changed *[`AimAssistCategorySettings`](AimAssistCategorySettings.md)*
 - Changed function *[`setBlockPriorities`](AimAssistCategorySettings.md#setblockpriorities)*
   - Changed return type from *void* to *void*
@@ -267,7 +267,7 @@ description: Changelog of the `@minecraft/server` module
 #### Added enum [`VirtualContainerCloseReason`](VirtualContainerCloseReason.md)
 #### Added enum [`VirtualContainerOpenErrorReason`](VirtualContainerOpenErrorReason.md)
 #### Added enum [`WatchdogTerminateReason`](WatchdogTerminateReason.md)
-## 2.12.0-rc.1.27.0-preview.20
+## 2.12.0
 #### Changed *[`Block`](Block.md)*
 - Added function *[`getAllScheduledNamedTicks`](Block.md#getallschedulednamedticks)*
 - Added function *[`getScheduledNamedTickCount`](Block.md#getschedulednamedtickcount)*

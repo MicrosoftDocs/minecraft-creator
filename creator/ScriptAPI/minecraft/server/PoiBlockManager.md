@@ -6,12 +6,8 @@ ms.service: minecraft-bedrock-edition
 ms.date: 02/10/2025
 title: minecraft/server.PoiBlockManager Class
 description: Contents of the @minecraft/server.PoiBlockManager class.
-monikerRange: "=minecraft-bedrock-experimental"
 ---
 # PoiBlockManager Class
-
-> [!CAUTION]
-> This class is still in pre-release.  Its signature may change or it may be removed in future releases.
 
 Provides methods for querying and managing block-based points of interest in a dimension.
 

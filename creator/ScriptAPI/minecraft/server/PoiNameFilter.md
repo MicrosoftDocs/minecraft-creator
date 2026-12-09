@@ -6,12 +6,8 @@ ms.service: minecraft-bedrock-edition
 ms.date: 02/10/2025
 title: minecraft/server.PoiNameFilter Interface
 description: Contents of the @minecraft/server.PoiNameFilter class.
-monikerRange: "=minecraft-bedrock-experimental"
 ---
 # PoiNameFilter Interface
-
-> [!CAUTION]
-> This interface is still in pre-release.  Its signature may change or it may be removed in future releases.
 
 Selects block point-of-interest types by their exact namespaced identifier.
 

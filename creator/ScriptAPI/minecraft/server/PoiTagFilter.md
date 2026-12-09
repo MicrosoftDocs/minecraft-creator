@@ -6,12 +6,8 @@ ms.service: minecraft-bedrock-edition
 ms.date: 02/10/2025
 title: minecraft/server.PoiTagFilter Interface
 description: Contents of the @minecraft/server.PoiTagFilter class.
-monikerRange: "=minecraft-bedrock-experimental"
 ---
 # PoiTagFilter Interface
-
-> [!CAUTION]
-> This interface is still in pre-release.  Its signature may change or it may be removed in future releases.
 
 Selects block point-of-interest types that have all specified tags.
 
