@@ -1,6 +1,71 @@
 {
   "id": "Placement Condition",
-  "fields": [],
+  "fields": [
+    {
+      "id": "support_type",
+      "title": "Support Type",
+      "dataType": "string",
+      "isExperimental": true,
+      "requiredExperiment": "Voxel Shapes",
+      "description": "Experimental. The type of support that the neighboring block must give on the face that touches this block. For example, with `\"allowed_faces\": [\"up\"]`, the top face of the block below is checked. Set it to `\"center\"`, `\"edge\"`, or `\"full\"`, or to a list of these values. With a list, the condition passes if the neighbor gives any of the listed support types. To require a fully covered face, use `\"full\"`. If `support_type` isn't set, the condition has no support requirement.",
+      "choices": [
+        {
+          "id": "center",
+          "title": "Center",
+          "description": "The neighbor's face covers the 2×2 pixel square in the middle of the face."
+        },
+        {
+          "id": "edge",
+          "title": "Edge",
+          "description": "The neighbor's face covers the 2-pixel-wide ring around the border of the face."
+        },
+        {
+          "id": "full",
+          "title": "Full",
+          "description": "The neighbor's face is fully covered, with every pixel filled."
+        }
+      ],
+      "alternates": [
+        {
+          "id": "support_type",
+          "dataType": "stringArray"
+        }
+      ],
+      "note": "Only available in the Beta block format (`\"format_version\": \"beta\"`), with the Beta APIs and Voxel Shapes experiments turned on.",
+      "note2": "If a condition has both `block_filter` and `support_type`, the condition passes when the neighbor matches `block_filter` or gives the requested support. Unlike `block_filter`, `support_type` doesn't check liquids, such as the water around a waterlogged block.",
+      "note3": "`support_type` is checked when a player places the block with an item, and when the block checks whether it can stay, such as after a neighbor changes. Some features and script APIs also check it. Commands like `/setblock` and `/fill`, structures, entity behaviors, and most script APIs place the block without a check. The block can still break the next time it checks whether it can stay.",
+      "samples": {
+        "samples": [
+          {
+            "path": "Example1",
+            "content": {
+              "minecraft:placement_filter": {
+                "conditions": [
+                  {
+                    "allowed_faces": ["up"],
+                    "support_type": "full"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "path": "Example2",
+            "content": {
+              "minecraft:placement_filter": {
+                "conditions": [
+                  {
+                    "allowed_faces": ["up"],
+                    "support_type": ["center", "edge"]
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
   "generatedFromSchema_doNotEdit": {
     "id": "Placement Condition",
     "title": "Block Placement Condition",
