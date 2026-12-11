@@ -34,9 +34,9 @@ highlightedContent:
       itemType: whats-new
       url: Documents/ControlSchemes.md
     #card
-    - title: "1.26.60 Update Changelog"
+    - title: "1.26.70 Update Changelog"
       itemType: whats-new
-      url: "https://feedback.minecraft.net/hc/en-us/articles/49852828563853-Minecraft-Bedrock-Edition-26-60-Changelog"
+      url: "https://feedback.minecraft.net/hc/en-us/articles/50315932701837-Minecraft-Bedrock-Edition-26-70-Changelog"
     #card
     - title: "Minecraft Bedrock Editor"
       itemType: whats-new
