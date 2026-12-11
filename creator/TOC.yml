@@ -426,8 +426,6 @@
               href: Documents/CreateTradeTable.md
         - name: Introduction to Particles
           href: Reference/Content/ParticlesReference/ParticlesIntroduction.md
-        - name: Particle Effects
-          href: Documents/ParticleEffects.md
         - name: Materials and Material Files
           href: Documents/material-files.md
     - name: "Rendering and Vibrant Visuals"
