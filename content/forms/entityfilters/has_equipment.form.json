@@ -63,6 +63,10 @@
             "title": "Head"
           },
           {
+            "id": "interaction_hand",
+            "title": "Interaction Hand"
+          },
+          {
             "id": "inventory",
             "title": "Inventory"
           },
@@ -83,11 +87,11 @@
           "/vanilla/behavior_pack/entities/pig.json": [
             {
               "path": "/minecraft:entity/component_groups/minecraft:pig_unsaddled/minecraft:interact/interactions[0]/on_interact/filters/",
-              "content": "hand"
+              "content": "interaction_hand"
             },
             {
               "path": "/minecraft:entity/component_groups/minecraft:pig_saddled/minecraft:interact/interactions[0]/on_interact/filters/all_of[1]/",
-              "content": "hand"
+              "content": "interaction_hand"
             }
           ]
         }
@@ -270,7 +274,7 @@
           "content": {
             "test": "has_equipment",
             "subject": "other",
-            "domain": "hand",
+            "domain": "interaction_hand",
             "value": "saddle"
           }
         },
@@ -279,7 +283,7 @@
           "content": {
             "test": "has_equipment",
             "subject": "other",
-            "domain": "hand",
+            "domain": "interaction_hand",
             "value": "shears"
           }
         }
@@ -290,7 +294,7 @@
           "content": {
             "test": "has_equipment",
             "subject": "other",
-            "domain": "hand",
+            "domain": "interaction_hand",
             "value": "shears"
           }
         },
@@ -299,7 +303,7 @@
           "content": {
             "test": "has_equipment",
             "subject": "other",
-            "domain": "hand",
+            "domain": "interaction_hand",
             "value": "saddle"
           }
         }

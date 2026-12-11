@@ -32,12 +32,17 @@ Describes how this mob can be leashed to other items.
 | on_unleash | *not set* | Object | Event to call when this entity is unleashed. Can be an object with event and target properties, or a simple event string. |  | 
 | on_unleash (as String) | *not set* | String |  |  | 
 | on_unleash_interact_only | false | Boolean true/false | When set to true, "on_unleash" does not trigger when the entity gets unleashed for reasons other than the player directly interacting with it. |  | 
-| presets | *not set* | Array of [Presets](#presets) items | Defines how this entity behaves when leashed to another entity. The first preset which "filter" conditions are met will be applied; if none match, a default configuration is used instead. | Boat: `[{"filter":{"subject":"other","test":"is_family","value":"happy_ghast"},"rotation_adjustment":90,"spring_type":"quad_dampened"},{"hard_distance":4,"rotation_adjustment":90,"soft_distance":2}]` | 
+| presets | *not set* | Array of [Presets](#presets) items | Defines how this entity behaves when leashed to another entity. | Boat: `[{"filter":{"subject":"other","test":"is_family","value":"happy_ghast"},"rotation_adjustment":90,"spring_type":"quad_dampened"},{"hard_distance":4,"rotation_adjustment":90,"soft_distance":2}]` | 
 | soft_distance | 4 | Integer number | Distance in blocks at which the 'spring' effect starts acting to keep this entity close to the entity that leashed it. |  | 
 | unleash_on_removal | true | Boolean true/false | If true, the entity is unleashed when this component is removed. Defaults to true. This item requires a format version of at least 1.26.30. |  | 
 
+### presets
+
+Defines how this entity behaves when leashed to another entity. The server selects the first preset whose "filter" conditions are met when the entity is leashed; if none match, a default configuration is used instead. The selection is retained until the entity is unleashed, including when transferring the leash to another holder.
+
+
 ### Presets
-Defines how this entity behaves when leashed to another entity. The first preset which "filter" conditions are met will be applied; if none match, a default configuration is used instead.
+Defines how this entity behaves when leashed to another entity. The server selects the first preset whose "filter" conditions are met when the entity is leashed; if none match, a default configuration is used instead. The selection is retained until the entity is unleashed, including when transferring the leash to another holder.
 
 
 #### Presets Properties
@@ -63,13 +68,6 @@ Defines the type of spring-like force that pulls the entity towards its leash ho
 
 
 ## Samples
-
-#### [Allay](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json)
-
-
-```json
-"minecraft:leashable": {}
-```
 
 #### [Boat](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/boat.json)
 
@@ -100,6 +98,29 @@ Defines the type of spring-like force that pulls the entity towards its leash ho
 
 ```json
 "minecraft:leashable": {
+  "unleash_on_removal": false
+}
+```
+
+#### [Cow](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/cow.json)
+
+
+```json
+"minecraft:leashable": {}
+```
+
+#### [Dolphin](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/dolphin.json)
+
+
+```json
+"minecraft:leashable": {
+  "presets": [
+    {
+      "soft_distance": 4,
+      "hard_distance": 6,
+      "max_distance": 10
+    }
+  ],
   "unleash_on_removal": false
 }
 ```

@@ -17,7 +17,7 @@ Tests for the presence of a named item in the designated slot of the subject ent
 
 |Name       |Default Value |Type |Description |Example Values |
 |:----------|:-------------|:----|:-----------|:------------- |
-| domain | any | [Domain](#domain-choices) choices | The equipment location to test. `inventory` was added as a supported domain value in 1.19.60, allowing the filter to check items stored in the entity's inventory. | Pig: `"hand"` | 
+| domain | any | [Domain](#domain-choices) choices | The equipment location to test. `inventory` was added as a supported domain value in 1.19.60, allowing the filter to check items stored in the entity's inventory. | Pig: `"interaction_hand"` | 
 | operator | equals | [Operator](#operator-choices) choices | (Optional) The comparison to apply with 'value'. |  | 
 | subject | self | [Subject](#subject-choices) choices | (Optional) The subject of this filter test. | Pig: `"other"` | 
 | test | *not set* | String |  | Pig: `"has_equipment"` | 
@@ -33,6 +33,7 @@ Tests for the presence of a named item in the designated slot of the subject ent
 | feet | Feet | |
 | hand | Hand | |
 | head | Head | |
+| interaction_hand | Interaction Hand | |
 | inventory | Inventory | |
 | leg | Leg | |
 | main_hand | Main Hand | |
@@ -87,7 +88,7 @@ At /minecraft:entity/component_groups/minecraft:pig_unsaddled/minecraft:interact
 {
   "test": "has_equipment",
   "subject": "other",
-  "domain": "hand",
+  "domain": "interaction_hand",
   "value": "saddle"
 }
 ```
@@ -98,7 +99,7 @@ At /minecraft:entity/component_groups/minecraft:pig_saddled/minecraft:interact/i
 {
   "test": "has_equipment",
   "subject": "other",
-  "domain": "hand",
+  "domain": "interaction_hand",
   "value": "shears"
 }
 ```

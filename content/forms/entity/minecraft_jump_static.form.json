@@ -150,12 +150,6 @@
     ],
     "dataVersion": "1.26.40",
     "samples": {
-      "/vanilla/behavior_pack/entities/allay.json": [
-        {
-          "path": "/minecraft:entity/components/minecraft:jump.static/",
-          "content": {}
-        }
-      ],
       "/vanilla/behavior_pack/entities/bat.json": [
         {
           "path": "/minecraft:entity/components/minecraft:jump.static/",
@@ -175,6 +169,12 @@
         }
       ],
       "/vanilla/behavior_pack/entities/breeze.json": [
+        {
+          "path": "/minecraft:entity/components/minecraft:jump.static/",
+          "content": {}
+        }
+      ],
+      "/vanilla/behavior_pack/entities/cave_spider.json": [
         {
           "path": "/minecraft:entity/components/minecraft:jump.static/",
           "content": {}

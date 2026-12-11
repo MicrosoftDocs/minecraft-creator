@@ -23,9 +23,9 @@ Allows a mob to panic when receiving damage, making it run around and away from 
 | ignore_mob_damage | false | Boolean true/false | If true, the mob will not panic in response to damage from other mobs. This overrides the damage types in "damage_sources". |  | 
 | panic_sound | undefined | [Panic Sound](#panic-sound-choices) choices | Sound to play while the mob is panicking. |  | 
 | prefer_water | false | Boolean true/false | If true, the mob will prefer water over land. |  | 
-| priority | 0 | Integer number | As priority approaches 0, the priority is increased. The higher the priority, the sooner this behavior will be executed as a goal. | Allay: `1` | 
+| priority | 0 | Integer number | As priority approaches 0, the priority is increased. The higher the priority, the sooner this behavior will be executed as a goal. | Chicken: `1` | 
 | sound_interval | {"max":0,"min":0} | [Sound Interval](#legacy-floatrange) item | Range of random ticks to wait between playing the panic sound. |  | 
-| speed_multiplier | 1 | Decimal number | Movement speed multiplier when using this goal. | Allay: `2`, Chicken: `1.5`, Cow: `1.25` | 
+| speed_multiplier | 1 | Decimal number | Movement speed multiplier when using this goal. | Chicken: `1.5`, Cow: `1.25`, Frog: `2` | 
 
 ### Control Flags choices
 
@@ -671,16 +671,6 @@ Allows a mob to panic when receiving damage, making it run around and away from 
 
 ## Samples
 
-#### [Allay](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json)
-
-
-```json
-"minecraft:behavior.panic": {
-  "priority": 1,
-  "speed_multiplier": 2
-}
-```
-
 #### [Chicken](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/chicken.json)
 
 
@@ -698,5 +688,25 @@ Allows a mob to panic when receiving damage, making it run around and away from 
 "minecraft:behavior.panic": {
   "priority": 1,
   "speed_multiplier": 1.25
+}
+```
+
+#### [Frog](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/frog.json)
+
+
+```json
+"minecraft:behavior.panic": {
+  "priority": 1,
+  "speed_multiplier": 2
+}
+```
+
+#### [Goat](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/goat.json)
+
+
+```json
+"minecraft:behavior.panic": {
+  "priority": 1,
+  "speed_multiplier": 1
 }
 ```

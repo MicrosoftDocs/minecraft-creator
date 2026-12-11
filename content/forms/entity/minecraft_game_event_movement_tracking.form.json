@@ -25,13 +25,13 @@
         "defaultValue": false,
         "dataType": "boolean",
         "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
+          "/vanilla/behavior_pack/entities/bat.json": [
             {
               "path": "/minecraft:entity/components/minecraft:game_event_movement_tracking/",
               "content": true
             }
           ],
-          "/vanilla/behavior_pack/entities/bat.json": [
+          "/vanilla/behavior_pack/entities/chicken.json": [
             {
               "path": "/minecraft:entity/components/minecraft:game_event_movement_tracking/",
               "content": true
@@ -55,14 +55,6 @@
       }
     ],
     "samples": {
-      "/vanilla/behavior_pack/entities/allay.json": [
-        {
-          "path": "/minecraft:entity/components/minecraft:game_event_movement_tracking/",
-          "content": {
-            "emit_flap": true
-          }
-        }
-      ],
       "/vanilla/behavior_pack/entities/bat.json": [
         {
           "path": "/minecraft:entity/components/minecraft:game_event_movement_tracking/",
@@ -94,6 +86,14 @@
             "emit_flap": true
           }
         }
+      ],
+      "/vanilla/behavior_pack/entities/phantom.json": [
+        {
+          "path": "/minecraft:entity/components/minecraft:game_event_movement_tracking/",
+          "content": {
+            "emit_flap": true
+          }
+        }
       ]
     }
   },
@@ -109,13 +109,13 @@
         "dataType": "boolean",
         "defaultValue": false,
         "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
+          "/vanilla/behavior_pack/entities/bat.json": [
             {
               "path": "/minecraft:entity/components/minecraft:game_event_movement_tracking/",
               "content": true
             }
           ],
-          "/vanilla/behavior_pack/entities/bat.json": [
+          "/vanilla/behavior_pack/entities/chicken.json": [
             {
               "path": "/minecraft:entity/components/minecraft:game_event_movement_tracking/",
               "content": true
@@ -140,14 +140,6 @@
     ],
     "dataVersion": "1.26.50",
     "samples": {
-      "/vanilla/behavior_pack/entities/allay.json": [
-        {
-          "path": "/minecraft:entity/components/minecraft:game_event_movement_tracking/",
-          "content": {
-            "emit_flap": true
-          }
-        }
-      ],
       "/vanilla/behavior_pack/entities/bat.json": [
         {
           "path": "/minecraft:entity/components/minecraft:game_event_movement_tracking/",
@@ -173,6 +165,14 @@
         }
       ],
       "/vanilla/behavior_pack/entities/parrot.json": [
+        {
+          "path": "/minecraft:entity/components/minecraft:game_event_movement_tracking/",
+          "content": {
+            "emit_flap": true
+          }
+        }
+      ],
+      "/vanilla/behavior_pack/entities/phantom.json": [
         {
           "path": "/minecraft:entity/components/minecraft:game_event_movement_tracking/",
           "content": {

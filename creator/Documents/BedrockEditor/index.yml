@@ -10,7 +10,7 @@ metadata:
   ms.topic: landing-page # Required
   author: brian-schwartz #Required; your GitHub user alias, with correct capitalization.
   ms.author: brisch #Required; microsoft alias of author; optional team alias.
-  ms.date: 10/14/2026 #Required; mm/dd/yyyy format.
+  ms.date: 11/18/2026 #Required; mm/dd/yyyy format.
 
 # linkListType: architecture | concept | deploy | download | get-started | how-to-guide | learn | overview | quickstart | reference | sample | tutorial | video | whats-new
 
@@ -38,6 +38,10 @@ landingContent:
             url: EditorCustomDimensions.md
           - text: Paste Preview
             url: EditorPastePreview.md
+          - text: Annotations
+            url: EditorAnnotations.md
+          - text: Guide Planes
+            url: EditorGuidePlanes.md
   - title: Build and edit blocks
     linkLists:
       - linkListType: reference

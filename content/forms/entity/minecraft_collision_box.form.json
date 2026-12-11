@@ -128,12 +128,6 @@
         "defaultValue": 1,
         "dataType": "float",
         "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
-            {
-              "path": "/minecraft:entity/components/minecraft:collision_box/",
-              "content": 0.6
-            }
-          ],
           "/vanilla/behavior_pack/entities/armor_stand.json": [
             {
               "path": "/minecraft:entity/components/minecraft:collision_box/",
@@ -157,6 +151,12 @@
               "path": "/minecraft:entity/components/minecraft:collision_box/",
               "content": 1.8
             }
+          ],
+          "/vanilla/behavior_pack/entities/boat.json": [
+            {
+              "path": "/minecraft:entity/components/minecraft:collision_box/",
+              "content": 0.455
+            }
           ]
         }
       },
@@ -167,12 +167,6 @@
         "defaultValue": 1,
         "dataType": "float",
         "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
-            {
-              "path": "/minecraft:entity/components/minecraft:collision_box/",
-              "content": 0.35
-            }
-          ],
           "/vanilla/behavior_pack/entities/armor_stand.json": [
             {
               "path": "/minecraft:entity/components/minecraft:collision_box/",
@@ -190,20 +184,17 @@
               "path": "/minecraft:entity/components/minecraft:collision_box/",
               "content": 0.5
             }
+          ],
+          "/vanilla/behavior_pack/entities/boat.json": [
+            {
+              "path": "/minecraft:entity/components/minecraft:collision_box/",
+              "content": 1.4
+            }
           ]
         }
       }
     ],
     "samples": {
-      "/vanilla/behavior_pack/entities/allay.json": [
-        {
-          "path": "/minecraft:entity/components/minecraft:collision_box/",
-          "content": {
-            "height": 0.6,
-            "width": 0.35
-          }
-        }
-      ],
       "/vanilla/behavior_pack/entities/armor_stand.json": [
         {
           "path": "/minecraft:entity/components/minecraft:collision_box/",
@@ -237,6 +228,15 @@
           "content": {
             "height": 1.8,
             "width": 0.5
+          }
+        }
+      ],
+      "/vanilla/behavior_pack/entities/boat.json": [
+        {
+          "path": "/minecraft:entity/components/minecraft:collision_box/",
+          "content": {
+            "height": 0.455,
+            "width": 1.4
           }
         }
       ]
@@ -264,12 +264,6 @@
           }
         ],
         "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
-            {
-              "path": "/minecraft:entity/components/minecraft:collision_box/",
-              "content": 0.6
-            }
-          ],
           "/vanilla/behavior_pack/entities/armor_stand.json": [
             {
               "path": "/minecraft:entity/components/minecraft:collision_box/",
@@ -293,6 +287,12 @@
               "path": "/minecraft:entity/components/minecraft:collision_box/",
               "content": 1.8
             }
+          ],
+          "/vanilla/behavior_pack/entities/boat.json": [
+            {
+              "path": "/minecraft:entity/components/minecraft:collision_box/",
+              "content": 0.455
+            }
           ]
         }
       },
@@ -313,12 +313,6 @@
           }
         ],
         "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
-            {
-              "path": "/minecraft:entity/components/minecraft:collision_box/",
-              "content": 0.35
-            }
-          ],
           "/vanilla/behavior_pack/entities/armor_stand.json": [
             {
               "path": "/minecraft:entity/components/minecraft:collision_box/",
@@ -336,21 +330,18 @@
               "path": "/minecraft:entity/components/minecraft:collision_box/",
               "content": 0.5
             }
+          ],
+          "/vanilla/behavior_pack/entities/boat.json": [
+            {
+              "path": "/minecraft:entity/components/minecraft:collision_box/",
+              "content": 1.4
+            }
           ]
         }
       }
     ],
     "dataVersion": "1.26.50",
     "samples": {
-      "/vanilla/behavior_pack/entities/allay.json": [
-        {
-          "path": "/minecraft:entity/components/minecraft:collision_box/",
-          "content": {
-            "height": 0.6,
-            "width": 0.35
-          }
-        }
-      ],
       "/vanilla/behavior_pack/entities/armor_stand.json": [
         {
           "path": "/minecraft:entity/components/minecraft:collision_box/",
@@ -384,6 +375,15 @@
           "content": {
             "height": 1.8,
             "width": 0.5
+          }
+        }
+      ],
+      "/vanilla/behavior_pack/entities/boat.json": [
+        {
+          "path": "/minecraft:entity/components/minecraft:collision_box/",
+          "content": {
+            "height": 0.455,
+            "width": 1.4
           }
         }
       ]

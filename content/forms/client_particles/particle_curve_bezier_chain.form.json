@@ -37,23 +37,26 @@
       {
         "id": "nodes",
         "title": "Nodes",
-        "dataType": "object",
+        "dataType": "objectArray",
+        "technicalDescription": "Finite nondecreasing node times; equal times retain their explicit order.",
+        "subFormId": "client_particles/particle_curve_chain_entry",
         "isRequired": true
       },
       {
         "id": "type",
         "title": "Type",
-        "dataType": "string",
-        "validity": [
+        "dataType": "stringEnum",
+        "choices": [
           {
-            "comparison": "pattern",
-            "value": "^bezier_chain$"
+            "id": "bezier_chain",
+            "title": "Bezier chain"
           }
         ],
+        "mustMatchChoices": true,
         "isRequired": true
       }
     ],
-    "dataVersion": "1.26.70"
+    "dataVersion": "1.27.0"
   },
   "description": "Creates smooth, organic animation curves using chained bezier segments. Unlike linear curves, bezier chains produce natural-feeling motion with acceleration and deceleration. Define control nodes that the curve passes through, with automatic smooth interpolation between them. Used for lifelike particle behaviors like gentle floating, heartbeat pulses, or wind gusts."
 }

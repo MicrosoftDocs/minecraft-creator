@@ -4,7 +4,7 @@ ms.author: brisch
 title: Minecraft Bedrock Editor Flood
 description: "An overview of the Flood Tool in Minecraft Bedrock Editor"
 ms.service: minecraft-bedrock-edition
-ms.date: 10/14/2026
+ms.date: 11/18/2026
 ---
 
 # Flood Tool
@@ -26,6 +26,8 @@ The Flood Tool fills areas of your world with water or lava. Click a surface blo
 
    > [!NOTE]
    > If Editor can't establish a valid liquid level at the selected location, it displays an error and does not apply a flood. Select an air block above a solid block and try again.
+
+   The water-level indicator stays within the applicable dimension and selection bounds. Changing the selection rebuilds the indicator; if its position is no longer valid, Editor removes it. Place a new indicator at a valid location before continuing.
 
 4. Use **Page Up** and **Page Down** to raise or lower the water level indicator. The tool recalculates the flood area each time you adjust the level.
    ![Flood size adjusted](Media/Flood/floodpgs.gif)

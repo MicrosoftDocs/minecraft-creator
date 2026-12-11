@@ -4,7 +4,7 @@ ms.author: brisch
 title: Minecraft Bedrock Editor Layouts
 description: "Create reusable layouts from structures, place linked instances, and bake them into blocks in Minecraft Bedrock Editor"
 ms.service: minecraft-bedrock-edition
-ms.date: 10/14/2026
+ms.date: 11/18/2026
 ---
 
 # Layouts
@@ -23,7 +23,27 @@ Until you bake an instance, it remains linked to the layout. Baking converts the
 1. Choose an existing structure from the structure dropdown, position it with the cursor, and click to add it to the layout.
 1. Add more structures as needed. Select a structure in the layout to reposition or mirror it, change which structure it uses, or remove it.
 
+Layout changes are saved automatically; there's no separate save step.
+
 ![Animation showing structures positioned in the Layout Editor](Media/GIFs/create-layout.gif)
+
+### Manage layout tags
+
+Use the **Tags** pane in **Layouts Management** to add or edit tags for a layout. The panel refreshes changes made by other users while it's open.
+
+### Layout Editor shortcuts
+
+These shortcuts edit the selected structure inside the **Layout Editor**, not a placed layout instance in the world. Offset movements are one block per keypress.
+
+| Action | Shortcut |
+| :--- | :--- |
+| Move along X (negative/positive) | **Left Arrow** / **Right Arrow** |
+| Move along Z (negative/positive) | **Up Arrow** / **Down Arrow** |
+| Move along Y (positive/negative) | **Page Up** / **Page Down** |
+| Rotate 90 degrees clockwise | **R** |
+| Mirror X / Z | **Ctrl+Shift+X** / **Ctrl+Shift+Z** |
+| Deselect | **Ctrl+D** |
+| Remove the selected structure | **Delete** |
 
 ## Place and edit instances
 
@@ -50,10 +70,18 @@ Baking writes an instance into the world as blocks and removes its link to the l
 
 ![Animation showing a linked layout instance converted into world blocks](Media/GIFs/bake-layout.gif)
 
-The animation uses an earlier confirmation label. In U6, the command is **Bake** and the confirmation is **Bake Layout Instance**.
+The animation uses an earlier confirmation label. The command is **Bake** and the confirmation is **Bake Layout Instance**.
+
+### Bake all layouts
+
+In **Layouts Management**, select **Bake All Layouts**, review the confirmation, and select **Bake All** to continue.
+
+During **Bake All**, select **Stop** in the progress dialog to end the operation after the current instance finishes. Instances that have already been baked remain baked; stopping doesn't undo them.
+
+![Confirming Bake All Layouts and showing the progress dialog with its Stop button before baking completes](Media/GIFs/layouts-bake-all-stop.gif)
 
 ## Export a project that contains layouts
 
-World export bakes layout instances into the exported world so that players can use it outside Editor. This doesn't permanently bake the linked instances in your working project.
+World exports contain baked layout instances so that players can use them outside Editor. Your working project retains its editable, linked instances after export.
 
 Select **File** > **Export**, and then choose **Backup Editor Project** to preserve the editable project without baking its layouts. For export types and the differences between playable worlds and project backups, see [Editor Workflow](EditorWorkflow.md).

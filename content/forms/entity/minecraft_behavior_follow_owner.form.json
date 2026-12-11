@@ -54,12 +54,6 @@
         "defaultValue": 1,
         "dataType": "float",
         "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
-            {
-              "path": "/minecraft:entity/components/minecraft:behavior.follow_owner/",
-              "content": 8
-            }
-          ],
           "/vanilla/behavior_pack/entities/parrot.json": [
             {
               "path": "/minecraft:entity/component_groups/minecraft:parrot_tame/minecraft:behavior.follow_owner/",
@@ -75,12 +69,6 @@
         "defaultValue": 10,
         "dataType": "float",
         "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
-            {
-              "path": "/minecraft:entity/components/minecraft:behavior.follow_owner/",
-              "content": 16
-            }
-          ],
           "/vanilla/behavior_pack/entities/parrot.json": [
             {
               "path": "/minecraft:entity/component_groups/minecraft:parrot_tame/minecraft:behavior.follow_owner/",
@@ -96,12 +84,6 @@
         "defaultValue": 2,
         "dataType": "float",
         "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
-            {
-              "path": "/minecraft:entity/components/minecraft:behavior.follow_owner/",
-              "content": 4
-            }
-          ],
           "/vanilla/behavior_pack/entities/parrot.json": [
             {
               "path": "/minecraft:entity/component_groups/minecraft:parrot_tame/minecraft:behavior.follow_owner/",
@@ -117,12 +99,6 @@
         "description": "As priority approaches 0, the priority is increased. The higher the priority, the sooner this behavior will be executed as a goal.",
         "dataType": "int",
         "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
-            {
-              "path": "/minecraft:entity/components/minecraft:behavior.follow_owner/",
-              "content": 6
-            }
-          ],
           "/vanilla/behavior_pack/entities/parrot.json": [
             {
               "path": "/minecraft:entity/component_groups/minecraft:parrot_tame/minecraft:behavior.follow_owner/",
@@ -133,19 +109,6 @@
       }
     ],
     "samples": {
-      "/vanilla/behavior_pack/entities/allay.json": [
-        {
-          "path": "/minecraft:entity/components/minecraft:behavior.follow_owner/",
-          "content": {
-            "can_teleport": false,
-            "priority": 6,
-            "ignore_vibration": false,
-            "speed_multiplier": 8,
-            "start_distance": 16,
-            "stop_distance": 4
-          }
-        }
-      ],
       "/vanilla/behavior_pack/entities/parrot.json": [
         {
           "path": "/minecraft:entity/component_groups/minecraft:parrot_tame/minecraft:behavior.follow_owner/",
@@ -219,12 +182,6 @@
         "dataType": "int",
         "defaultValue": 0,
         "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
-            {
-              "path": "/minecraft:entity/components/minecraft:behavior.follow_owner/",
-              "content": 6
-            }
-          ],
           "/vanilla/behavior_pack/entities/parrot.json": [
             {
               "path": "/minecraft:entity/component_groups/minecraft:parrot_tame/minecraft:behavior.follow_owner/",
@@ -240,12 +197,6 @@
         "dataType": "float",
         "defaultValue": 1,
         "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
-            {
-              "path": "/minecraft:entity/components/minecraft:behavior.follow_owner/",
-              "content": 8
-            }
-          ],
           "/vanilla/behavior_pack/entities/parrot.json": [
             {
               "path": "/minecraft:entity/component_groups/minecraft:parrot_tame/minecraft:behavior.follow_owner/",
@@ -261,12 +212,6 @@
         "dataType": "float",
         "defaultValue": 10,
         "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
-            {
-              "path": "/minecraft:entity/components/minecraft:behavior.follow_owner/",
-              "content": 16
-            }
-          ],
           "/vanilla/behavior_pack/entities/parrot.json": [
             {
               "path": "/minecraft:entity/component_groups/minecraft:parrot_tame/minecraft:behavior.follow_owner/",
@@ -282,12 +227,6 @@
         "dataType": "float",
         "defaultValue": 2,
         "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
-            {
-              "path": "/minecraft:entity/components/minecraft:behavior.follow_owner/",
-              "content": 4
-            }
-          ],
           "/vanilla/behavior_pack/entities/parrot.json": [
             {
               "path": "/minecraft:entity/component_groups/minecraft:parrot_tame/minecraft:behavior.follow_owner/",
@@ -299,19 +238,6 @@
     ],
     "dataVersion": "1.26.20",
     "samples": {
-      "/vanilla/behavior_pack/entities/allay.json": [
-        {
-          "path": "/minecraft:entity/components/minecraft:behavior.follow_owner/",
-          "content": {
-            "can_teleport": false,
-            "priority": 6,
-            "ignore_vibration": false,
-            "speed_multiplier": 8,
-            "start_distance": 16,
-            "stop_distance": 4
-          }
-        }
-      ],
       "/vanilla/behavior_pack/entities/parrot.json": [
         {
           "path": "/minecraft:entity/component_groups/minecraft:parrot_tame/minecraft:behavior.follow_owner/",

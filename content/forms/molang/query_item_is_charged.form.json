@@ -18,7 +18,7 @@
   "generated_doNotEdit": {
     "id": "query.item_is_charged",
     "title": "Item Is Charged",
-    "description": "Takes one optional hand slot as a parameter (0 or 'main_hand' for main hand, 1 or 'off_hand' for off hand), and returns 1.0 if the item is charged in the requested slot (defaulting to the main hand if no parameter is supplied), otherwise returns 0.0.",
+    "description": "Takes one optional hand slot as a parameter (0, 'main_hand' or 'slot.weapon.mainhand' for main hand, 1, 'off_hand' or 'slot.weapon.offhand' for off hand), and returns 1.0 if the item is charged in the requested slot (defaulting to the main hand if no parameter is supplied), otherwise returns 0.0.",
     "fields": []
   }
 }

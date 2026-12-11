@@ -21,8 +21,8 @@ Returns true when the subject entity is in lava.
 |Name       |Default Value |Type |Description |Example Values |
 |:----------|:-------------|:----|:-----------|:------------- |
 | operator | equals | [Operator](#operator-choices) choices | (Optional) The comparison to apply with 'value'. | Armor Stand: `"=="` | 
-| subject | self | [Subject](#subject-choices) choices | (Optional) The subject of this filter test. | Allay: `"self"` | 
-| test | *not set* | String |  | Allay: `"in_lava"` | 
+| subject | self | [Subject](#subject-choices) choices | (Optional) The subject of this filter test. | Armor Stand: `"self"` | 
+| test | *not set* | String |  | Armor Stand: `"in_lava"` | 
 | value | true | Boolean true/false | (Optional) true or false. | Armor Stand: `true` | 
 
 ### Operator choices
@@ -66,16 +66,6 @@ At Short (using Defaults)..:
 { "test": "in_lava" }
 ```
 
-#### [Allay](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json)
-
-
-```json
-{
-  "subject": "self",
-  "test": "in_lava"
-}
-```
-
 #### [Armor Stand](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/armor_stand.json)
 
 
@@ -93,6 +83,16 @@ At Short (using Defaults)..:
 
 ```json
 {
+  "test": "in_lava"
+}
+```
+
+#### [Boat](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/boat.json)
+
+
+```json
+{
+  "subject": "self",
   "test": "in_lava"
 }
 ```

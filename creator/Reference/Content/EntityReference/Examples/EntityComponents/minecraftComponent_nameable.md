@@ -37,7 +37,7 @@ Describes the special names for this entity and the events to call when the enti
 
 ## Samples
 
-#### [Allay](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json)
+#### [Armor Stand](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/armor_stand.json)
 
 
 ```json

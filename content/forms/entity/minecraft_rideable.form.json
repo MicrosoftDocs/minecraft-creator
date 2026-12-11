@@ -471,49 +471,24 @@
           "/vanilla/behavior_pack/entities/cow.json": [
             {
               "path": "/minecraft:entity/component_groups/minecraft:cow_baby/minecraft:rideable/",
-              "content": {
-                "position": [
-                  0,
-                  1,
-                  0
-                ]
-              }
+              "content": [
+                {
+                  "position": [
+                    0,
+                    1,
+                    0
+                  ]
+                }
+              ]
             },
             {
               "path": "/minecraft:entity/component_groups/minecraft:cow_adult/minecraft:rideable/",
-              "content": {
-                "position": [
-                  0,
-                  1.15,
-                  0
-                ]
-              }
-            }
-          ],
-          "/vanilla/behavior_pack/entities/cushion.json": [
-            {
-              "path": "/minecraft:entity/components/minecraft:rideable/",
               "content": [
                 {
                   "position": [
                     0,
-                    0.0625,
+                    1.15,
                     0
-                  ],
-                  "rotate_rider_by": -90
-                }
-              ]
-            }
-          ],
-          "/vanilla/behavior_pack/entities/llama.json": [
-            {
-              "path": "/minecraft:entity/component_groups/minecraft:llama_wild/minecraft:rideable/",
-              "content": [
-                {
-                  "position": [
-                    0,
-                    1.17,
-                    -0.3
                   ]
                 }
               ]
@@ -549,13 +524,15 @@
             "family_types": [
               "baby_undead"
             ],
-            "seats": {
-              "position": [
-                0,
-                1,
-                0
-              ]
-            }
+            "seats": [
+              {
+                "position": [
+                  0,
+                  1,
+                  0
+                ]
+              }
+            ]
           }
         },
         {
@@ -565,13 +542,15 @@
             "family_types": [
               "baby_undead"
             ],
-            "seats": {
-              "position": [
-                0,
-                1.15,
-                0
-              ]
-            }
+            "seats": [
+              {
+                "position": [
+                  0,
+                  1.15,
+                  0
+                ]
+              }
+            ]
           }
         }
       ],
@@ -869,23 +848,27 @@
           "/vanilla/behavior_pack/entities/cow.json": [
             {
               "path": "/minecraft:entity/component_groups/minecraft:cow_baby/minecraft:rideable/",
-              "content": {
-                "position": [
-                  0,
-                  1,
-                  0
-                ]
-              }
+              "content": [
+                {
+                  "position": [
+                    0,
+                    1,
+                    0
+                  ]
+                }
+              ]
             },
             {
               "path": "/minecraft:entity/component_groups/minecraft:cow_adult/minecraft:rideable/",
-              "content": {
-                "position": [
-                  0,
-                  1.15,
-                  0
-                ]
-              }
+              "content": [
+                {
+                  "position": [
+                    0,
+                    1.15,
+                    0
+                  ]
+                }
+              ]
             }
           ],
           "/vanilla/behavior_pack/entities/cushion.json": [
@@ -972,13 +955,15 @@
             "family_types": [
               "baby_undead"
             ],
-            "seats": {
-              "position": [
-                0,
-                1,
-                0
-              ]
-            }
+            "seats": [
+              {
+                "position": [
+                  0,
+                  1,
+                  0
+                ]
+              }
+            ]
           }
         },
         {
@@ -988,13 +973,15 @@
             "family_types": [
               "baby_undead"
             ],
-            "seats": {
-              "position": [
-                0,
-                1.15,
-                0
-              ]
-            }
+            "seats": [
+              {
+                "position": [
+                  0,
+                  1.15,
+                  0
+                ]
+              }
+            ]
           }
         }
       ],

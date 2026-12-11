@@ -98,14 +98,6 @@
       }
     ],
     "samples": {
-      "/vanilla/behavior_pack/entities/allay.json": [
-        {
-          "path": "/minecraft:entity/components/minecraft:physics/",
-          "content": {
-            "has_gravity": false
-          }
-        }
-      ],
       "/vanilla/behavior_pack/entities/area_effect_cloud.json": [
         {
           "path": "/minecraft:entity/components/minecraft:physics/",
@@ -127,6 +119,12 @@
         }
       ],
       "/vanilla/behavior_pack/entities/bat.json": [
+        {
+          "path": "/minecraft:entity/components/minecraft:physics/",
+          "content": {}
+        }
+      ],
+      "/vanilla/behavior_pack/entities/blaze.json": [
         {
           "path": "/minecraft:entity/components/minecraft:physics/",
           "content": {}
@@ -163,14 +161,6 @@
     ],
     "dataVersion": "1.26.50",
     "samples": {
-      "/vanilla/behavior_pack/entities/allay.json": [
-        {
-          "path": "/minecraft:entity/components/minecraft:physics/",
-          "content": {
-            "has_gravity": false
-          }
-        }
-      ],
       "/vanilla/behavior_pack/entities/area_effect_cloud.json": [
         {
           "path": "/minecraft:entity/components/minecraft:physics/",
@@ -192,6 +182,12 @@
         }
       ],
       "/vanilla/behavior_pack/entities/bat.json": [
+        {
+          "path": "/minecraft:entity/components/minecraft:physics/",
+          "content": {}
+        }
+      ],
+      "/vanilla/behavior_pack/entities/blaze.json": [
         {
           "path": "/minecraft:entity/components/minecraft:physics/",
           "content": {}

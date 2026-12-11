@@ -17,8 +17,8 @@ Delay for an entity playing its sound.
 
 |Name       |Default Value |Type |Description |Example Values |
 |:----------|:-------------|:----|:-----------|:------------- |
-| event_name | ambient | String | Level sound event to be played as the ambient sound. | Allay: `"ambient"` | 
-| event_names | *not set* | Array of [Event Names](#event-names) items | List of dynamic level sound events, with conditions for choosing between them. Evaluated in order, first one wins. If none evaluate to true, 'event_name' will take precedence. | Allay: `[{"condition":"query.is_using_item","event_name":"ambient.tame"},{"condition":"!query.is_using_item","event_name":"ambient"}]`, Breeze: `[{"condition":"!query.is_on_ground","event_name":"ambient.in.air"}]` | 
+| event_name | ambient | String | Level sound event to be played as the ambient sound. | Breeze: `"ambient"` | 
+| event_names | *not set* | Array of [Event Names](#event-names) items | List of dynamic level sound events, with conditions for choosing between them. Evaluated in order, first one wins. If none evaluate to true, 'event_name' will take precedence. | Breeze: `[{"condition":"!query.is_on_ground","event_name":"ambient.in.air"}]`, Chicken: `[{"condition":"query.is_baby","event_name":"ambient.baby"}]` | 
 | range | 16 | Decimal number | Maximum time in seconds to randomly add to the ambient sound delay time. |  | 
 | value | 8 | Decimal number | Minimum time in seconds before the entity plays its ambient sound again. |  | 
 
@@ -36,27 +36,6 @@ List of dynamic level sound events, with conditions for choosing between them. E
 | event_name | *not set* | String | Level sound event to be played as the ambient sound | 
 
 ## Samples
-
-#### [Allay](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json)
-
-
-```json
-"minecraft:ambient_sound_interval": {
-  "event_name": "ambient",
-  "event_names": [
-    {
-      "condition": "query.is_using_item",
-      "event_name": "ambient.tame"
-    },
-    {
-      "condition": "!query.is_using_item",
-      "event_name": "ambient"
-    }
-  ],
-  "range": 5,
-  "value": 5
-}
-```
 
 #### [Breeze](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/breeze.json)
 

@@ -4,12 +4,12 @@ ms.author: brisch
 title: Minecraft Bedrock Editor Vibrant Visuals
 description: "Overview, settings, and usage of Vibrant Visuals in Minecraft Bedrock Editor"
 ms.service: minecraft-bedrock-edition
-ms.date: 10/14/2026
+ms.date: 11/18/2026
 ---
 
 # Vibrant Visuals in Bedrock Editor
 
-Vibrant Visuals (previously Advanced Rendering: Deferred Lighting) is a complete overhaul of the Minecraft graphics system, introduced with Editor v1.0. Use it to tune lighting, water, sky, color grading, tone mapping, shadows, and default PBR values for worlds you build in Editor.
+Vibrant Visuals (previously Advanced Rendering: Deferred Lighting) is a complete overhaul of the Minecraft graphics system, introduced with Editor v1.0. Use it to tune lighting, water, sky, color grading, tone mapping, and shadows for worlds you build in Editor.
 
 ![Vibrant Visuals Disabled](Media/VibrantVisualsScreenshots/VibrantVisualsDisabled.png)
 
@@ -32,15 +32,15 @@ Open Minecraft Editor and add Vibrant Visuals to the Action Bar to get started, 
 
 - **Chromophoric Dissolved Organic Matter (CDOM)**
 
-  Represents the organic matter suspended in the water. Increasing this value increases the strength of the organic matter’s blue wavelength absorption, turning the water yellow to yellow-brown (CDOM values range from 1 – 15).
+  Represents the organic matter suspended in the water. Increasing this value increases the strength of the organic matter’s blue wavelength absorption, turning the water yellow to yellow-brown (CDOM values range from 0 – 15).
 
 - **Chlorophyll**
 
-  Represents the amount of chlorophyll present in a body of water. Chlorophyll absorbs blue and red wavelengths, turning the water green according to the slider’s value (ranges from 1 – 10).
+  Represents the amount of chlorophyll present in a body of water. Chlorophyll absorbs blue and red wavelengths, turning the water green according to the slider’s value (ranges from 0 – 10).
 
 - **Suspended Sediment**
 
-  Represents the amount of sediment suspended in the water. Sediment absorbs blue and green light wavelengths, so adding more Suspended Sediment will turn the water red to red-brown (sediment values range from 1 – 300).
+  Represents the amount of sediment suspended in the water. Sediment absorbs blue and green light wavelengths, so adding more Suspended Sediment will turn the water red to red-brown (sediment values range from 0 – 300).
 
 ### Caustics
 
@@ -156,7 +156,7 @@ When enabled, bodies of water in your world generate waves, which you can edit b
 
 ### Emissive
 
-Use the Desaturation slider to adjust the desaturation of emissive light sources in your world. By default, Desaturation is set to 0 (the lowest value).
+Use the **Desaturation** slider to adjust the desaturation of emissive light sources in your world. The range is 0 to 1: 0 preserves the original emissive color, and increasing the value desaturates it. The loaded lighting configuration determines the starting value.
 
 ### Ambient
 
@@ -164,7 +164,7 @@ Controls how the surfaces of objects in your world are lit when no direct light 
 
 #### Sky
 
-Use the Intensity slider to adjust the brilliance of your world’s sun. By default, your world’s Intensity is set to 1 (the highest value).
+Use the **Intensity** slider to adjust ambient sky lighting. The range is 0.1 to 1, with a default of 1 (the highest value).
 
 ## Atmospheric Scattering
 

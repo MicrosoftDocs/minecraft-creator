@@ -4,7 +4,7 @@ ms.author: brisch
 title: Minecraft Bedrock Editor Fill Biomes Tool
 description: "An overview of the Fill Biomes Tool in Minecraft Bedrock Editor"
 ms.service: minecraft-bedrock-edition
-ms.date: 10/14/2026
+ms.date: 11/18/2026
 ---
 
 # Fill Biomes Tool
@@ -30,7 +30,7 @@ The Fill Biomes tool lets you reassign the biome of any region in your world wit
 
 ## Mask options
 
-The Fill Biomes tool provides two masking modes that can be used independently or together:
+The Fill Biomes tool provides biome and biome-tag lists that can contribute to the same fill:
 
 - **Mask by Biome**: Filters specific biome types. Choose between an **Allowed** list (only replace these biomes) or an **Excluded** list (replace everything except these biomes).
 
@@ -38,6 +38,11 @@ The Fill Biomes tool provides two masking modes that can be used independently o
 
 > [!TIP]
 > You can use the search feature within the mask configuration to quickly find biomes or tags to add to your allow/exclude lists.
+
+When you populate both allowed lists, a biome can match either an allowed biome or an allowed tag; it doesn't need to match both. Excluded biomes or tags take precedence over allowed matches.
+
+> [!IMPORTANT]
+> Turning off a mask control hides its list editor but doesn't clear entries you've already added. Clear any lists you no longer want to use before filling.
 
 ## Region management
 

@@ -183,12 +183,6 @@
         "defaultValue": 1,
         "dataType": "float",
         "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
-            {
-              "path": "/minecraft:entity/components/minecraft:behavior.panic/",
-              "content": 2
-            }
-          ],
           "/vanilla/behavior_pack/entities/chicken.json": [
             {
               "path": "/minecraft:entity/components/minecraft:behavior.panic/",
@@ -212,6 +206,12 @@
               "path": "/minecraft:entity/components/minecraft:behavior.panic/",
               "content": 2
             }
+          ],
+          "/vanilla/behavior_pack/entities/goat.json": [
+            {
+              "path": "/minecraft:entity/components/minecraft:behavior.panic/",
+              "content": 1
+            }
           ]
         }
       },
@@ -222,13 +222,13 @@
         "description": "As priority approaches 0, the priority is increased. The higher the priority, the sooner this behavior will be executed as a goal.",
         "dataType": "int",
         "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
+          "/vanilla/behavior_pack/entities/chicken.json": [
             {
               "path": "/minecraft:entity/components/minecraft:behavior.panic/",
               "content": 1
             }
           ],
-          "/vanilla/behavior_pack/entities/chicken.json": [
+          "/vanilla/behavior_pack/entities/cow.json": [
             {
               "path": "/minecraft:entity/components/minecraft:behavior.panic/",
               "content": 1
@@ -238,15 +238,6 @@
       }
     ],
     "samples": {
-      "/vanilla/behavior_pack/entities/allay.json": [
-        {
-          "path": "/minecraft:entity/components/minecraft:behavior.panic/",
-          "content": {
-            "priority": 1,
-            "speed_multiplier": 2
-          }
-        }
-      ],
       "/vanilla/behavior_pack/entities/chicken.json": [
         {
           "path": "/minecraft:entity/components/minecraft:behavior.panic/",
@@ -280,6 +271,15 @@
           "content": {
             "priority": 1,
             "speed_multiplier": 2
+          }
+        }
+      ],
+      "/vanilla/behavior_pack/entities/goat.json": [
+        {
+          "path": "/minecraft:entity/components/minecraft:behavior.panic/",
+          "content": {
+            "priority": 1,
+            "speed_multiplier": 1
           }
         }
       ]
@@ -2810,13 +2810,13 @@
         "dataType": "int",
         "defaultValue": 0,
         "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
+          "/vanilla/behavior_pack/entities/chicken.json": [
             {
               "path": "/minecraft:entity/components/minecraft:behavior.panic/",
               "content": 1
             }
           ],
-          "/vanilla/behavior_pack/entities/chicken.json": [
+          "/vanilla/behavior_pack/entities/cow.json": [
             {
               "path": "/minecraft:entity/components/minecraft:behavior.panic/",
               "content": 1
@@ -2842,12 +2842,6 @@
         "dataType": "float",
         "defaultValue": 1,
         "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
-            {
-              "path": "/minecraft:entity/components/minecraft:behavior.panic/",
-              "content": 2
-            }
-          ],
           "/vanilla/behavior_pack/entities/chicken.json": [
             {
               "path": "/minecraft:entity/components/minecraft:behavior.panic/",
@@ -2871,21 +2865,18 @@
               "path": "/minecraft:entity/components/minecraft:behavior.panic/",
               "content": 2
             }
+          ],
+          "/vanilla/behavior_pack/entities/goat.json": [
+            {
+              "path": "/minecraft:entity/components/minecraft:behavior.panic/",
+              "content": 1
+            }
           ]
         }
       }
     ],
     "dataVersion": "1.26.60",
     "samples": {
-      "/vanilla/behavior_pack/entities/allay.json": [
-        {
-          "path": "/minecraft:entity/components/minecraft:behavior.panic/",
-          "content": {
-            "priority": 1,
-            "speed_multiplier": 2
-          }
-        }
-      ],
       "/vanilla/behavior_pack/entities/chicken.json": [
         {
           "path": "/minecraft:entity/components/minecraft:behavior.panic/",
@@ -2919,6 +2910,15 @@
           "content": {
             "priority": 1,
             "speed_multiplier": 2
+          }
+        }
+      ],
+      "/vanilla/behavior_pack/entities/goat.json": [
+        {
+          "path": "/minecraft:entity/components/minecraft:behavior.panic/",
+          "content": {
+            "priority": 1,
+            "speed_multiplier": 1
           }
         }
       ]

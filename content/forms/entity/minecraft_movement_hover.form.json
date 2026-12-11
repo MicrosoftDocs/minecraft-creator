@@ -49,13 +49,6 @@
       }
     ],
     "dataVersion": "1.26.60",
-    "samples": {
-      "/vanilla/behavior_pack/entities/allay.json": [
-        {
-          "path": "/minecraft:entity/components/minecraft:movement.hover/",
-          "content": {}
-        }
-      ]
-    }
+    "samples": {}
   }
 }

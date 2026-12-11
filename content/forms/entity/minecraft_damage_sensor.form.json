@@ -354,31 +354,6 @@
           ]
         },
         "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
-            {
-              "path": "/minecraft:entity/components/minecraft:damage_sensor/",
-              "content": [
-                {
-                  "deals_damage": "no",
-                  "on_damage": {
-                    "filters": {
-                      "all_of": [
-                        {
-                          "subject": "other",
-                          "test": "is_family",
-                          "value": "player"
-                        },
-                        {
-                          "subject": "other",
-                          "test": "is_owner"
-                        }
-                      ]
-                    }
-                  }
-                }
-              ]
-            }
-          ],
           "/vanilla/behavior_pack/entities/bat.json": [
             {
               "path": "/minecraft:entity/components/minecraft:damage_sensor/",
@@ -424,33 +399,6 @@
       }
     ],
     "samples": {
-      "/vanilla/behavior_pack/entities/allay.json": [
-        {
-          "path": "/minecraft:entity/components/minecraft:damage_sensor/",
-          "content": {
-            "triggers": [
-              {
-                "deals_damage": "no",
-                "on_damage": {
-                  "filters": {
-                    "all_of": [
-                      {
-                        "subject": "other",
-                        "test": "is_family",
-                        "value": "player"
-                      },
-                      {
-                        "subject": "other",
-                        "test": "is_owner"
-                      }
-                    ]
-                  }
-                }
-              }
-            ]
-          }
-        }
-      ],
       "/vanilla/behavior_pack/entities/bat.json": [
         {
           "path": "/minecraft:entity/components/minecraft:damage_sensor/",
@@ -499,6 +447,17 @@
         }
       ],
       "/vanilla/behavior_pack/entities/chicken.json": [
+        {
+          "path": "/minecraft:entity/components/minecraft:damage_sensor/",
+          "content": {
+            "triggers": {
+              "cause": "fall",
+              "deals_damage": "no"
+            }
+          }
+        }
+      ],
+      "/vanilla/behavior_pack/entities/ender_dragon.json": [
         {
           "path": "/minecraft:entity/components/minecraft:damage_sensor/",
           "content": {

@@ -20,16 +20,18 @@ Compels an entity to look at the player by rotating the `head` bone pose within 
 
 |Name       |Default Value |Type |Description |Example Values |
 |:----------|:-------------|:----|:-----------|:------------- |
-| angle_of_view_horizontal | 360 | Integer number | The angle in degrees that the mob can see rotated on the Y-axis (left-right). Value must be <= 360. | Ravager: `45` | 
-| angle_of_view_vertical | 360 | Integer number | The angle in degrees that the mob can see rotated on the X-axis (up-down). Value must be <= 360. |  | 
+| angle_of_view_horizontal | 360 | Integer number | The horizontal (left-right) angle of view, in degrees, within which the mob can see a target. Value must be <= 360. | Ravager: `45` | 
+| angle_of_view_vertical | 360 | Integer number | The vertical (up-down) angle of view, in degrees, within which the mob can see a target. Value must be <= 360. |  | 
 | control_flags | [] | [Control Flags](#control-flags-choices) choices |  |  | 
-| look_distance | 8 | Decimal number | The distance in blocks from which the entity will look at the nearest entity. | Bogged: `8`, Breeze: `16`, Cave Spider: `6` | 
-| look_time | {"max":4,"min":2} | [Look Time](#legacy-floatrange) item | Time range to look at the nearest entity. | Zombie Horse: `[2,4]`, Campghost: `[0,100]` | 
+| look_distance | 8 | Decimal number | The maximum distance, in blocks, at which the mob will look at the nearest entity matching the filters. | Bogged: `8`, Breeze: `16`, Cave Spider: `6` | 
+| look_time | {"max":4,"min":2} | [Look Time](#legacy-floatrange) item | The range of time, in seconds, that the mob keeps looking at the nearest entity matching the filters. | Zombie Horse: `[2,4]`, Campghost: `[0,100]` | 
 | max_look_time | *not set* | Decimal number |  | Armadillo: `80` | 
 | min_look_time | *not set* | Decimal number |  | Armadillo: `40` | 
 | priority | 0 | Integer number | As priority approaches 0, the priority is increased. The higher the priority, the sooner this behavior will be executed as a goal. | Allay: `8`, Armadillo: `7`, Axolotl: `10` | 
-| probability | 0.019999999552965164 | Decimal number | The probability of looking at the target. A value of 1.00 is 100%. Value must be <= 1. | Allay: `0.02`, Elder Guardian: `0.01`, Enderman: `8` | 
+| probability | 0.019999999552965164 | Decimal number | The probability, from 0.0 to 1.0, that the mob starts looking at a target. A value of 1.0 is 100%. Value must be <= 1. | Allay: `0.02`, Elder Guardian: `0.01`, Enderman: `8` | 
 | target_distance | *not set* | Decimal number |  | Allay: `6` | 
+| turn_speed_horizontal | 200 | Decimal number | The maximum speed, in degrees per second, at which the mob turns its head left or right (yaw) toward the target. Value must be <= 3600. |  | 
+| turn_speed_vertical | 800 | Decimal number | The maximum speed, in degrees per second, at which the mob turns its head up or down (pitch) toward the target. Value must be <= 3600. |  | 
 
 ### Control Flags choices
 
@@ -51,17 +53,6 @@ Compels an entity to look at the player by rotating the `head` bone pose within 
 | min | 0 | Decimal number |  | 
 
 ## Samples
-
-#### [Allay](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json)
-
-
-```json
-"minecraft:behavior.look_at_player": {
-  "priority": 8,
-  "target_distance": 6,
-  "probability": 0.02
-}
-```
 
 #### [Bogged](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/bogged.json)
 
@@ -90,6 +81,17 @@ Compels an entity to look at the player by rotating the `head` bone pose within 
 "minecraft:behavior.look_at_player": {
   "priority": 7,
   "look_distance": 6,
+  "probability": 0.02
+}
+```
+
+#### [Allay](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json)
+
+
+```json
+"minecraft:behavior.look_at_player": {
+  "priority": 8,
+  "target_distance": 6,
   "probability": 0.02
 }
 ```

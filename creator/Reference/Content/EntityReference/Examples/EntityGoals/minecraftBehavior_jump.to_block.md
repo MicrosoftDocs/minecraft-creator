@@ -21,7 +21,7 @@ Allows an entity to jump to another random block.
 |Name       |Default Value |Type |Description |Example Values |
 |:----------|:-------------|:----|:-----------|:------------- |
 | control_flags | [] | [Control Flags](#control-flags-choices) choices |  |  | 
-| cooldown_range | {"max":20,"min":10} | [Cooldown Range](#legacy-floatrange) item | Minimum and maximum cooldown time-range (positive, in seconds) between each attempted jump. | Frog: `{"min":5,"max":7}`, Goat: `[30,60]` | 
+| cooldown_range | {"max":20,"min":10} | [Cooldown Range](#legacy-floatrange) item | Minimum and maximum cooldown time-range (positive, in seconds) between each attempted jump. | Frog: `{"min":5,"max":7}`, Goat: `{"min":30,"max":60}` | 
 | forbidden_blocks | [] | String | Blocks that the mob can't jump to. | Frog: `[{"name":"minecraft:water"}]` | 
 | forbidden_blocks (as Keyed set of strings) | *not set* | Keyed set of strings |  |  | 
 | max_velocity | 1.5 | Decimal number | The maximum velocity with which the mob can jump. | Frog: `1` | 
@@ -105,9 +105,9 @@ Minimum and maximum cooldown time-range (positive, in seconds) between each atte
   "minimum_path_length": 8,
   "minimum_distance": 1,
   "scale_factor": 0.6,
-  "cooldown_range": [
-    30,
-    60
-  ]
+  "cooldown_range": {
+    "min": 30,
+    "max": 60
+  }
 }
 ```

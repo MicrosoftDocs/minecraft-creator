@@ -15,7 +15,7 @@ Allows the entity to listen to vibration events. This is a largely-internal comp
 
 ## Samples
 
-#### [Allay](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json)
+#### [Warden](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/warden.json)
 
 
 ```json

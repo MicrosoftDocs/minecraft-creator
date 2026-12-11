@@ -27,21 +27,9 @@ Defines what blocks this entity can breathe in and gives them the ability to suf
 | inhale_time | 0 | Decimal number | Time in seconds to recover breath to maximum. |  | 
 | non_breathe_blocks | *not set* | Array of strings | List of blocks this entity cannot breathe in, in addition to the selected items above. |  | 
 | suffocate_time | -20 | Integer number | Time in seconds between suffocation damage. |  | 
-| suffocateTime | *not set* | Decimal number |  |  | 
 | total_supply | 15 | Integer number | Time in seconds the entity can hold its breath. | Bat: `15` | 
-| totalSupply | *not set* | Decimal number |  | Allay: `15` | 
 
 ## Samples
-
-#### [Allay](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json)
-
-
-```json
-"minecraft:breathable": {
-  "suffocateTime": 0,
-  "totalSupply": 15
-}
-```
 
 #### [Bat](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/bat.json)
 
@@ -61,5 +49,15 @@ Defines what blocks this entity can breathe in and gives them the ability to suf
   "breathes_water": true,
   "suffocate_time": 0,
   "total_supply": 15
+}
+```
+
+#### [Chicken](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/chicken.json)
+
+
+```json
+"minecraft:breathable": {
+  "total_supply": 15,
+  "suffocate_time": 0
 }
 ```

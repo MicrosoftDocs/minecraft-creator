@@ -2808,14 +2808,14 @@
       {
         "id": "minecraft:behavior.look_at_target",
         "title": "Look At Target Minecraft Behavior",
-        "description": "Allows the mob to look at the entity they are targeting.",
+        "description": "Allows the mob to look at the entity it is targeting.",
         "dataType": "object",
         "subFormId": "entity/minecraft_behavior_look_at_target"
       },
       {
         "id": "minecraft:behavior.look_at_trading_player",
         "title": "Look At Trading Player Minecraft Behavior",
-        "description": "Allows the mob to look at the player they are trading with.",
+        "description": "Allows the mob to look at the player it is trading with.",
         "dataType": "object",
         "subFormId": "entity/minecraft_behavior_look_at_trading_player"
       },
@@ -3389,8 +3389,9 @@
       {
         "id": "minecraft:behavior.summon_entity",
         "title": "Summon Entity Minecraft Behavior",
-        "description": "Allows the mob to attack the player by summoning other entities.",
+        "description": "Allows a mob to select and perform a weighted sequence of entity summons.",
         "dataType": "object",
+        "technicalDescription": "`toward_target` and `away_from_target` facings require `require_target_to_start` and `require_target_to_continue` to be `true`. The `weight` values of all summon choices must add up to at most 2147483647. `snap_to_ground_reach` is required when a summon step uses `shape_y_offset` or the `sphere` shape.",
         "subFormId": "entity/minecraft_behavior_summon_entity"
       },
       {
@@ -3986,6 +3987,11 @@
         "subFormId": "entity/minecraft_ignore_cannot_be_attacked"
       },
       {
+        "id": "minecraft:immovable",
+        "title": "Minecraft Immovable",
+        "dataType": "object"
+      },
+      {
         "id": "minecraft:input_ground_controlled",
         "title": "Minecraft Input Ground Controlled",
         "dataType": "object"
@@ -4178,29 +4184,6 @@
       {
         "id": "minecraft:mark_variant",
         "title": "Minecraft Mark Variant",
-        "description": "Dynamic value",
-        "dataType": "object"
-      },
-      {
-        "id": "minecraft:memory_behavior.flee_threat",
-        "title": "Flee Threat Minecraft Memory Behavior",
-        "description": "Dynamic value",
-        "dataType": "object"
-      },
-      {
-        "id": "minecraft:memory_behavior.follow_target",
-        "title": "Follow Target Minecraft Memory Behavior",
-        "description": "Dynamic value",
-        "dataType": "object"
-      },
-      {
-        "id": "minecraft:memory_sensor.game_event",
-        "title": "Game Event Minecraft Memory Sensor",
-        "dataType": "object"
-      },
-      {
-        "id": "minecraft:memory_sensor.in_range_of_entity",
-        "title": "In Range Of Entity Minecraft Memory Sensor",
         "description": "Dynamic value",
         "dataType": "object"
       },
@@ -4506,6 +4489,7 @@
         "title": "Minecraft Projectile",
         "description": "Turns the entity into a projectile: a thrown or shot entity that flies along a ballistic arc and reacts when it impacts a block, a fluid, or another entity.",
         "dataType": "object",
+        "technicalDescription": "`on_expire` requires `lifetime`.",
         "subFormId": "entity/minecraft_projectile"
       },
       {
@@ -4844,7 +4828,7 @@
         "subFormId": "entity/minecraft_wither_target_highest_damage"
       }
     ],
-    "dataVersion": "1.26.70"
+    "dataVersion": "1.27.0"
   },
   "description": "Registry of all available entity components that define mob capabilities. Components cover health, movement, combat, AI goals, interactions, physics, sensing, and rendering. Entities combine components to create unique creatures—adding minecraft:health for durability, minecraft:behavior.melee_attack for combat, or minecraft:rideable for mounts."
 }

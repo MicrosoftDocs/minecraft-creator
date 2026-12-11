@@ -25,8 +25,7 @@
         "id": "lock_rider_rotation",
         "title": "Lock Rider Rotation",
         "description": "Angle in degrees that a rider is allowed to rotate while riding this entity. Omit this property for no limit.",
-        "dataType": "float",
-        "defaultValue": 181
+        "dataType": "float"
       },
       {
         "id": "max_rider_count",
@@ -87,7 +86,6 @@
         "title": "Rotate Rider By",
         "description": "Offset to rotate riders by.",
         "dataType": "keyedStringCollection",
-        "defaultValue": 0,
         "alternates": [
           {
             "id": "rotate_rider_by",

@@ -104,6 +104,12 @@
         "dataType": "minecraftEventTrigger"
       },
       {
+        "id": "trigger_on_end_when_interrupted",
+        "title": "Trigger On End When Interrupted",
+        "description": "Whether the 'on_end' events run when another goal interrupts this goal before its duration elapses.",
+        "dataType": "boolean"
+      },
+      {
         "id": "priority",
         "title": "Priority",
         "hideSamples": true,
@@ -278,6 +284,13 @@
             }
           ]
         }
+      },
+      {
+        "id": "trigger_on_end_when_interrupted",
+        "title": "Trigger On End When Interrupted",
+        "description": "Whether the 'on_end' events run when another goal interrupts this goal before its duration elapses.",
+        "dataType": "boolean",
+        "defaultValue": true
       }
     ],
     "dataVersion": "1.26.0",

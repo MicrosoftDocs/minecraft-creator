@@ -423,6 +423,11 @@
       "source_path": "Documents/CommandsNewExecute.md",
       "redirect_url": "/minecraft/creator/documents/commandspopularcommands#execute",
       "redirect_document_id": false
+    },
+    {
+      "source_path": "Documents/components-tutorial.md",
+      "redirect_url": "/minecraft/creator/documents/scripting/components-tutorial",
+      "redirect_document_id": false
     }
   ]
 }
