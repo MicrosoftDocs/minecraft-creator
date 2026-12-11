@@ -4,7 +4,7 @@ ms.author: brisch
 title: Minecraft Bedrock Editor Modes
 description: "An overview of Tool Mode and Crosshair Mode in Minecraft Bedrock Editor"
 ms.service: minecraft-bedrock-edition
-ms.date: 10/14/2026
+ms.date: 11/18/2026
 ---
 
 # Tool Mode and Crosshair Mode
@@ -61,10 +61,9 @@ Editor has its own file type for projects: .mcproject. These files always open i
 
 ![The import button has an arrow icon on it and is next to the Create New Project button](Media/editor_overview_import_button.png)
 
-Navigate to a .mcworld, .mctemplate, or .mcproject file.
-After the file is imported, it is converted to an .mcproject file.
+Navigate to a `.mcworld`, `.mctemplate`, or `.mcproject` file. Importing creates a local Editor project, not an exported `.mcproject` archive. To create an archive of the editable project, use **Backup Editor Project**.
 
-Visit [Minecraft File Types](../MinecraftFileExtensions.md) to learn more about Minecraft file types like .mcproject and .mcworld.
+For step-by-step instructions, see [Import a world or project](EditorWorkflow.md#import-a-world-or-project). For the archive created by each export option, see [Choose an export type](EditorWorkflow.md#choose-an-export-type).
 
 - **Settings** - Opens **Control**, **Interface**, and **World View** settings. Change the movement speed multiplier under Control, UI Scale/Font/Theme under Interface, or chunk boundaries and other visualization options under World View. See [Editor Settings](EditorSettings.md).
 
@@ -97,6 +96,10 @@ Check out our other guide for a complete list of the [Bedrock Editor hotkeys](Ed
 
 - **Structures** - Opens the Structures panel.
 
+- **Guide Planes** - Opens the panel for creating and managing shared reference planes. See [Guide Planes](EditorGuidePlanes.md).
+
+- **Realms Hub** - Available while editing a Realm-hosted project.
+
 
 ### World
 
@@ -113,6 +116,8 @@ Check out our other guide for a complete list of the [Bedrock Editor hotkeys](Ed
 - **Weather**
 
 - **Biome Data Assignment** - Opens the Fill Biomes tool.
+
+- **Annotations** - Opens **Annotation Management** for shared notes, drawings, and comments. See [Annotations](EditorAnnotations.md).
 
 For more information about World Options, take a look at [Editor World Options](EditorWorldOptions.md).
 

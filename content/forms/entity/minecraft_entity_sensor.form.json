@@ -75,10 +75,17 @@
               "dataType": "int"
             },
             {
-              "id": "range",
-              "title": "Range",
+              "id": "range_max",
+              "title": "Range Max",
               "description": "The maximum horizontal and vertical distance another entity can be from this and have the filters checked against it.",
               "defaultValue": "[10, 10]",
+              "dataType": "point2"
+            },
+            {
+              "id": "range_min",
+              "title": "Range Min",
+              "description": "The minimum horizontal and vertical distance another entity has to be from this and have the filters checked against it.",
+              "defaultValue": "[0, 0]",
               "dataType": "point2"
             },
             {
@@ -89,11 +96,30 @@
               "dataType": "boolean"
             },
             {
+              "id": "shape",
+              "title": "Shape",
+              "description": "Shape of the area around the entity: `box`, `sphere`, `cylinder` or `ellipsoid`. For `box`, `cylinder` and `ellipsoid`, the ranges are horizontal and vertical distances; `sphere` uses only the horizontal distance as its radius.",
+              "defaultValue": "box",
+              "dataType": "string"
+            },
+            {
+              "id": "trigger_for_each_entity",
+              "title": "Trigger For Each Entity",
+              "description": "Trigger the event for each entity that meets the conditions.",
+              "defaultValue": false,
+              "dataType": "boolean"
+            },
+            {
               "id": "y_offset",
               "title": "y Offset",
               "description": "Vertical offset applied to the entity's position when computing the distance from other entities.",
               "defaultValue": 0,
               "dataType": "float"
+            },
+            {
+              "id": "range",
+              "title": "Range",
+              "dataType": "string"
             }
           ]
         },

@@ -73,11 +73,11 @@ One of the best things about Minecraft is our large, passionate community of cre
 * Bedrock.dev also hosts two Discord communities for Bedrock developers, [Bedrock Add-Ons](https://discord.gg/46JUdQb) and [Bedrock OSS](https://discord.gg/XjV87YN).
 * Blockbench's developers run a [Blockbench Discord](https://discord.gg/blockbench) for their users.
 * The [Minecraft Wiki](https://minecraft.wiki) is a huge, comprehensive community-run wiki full of information about creating content for both Java and Bedrock Editions.
-* There's a community-run [Minecraft Subreddit](https://reddit.com/r/Minecraft).
+* There's a community-run [Minecraft Subreddit](https://www.reddit.com/r/Minecraft/).
 
 ## Tools
 
-Of course, every creator can level up by using tools for creating their own Minecraft games and experiences. In addition to Mojang-driven tools such as the [Bedrock Editor](./EditorOverview.md) or the [Visual Studio Code Debugger](./ScriptDeveloperTools.md), we recommend you check out the [commonly used tools](./CommonlyUsedTools.md) article for more recommendations on Minecraft tools from the community.
+Of course, every creator can level up by using tools for creating their own Minecraft games and experiences. In addition to Mojang-driven tools such as the [Bedrock Editor](./BedrockEditor/EditorOverview.md) or the [Visual Studio Code Debugger](./ScriptDeveloperTools.md), we recommend you check out the [commonly used tools](./CommonlyUsedTools.md) article for more recommendations on Minecraft tools from the community.
 
 ## Network protocol documentation
 

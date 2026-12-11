@@ -122,12 +122,6 @@
       }
     ],
     "samples": {
-      "/vanilla/behavior_pack/entities/allay.json": [
-        {
-          "path": "/minecraft:entity/components/minecraft:nameable/",
-          "content": {}
-        }
-      ],
       "/vanilla/behavior_pack/entities/armor_stand.json": [
         {
           "path": "/minecraft:entity/components/minecraft:nameable/",
@@ -147,6 +141,12 @@
         }
       ],
       "/vanilla/behavior_pack/entities/bogged.json": [
+        {
+          "path": "/minecraft:entity/components/minecraft:nameable/",
+          "content": {}
+        }
+      ],
+      "/vanilla/behavior_pack/entities/breeze.json": [
         {
           "path": "/minecraft:entity/components/minecraft:nameable/",
           "content": {}

@@ -73,12 +73,6 @@
         "description": "As priority approaches 0, the priority is increased. The higher the priority, the sooner this behavior will be executed as a goal.",
         "dataType": "int",
         "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
-            {
-              "path": "/minecraft:entity/components/minecraft:behavior.random_look_around/",
-              "content": 8
-            }
-          ],
           "/vanilla/behavior_pack/entities/blaze.json": [
             {
               "path": "/minecraft:entity/components/minecraft:behavior.random_look_around/",
@@ -86,6 +80,12 @@
             }
           ],
           "/vanilla/behavior_pack/entities/bogged.json": [
+            {
+              "path": "/minecraft:entity/components/minecraft:behavior.random_look_around/",
+              "content": 8
+            }
+          ],
+          "/vanilla/behavior_pack/entities/breeze.json": [
             {
               "path": "/minecraft:entity/components/minecraft:behavior.random_look_around/",
               "content": 8
@@ -101,14 +101,6 @@
       }
     ],
     "samples": {
-      "/vanilla/behavior_pack/entities/allay.json": [
-        {
-          "path": "/minecraft:entity/components/minecraft:behavior.random_look_around/",
-          "content": {
-            "priority": 8
-          }
-        }
-      ],
       "/vanilla/behavior_pack/entities/blaze.json": [
         {
           "path": "/minecraft:entity/components/minecraft:behavior.random_look_around/",
@@ -138,6 +130,14 @@
           "path": "/minecraft:entity/components/minecraft:behavior.random_look_around/",
           "content": {
             "priority": 7
+          }
+        }
+      ],
+      "/vanilla/behavior_pack/entities/chicken.json": [
+        {
+          "path": "/minecraft:entity/components/minecraft:behavior.random_look_around/",
+          "content": {
+            "priority": 8
           }
         }
       ]
@@ -200,12 +200,6 @@
         "dataType": "int",
         "defaultValue": 0,
         "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
-            {
-              "path": "/minecraft:entity/components/minecraft:behavior.random_look_around/",
-              "content": 8
-            }
-          ],
           "/vanilla/behavior_pack/entities/blaze.json": [
             {
               "path": "/minecraft:entity/components/minecraft:behavior.random_look_around/",
@@ -213,6 +207,12 @@
             }
           ],
           "/vanilla/behavior_pack/entities/bogged.json": [
+            {
+              "path": "/minecraft:entity/components/minecraft:behavior.random_look_around/",
+              "content": 8
+            }
+          ],
+          "/vanilla/behavior_pack/entities/breeze.json": [
             {
               "path": "/minecraft:entity/components/minecraft:behavior.random_look_around/",
               "content": 8
@@ -232,18 +232,36 @@
         "description": "The probability of randomly looking around.",
         "dataType": "float",
         "defaultValue": 0.019999999552965164
+      },
+      {
+        "id": "turn_speed_horizontal",
+        "title": "Turn Speed Horizontal",
+        "description": "The maximum speed, in degrees per second, at which the mob turns its head left or right (yaw) toward the random direction.",
+        "dataType": "float",
+        "defaultValue": 3600,
+        "validity": [
+          {
+            "comparison": "<=",
+            "value": 3600
+          }
+        ]
+      },
+      {
+        "id": "turn_speed_vertical",
+        "title": "Turn Speed Vertical",
+        "description": "The maximum speed, in degrees per second, at which the mob turns its head up or down (pitch) toward the random direction.",
+        "dataType": "float",
+        "defaultValue": 3600,
+        "validity": [
+          {
+            "comparison": "<=",
+            "value": 3600
+          }
+        ]
       }
     ],
     "dataVersion": "1.26.30",
     "samples": {
-      "/vanilla/behavior_pack/entities/allay.json": [
-        {
-          "path": "/minecraft:entity/components/minecraft:behavior.random_look_around/",
-          "content": {
-            "priority": 8
-          }
-        }
-      ],
       "/vanilla/behavior_pack/entities/blaze.json": [
         {
           "path": "/minecraft:entity/components/minecraft:behavior.random_look_around/",
@@ -273,6 +291,14 @@
           "path": "/minecraft:entity/components/minecraft:behavior.random_look_around/",
           "content": {
             "priority": 7
+          }
+        }
+      ],
+      "/vanilla/behavior_pack/entities/chicken.json": [
+        {
+          "path": "/minecraft:entity/components/minecraft:behavior.random_look_around/",
+          "content": {
+            "priority": 8
           }
         }
       ]

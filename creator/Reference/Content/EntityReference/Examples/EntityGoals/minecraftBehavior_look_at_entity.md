@@ -20,15 +20,17 @@ Compels an entity to look at a specific entity by rotating the `head` bone pose 
 
 |Name       |Default Value |Type |Description |Example Values |
 |:----------|:-------------|:----|:-----------|:------------- |
-| angle_of_view_horizontal | 360 | Integer number | The angle in degrees that the mob can see rotated on the Y-axis (left-right). Value must be <= 360. | Ravager: `45` | 
-| angle_of_view_vertical | 360 | Integer number | The angle in degrees that the mob can see rotated on the X-axis (up-down). Value must be <= 360. |  | 
+| angle_of_view_horizontal | 360 | Integer number | The horizontal (left-right) angle of view, in degrees, within which the mob can see a target. Value must be <= 360. | Ravager: `45` | 
+| angle_of_view_vertical | 360 | Integer number | The vertical (up-down) angle of view, in degrees, within which the mob can see a target. Value must be <= 360. |  | 
 | control_flags | [] | [Control Flags](#control-flags-choices) choices |  |  | 
-| filters (Filters) | {"AND":null,"NOT":null,"OR":null,"all":null,"all_of":null,"any":null,"any_of":null,"none_of":null} | [Filters](#filters) item | Filter to determine the conditions for this mob to look at the entity | Evocation Illager: `{"test":"is_family","subject":"other","value":"mob"}` | 
+| filters (Filters) | {"AND":null,"NOT":null,"OR":null,"all":null,"all_of":null,"any":null,"any_of":null,"none_of":null} | [Filters](#filters) item | Filters that determine which entities the mob can look at. | Evocation Illager: `{"test":"is_family","subject":"other","value":"mob"}` | 
 | filters (Alternate 1) | *not set* | Object |  |  | 
-| look_distance | 8 | Decimal number | The distance in blocks from which the entity will look at the nearest entity. | Evocation Illager: `8`, Vex: `6` | 
-| look_time | {"max":4,"min":2} | [Look Time](#legacy-floatrange) item | Time range to look at the nearest entity. |  | 
+| look_distance | 8 | Decimal number | The maximum distance, in blocks, at which the mob will look at the nearest entity matching the filters. | Evocation Illager: `8`, Vex: `6` | 
+| look_time | {"max":4,"min":2} | [Look Time](#legacy-floatrange) item | The range of time, in seconds, that the mob keeps looking at the nearest entity matching the filters. |  | 
 | priority | 0 | Integer number | As priority approaches 0, the priority is increased. The higher the priority, the sooner this behavior will be executed as a goal. | Evocation Illager: `10`, Vex: `9` | 
-| probability | 0.019999999552965164 | Decimal number | The probability of looking at the target. A value of 1.00 is 100%. Value must be <= 1. | Vex: `0.02` | 
+| probability | 0.019999999552965164 | Decimal number | The probability, from 0.0 to 1.0, that the mob starts looking at a target. A value of 1.0 is 100%. Value must be <= 1. | Vex: `0.02` | 
+| turn_speed_horizontal | 200 | Decimal number | The maximum speed, in degrees per second, at which the mob turns its head left or right (yaw) toward the target. Value must be <= 3600. |  | 
+| turn_speed_vertical | 800 | Decimal number | The maximum speed, in degrees per second, at which the mob turns its head up or down (pitch) toward the target. Value must be <= 3600. |  | 
 
 ### Control Flags choices
 

@@ -19,7 +19,7 @@ Defines what events to call when this entity is damaged by specific entities or 
 |:----------|:-------------|:----|:-----------|:------------- |
 | deals_damage | false | [Deals Damage](#deals-damage-choices) choices | Defines how received damage affects the entity. |  | 
 | deals_damage (Alternate 1) | false | Boolean true/false |  |  | 
-| triggers (Damage Sensor Trigger) | *not set* | [Triggers](#triggers) item | List of triggers with the events to call when taking specific kinds of damage. | Allay: `[{"deals_damage":"no","on_damage":{"filters":{"all_of":[{"subject":"other","test":"is_family","value":"player"},{"subject":"other","test":"is_owner"}]}}}]`, Bat: `{"cause":"fall","deals_damage":"no"}`, Breeze: `[{"cause":"fall","deals_damage":"no"},{"cause":"projectile","on_damage":{"filters":{"operator":"!=","test":"is_family","subject":"damager","value":"wind_charge"}},"deals_damage":"no"}]` | 
+| triggers (Damage Sensor Trigger) | *not set* | [Triggers](#triggers) item | List of triggers with the events to call when taking specific kinds of damage. | Bat: `{"cause":"fall","deals_damage":"no"}`, Breeze: `[{"cause":"fall","deals_damage":"no"},{"cause":"projectile","on_damage":{"filters":{"operator":"!=","test":"is_family","subject":"damager","value":"wind_charge"}},"deals_damage":"no"}]` | 
 | triggers (as Object) | *not set* | Object |  |  | 
 
 ### Deals Damage choices
@@ -50,34 +50,6 @@ Defines what events to call when this entity is damaged by specific entities or 
 | on_damage_sound_event | *not set* | Minecraft Event Reference | Defines what sound to play when the on_damage filters are met. | 
 
 ## Samples
-
-#### [Allay](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json)
-
-
-```json
-"minecraft:damage_sensor": {
-  "triggers": [
-    {
-      "deals_damage": "no",
-      "on_damage": {
-        "filters": {
-          "all_of": [
-            {
-              "subject": "other",
-              "test": "is_family",
-              "value": "player"
-            },
-            {
-              "subject": "other",
-              "test": "is_owner"
-            }
-          ]
-        }
-      }
-    }
-  ]
-}
-```
 
 #### [Bat](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/bat.json)
 

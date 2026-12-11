@@ -168,7 +168,7 @@ ms.date: 02/11/2025
 | [minecraft:behavior.stomp_attack](EntityGoals/minecraftBehavior_stomp_attack.md)| Allows an entity to attack using stomp AoE damage behavior. |
 | [minecraft:behavior.stomp_turtle_egg](EntityGoals/minecraftBehavior_stomp_turtle_egg.md)| Allows this mob to stomp turtle eggs |
 | [minecraft:behavior.stroll_towards_village](EntityGoals/minecraftBehavior_stroll_towards_village.md)| Allows the mob to move into a random location within a village within the search range. |
-| [minecraft:behavior.summon_entity](EntityGoals/minecraftBehavior_summon_entity.md)| Allows the mob to attack the player by summoning other entities. |
+| [minecraft:behavior.summon_entity](EntityGoals/minecraftBehavior_summon_entity.md)| Allows a mob to select and perform a weighted sequence of entity summons. |
 | [minecraft:behavior.swell](EntityGoals/minecraftBehavior_swell.md)| Allows the creeper to swell up when a player is nearby. |
 | [minecraft:behavior.swim_idle](EntityGoals/minecraftBehavior_swim_idle.md)| Allows the entity go idle, if swimming. |
 | [minecraft:behavior.swim_up_for_breath](EntityGoals/minecraftBehavior_swim_up_for_breath.md)| Allows the mob to try to move to air once it is close to running out of its total breathable supply. |

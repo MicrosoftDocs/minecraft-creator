@@ -4,12 +4,14 @@
       href: index.yml
     - name: Updates and News
       items:
+      - name: 1.26.70 Update Changelog
+        href: https://feedback.minecraft.net/hc/en-us/articles/50315932701837-Minecraft-Bedrock-Edition-26-70-Changelog
       - name: 1.26.60 Update Changelog
         href: https://feedback.minecraft.net/hc/en-us/articles/49852828563853-Minecraft-Bedrock-Edition-26-60-Changelog
-      - name: 1.26.50 Update Summary
-        href: Documents/Update1.26.50.md
       - name: "Update Summary Archive"
         items:
+            - name: 1.26.50 Update Summary
+              href: Documents/Update1.26.50.md
             - name: 1.26.40 Update Summary
               href: Documents/Update1.26.40.md
             - name: 1.26.30 Update Summary
@@ -568,6 +570,10 @@
               href: Documents/BedrockEditor/EditorRealms.md
             - name: World Options
               href: Documents/BedrockEditor/EditorWorldOptions.md
+            - name: Annotations
+              href: Documents/BedrockEditor/EditorAnnotations.md
+            - name: Guide Planes
+              href: Documents/BedrockEditor/EditorGuidePlanes.md
 
             - name: Tools
               items:

@@ -38,6 +38,7 @@ Returns whether the subject entity has the same item equipped in the specified s
 | feet | Feet | |
 | hand | Hand | |
 | head | Head | |
+| interaction_hand | Interaction Hand | |
 | inventory | Inventory | |
 | leg | Leg | |
 | main_hand | Main Hand | |

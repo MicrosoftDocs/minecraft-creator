@@ -73,7 +73,7 @@
         ]
       }
     ],
-    "dataVersion": "1.26.70"
+    "dataVersion": "1.27.0"
   },
   "description": "Controls emitter lifetime events like creation and expiration."
 }

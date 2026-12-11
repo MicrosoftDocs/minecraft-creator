@@ -159,13 +159,6 @@
               "description": "The maximum distance considered during bandwidth optimizations. Any value below the max is interpolated to find optimization, and any value greater than or equal to this max results in max optimization.",
               "defaultValue": 80,
               "dataType": "float"
-            },
-            {
-              "id": "use_motion_prediction_hints",
-              "title": "Use Motion Prediction Hints",
-              "description": "When set to true, smaller motion packets will be sent during drop packet intervals, resulting in the same amount of packets being sent as without optimizations but with much less data being sent. This should be used when actors are travelling very quickly or teleporting to prevent visual oddities.",
-              "defaultValue": false,
-              "dataType": "boolean"
             }
           ]
         }
@@ -198,13 +191,6 @@
               "description": "The maximum distance considered during bandwidth optimizations. Any value below the max is interpolated to find optimization, and any value greater than or equal to this max results in max optimization.",
               "defaultValue": 80,
               "dataType": "float"
-            },
-            {
-              "id": "use_motion_prediction_hints",
-              "title": "Use Motion Prediction Hints",
-              "description": "When set to true, smaller motion packets will be sent during drop packet intervals, resulting in the same amount of packets being sent as without optimizations but with much less data being sent. This should be used when actors are travelling very quickly or teleporting to prevent visual oddities.",
-              "defaultValue": false,
-              "dataType": "boolean"
             }
           ]
         },
@@ -223,12 +209,6 @@
       }
     ],
     "samples": {
-      "/vanilla/behavior_pack/entities/allay.json": [
-        {
-          "path": "/minecraft:entity/components/minecraft:conditional_bandwidth_optimization/",
-          "content": {}
-        }
-      ],
       "/vanilla/behavior_pack/entities/area_effect_cloud.json": [
         {
           "path": "/minecraft:entity/components/minecraft:conditional_bandwidth_optimization/",
@@ -254,6 +234,12 @@
         }
       ],
       "/vanilla/behavior_pack/entities/bat.json": [
+        {
+          "path": "/minecraft:entity/components/minecraft:conditional_bandwidth_optimization/",
+          "content": {}
+        }
+      ],
+      "/vanilla/behavior_pack/entities/blaze.json": [
         {
           "path": "/minecraft:entity/components/minecraft:conditional_bandwidth_optimization/",
           "content": {}

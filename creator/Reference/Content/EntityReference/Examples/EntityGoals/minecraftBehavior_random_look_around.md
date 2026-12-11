@@ -21,8 +21,10 @@ Allows the mob to randomly look around.
 | look_time | {"max":40,"min":20} | [Look Time](#block-intrange) item | The range of time in seconds the mob will stay looking in a random direction before looking elsewhere |  | 
 | max_angle_of_view_horizontal | 180 | Decimal number | The rightmost angle a mob can look at on the horizontal plane with respect to its initial facing direction. |  | 
 | min_angle_of_view_horizontal | -180 | Decimal number | The leftmost angle a mob can look at on the horizontal plane with respect to its initial facing direction. |  | 
-| priority | 0 | Integer number | As priority approaches 0, the priority is increased. The higher the priority, the sooner this behavior will be executed as a goal. | Allay: `8`, Blaze: `5`, Cave Spider: `7` | 
+| priority | 0 | Integer number | As priority approaches 0, the priority is increased. The higher the priority, the sooner this behavior will be executed as a goal. | Blaze: `5`, Bogged: `8`, Cave Spider: `7` | 
 | probability | 0.019999999552965164 | Decimal number | The probability of randomly looking around. |  | 
+| turn_speed_horizontal | 3600 | Decimal number | The maximum speed, in degrees per second, at which the mob turns its head left or right (yaw) toward the random direction. Value must be <= 3600. |  | 
+| turn_speed_vertical | 3600 | Decimal number | The maximum speed, in degrees per second, at which the mob turns its head up or down (pitch) toward the random direction. Value must be <= 3600. |  | 
 
 ### Control Flags choices
 
@@ -45,21 +47,21 @@ Allows the mob to randomly look around.
 
 ## Samples
 
-#### [Allay](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json)
-
-
-```json
-"minecraft:behavior.random_look_around": {
-  "priority": 8
-}
-```
-
 #### [Blaze](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/blaze.json)
 
 
 ```json
 "minecraft:behavior.random_look_around": {
   "priority": 5
+}
+```
+
+#### [Bogged](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/bogged.json)
+
+
+```json
+"minecraft:behavior.random_look_around": {
+  "priority": 8
 }
 ```
 

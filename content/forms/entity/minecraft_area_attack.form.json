@@ -238,23 +238,18 @@
         }
       },
       {
-        "id": "damage_range",
-        "title": "Damage Range",
-        "description": "How close a hostile entity must be to have the damage applied.",
-        "defaultValue": 0.2,
-        "dataType": "float",
-        "samples": {
-          "/vanilla/behavior_pack/entities/magma_cube.json": [
-            {
-              "path": "/minecraft:entity/component_groups/minecraft:slime_large/minecraft:area_attack/",
-              "content": 0.15
-            },
-            {
-              "path": "/minecraft:entity/component_groups/minecraft:slime_medium/minecraft:area_attack/",
-              "content": 0.15
-            }
-          ]
-        }
+        "id": "damage_range_max",
+        "title": "Damage Range Max",
+        "description": "The outer boundary of the damage area, measured from this entity's center, targets that intersect this shape have the damage applied, unless they also intersect `damage_range_min`.",
+        "defaultValue": "[0.2, 0.2]",
+        "dataType": "point2"
+      },
+      {
+        "id": "damage_range_min",
+        "title": "Damage Range Min",
+        "description": "The inner boundary of the damage area, measured from this entity's center, targets that intersect this shape are not damaged.",
+        "defaultValue": "[0, 0]",
+        "dataType": "point2"
       },
       {
         "id": "death_message_override",
@@ -360,11 +355,35 @@
         "dataType": "boolean"
       },
       {
+        "id": "shape",
+        "title": "Shape",
+        "description": "Shape of the area around the entity: `box`, `sphere`, `cylinder` or `ellipsoid`. For `box`, `cylinder` and `ellipsoid`, the ranges are horizontal and vertical distances; `sphere` uses only the horizontal distance as its radius.",
+        "defaultValue": "box",
+        "dataType": "string"
+      },
+      {
         "id": "use_self_as_damage_source",
         "title": "Use Self As Damage Source",
         "description": "If the entity should use itself as the damage source when attacking a target. If set to `false`, the target entity won't retaliate and its `minecraft:damage_sensor` won't be able to identify the attacker as the damage source.",
         "defaultValue": true,
         "dataType": "boolean"
+      },
+      {
+        "id": "damage_range",
+        "title": "Damage Range",
+        "dataType": "number",
+        "samples": {
+          "/vanilla/behavior_pack/entities/magma_cube.json": [
+            {
+              "path": "/minecraft:entity/component_groups/minecraft:slime_large/minecraft:area_attack/",
+              "content": 0.15
+            },
+            {
+              "path": "/minecraft:entity/component_groups/minecraft:slime_medium/minecraft:area_attack/",
+              "content": 0.15
+            }
+          ]
+        }
       }
     ],
     "samples": {

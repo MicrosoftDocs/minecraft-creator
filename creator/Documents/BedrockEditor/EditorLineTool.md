@@ -1,26 +1,26 @@
 ---
 author: cam-wilkerson
-ms.author: v-cwilkerson
+ms.author: ropoer
 title: Minecraft Bedrock Editor Line Tool
 description: "An overview of the Line Tool in Minecraft Bedrock Editor"
 ms.service: minecraft-bedrock-edition
-ms.date: 09/02/2025
+ms.date: 11/18/2026
 ---
 
 # Line Tool
 Use the Line tool to quickly draw borders, outlines, and other line-based shapes in your world.
 
-![Line Tool in Action](media/GIFs/LineTool.gif)
+![Line Tool in Action](Media/GIFs/LineTool.gif)
 
 
 ## Algorithms
 
-![Direct algorithm options](media/LineScreenshots/LineTool.png)
+![Direct algorithm options](Media/LineScreenshots/LineTool.png)
 
 -	### Direct
     Draws a straight line from your Start to End point.
 
--	### StaggeredCountour
+-	### StaggeredContour
     Draws a zig-zag line from your Start to End point.
     > [!NOTE]
     > Surface Contour is always enabled when using a Staggered Algorithm.
@@ -53,12 +53,12 @@ Line Weight sliders can be adjusted by dragging them with the mouse or pressing 
 
 
 -	### Clear All
-    Removes all items from the curent selection, resetting the cursor.
+    Removes all items from the current selection, resetting the cursor.
 
 
 ## Cursor Settings
 
-![Cursor Settings](media/SelectionScreenshots/CursorSettings.png)
+![Cursor Settings](Media/SelectionScreenshots/CursorSettings.png)
 
 ### Input Modes
 
@@ -90,12 +90,12 @@ Line Weight sliders can be adjusted by dragging them with the mouse or pressing 
 
 ## Integrated mouse functionality
 
-You can add new line segments by simply clicking where you'd like to place them. Holding **Ctrl** while you click around the world lets you create detatched points that have gizmos you can use to create new lines.
+You can add new line segments by simply clicking where you'd like to place them. Holding **Ctrl** while you click around the world lets you create detached points that have gizmos you can use to create new lines.
 
 When multiple points are selected, you can click and drag with the mouse or use the hotkeys (**Ctrl+Shift+Up/Down/Left/Right/PgUp/PgDown**) to move the entire selection.
 
   > [!NOTE]
-  > You can place up to 80 points at one time. Line segments between any two points must be under 100 blocks long.
+  > You can place up to 80 control points. New points must be within the cursor's view distance. Moving or nudging existing points can be rejected if the separation between adjacent points would exceed 100 blocks.
 
 
  

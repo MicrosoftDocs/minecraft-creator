@@ -29,20 +29,7 @@
         "id": "on_item_throw",
         "title": "Item Throw",
         "description": "Event(s) to run when this mob throws items.",
-        "dataType": "minecraftEventTrigger",
-        "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
-            {
-              "path": "/minecraft:entity/components/minecraft:behavior.go_and_give_items_to_noteblock/",
-              "content": [
-                {
-                  "event": "pickup_item_delay",
-                  "target": "self"
-                }
-              ]
-            }
-          ]
-        }
+        "dataType": "minecraftEventTrigger"
       },
       {
         "id": "reach_block_distance",
@@ -56,15 +43,7 @@
         "title": "Run Speed",
         "description": "Sets the entity's speed when running toward the block.",
         "defaultValue": 1,
-        "dataType": "float",
-        "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
-            {
-              "path": "/minecraft:entity/components/minecraft:behavior.go_and_give_items_to_noteblock/",
-              "content": 8
-            }
-          ]
-        }
+        "dataType": "float"
       },
       {
         "id": "throw_force",
@@ -77,15 +56,7 @@
         "id": "throw_sound",
         "title": "Throw Sound",
         "description": "Sound to play when this mob throws an item.",
-        "dataType": "string",
-        "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
-            {
-              "path": "/minecraft:entity/components/minecraft:behavior.go_and_give_items_to_noteblock/",
-              "content": "item_thrown"
-            }
-          ]
-        }
+        "dataType": "string"
       },
       {
         "id": "vertical_throw_mul",
@@ -99,35 +70,10 @@
         "title": "Priority",
         "hideSamples": true,
         "description": "As priority approaches 0, the priority is increased. The higher the priority, the sooner this behavior will be executed as a goal.",
-        "dataType": "int",
-        "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
-            {
-              "path": "/minecraft:entity/components/minecraft:behavior.go_and_give_items_to_noteblock/",
-              "content": 3
-            }
-          ]
-        }
+        "dataType": "int"
       }
     ],
-    "samples": {
-      "/vanilla/behavior_pack/entities/allay.json": [
-        {
-          "path": "/minecraft:entity/components/minecraft:behavior.go_and_give_items_to_noteblock/",
-          "content": {
-            "on_item_throw": [
-              {
-                "event": "pickup_item_delay",
-                "target": "self"
-              }
-            ],
-            "priority": 3,
-            "run_speed": 8,
-            "throw_sound": "item_thrown"
-          }
-        }
-      ]
-    }
+    "samples": {}
   },
   "generatedFromSchema_doNotEdit": {
     "id": "minecraft:behavior.go_and_give_items_to_noteblock",
@@ -168,34 +114,13 @@
         "description": "Event(s) to run when this mob throws items.",
         "dataType": "objectArray",
         "defaultValue": [],
-        "subFormId": "entity/actordefinitiontrigger",
-        "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
-            {
-              "path": "/minecraft:entity/components/minecraft:behavior.go_and_give_items_to_noteblock/",
-              "content": [
-                {
-                  "event": "pickup_item_delay",
-                  "target": "self"
-                }
-              ]
-            }
-          ]
-        }
+        "subFormId": "entity/actordefinitiontrigger"
       },
       {
         "id": "priority",
         "title": "Priority",
         "dataType": "int",
-        "defaultValue": 0,
-        "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
-            {
-              "path": "/minecraft:entity/components/minecraft:behavior.go_and_give_items_to_noteblock/",
-              "content": 3
-            }
-          ]
-        }
+        "defaultValue": 0
       },
       {
         "id": "reach_block_distance",
@@ -209,15 +134,7 @@
         "title": "Run Speed",
         "description": "Sets the entity's speed when running toward the block.",
         "dataType": "float",
-        "defaultValue": 1,
-        "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
-            {
-              "path": "/minecraft:entity/components/minecraft:behavior.go_and_give_items_to_noteblock/",
-              "content": 8
-            }
-          ]
-        }
+        "defaultValue": 1
       },
       {
         "id": "throw_force",
@@ -2538,15 +2455,7 @@
             "title": "Wind charge.burst"
           }
         ],
-        "mustMatchChoices": true,
-        "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
-            {
-              "path": "/minecraft:entity/components/minecraft:behavior.go_and_give_items_to_noteblock/",
-              "content": "item_thrown"
-            }
-          ]
-        }
+        "mustMatchChoices": true
       },
       {
         "id": "vertical_throw_mul",
@@ -2557,23 +2466,6 @@
       }
     ],
     "dataVersion": "1.26.20",
-    "samples": {
-      "/vanilla/behavior_pack/entities/allay.json": [
-        {
-          "path": "/minecraft:entity/components/minecraft:behavior.go_and_give_items_to_noteblock/",
-          "content": {
-            "on_item_throw": [
-              {
-                "event": "pickup_item_delay",
-                "target": "self"
-              }
-            ],
-            "priority": 3,
-            "run_speed": 8,
-            "throw_sound": "item_thrown"
-          }
-        }
-      ]
-    }
+    "samples": {}
   }
 }

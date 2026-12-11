@@ -935,8 +935,8 @@ Listed below are the available Items for use in Minecraft: Bedrock Edition.
 | husk_spawn_egg | 468 |
 | ice | 79 |
 | ice_bomb | 612 |
-| ice_crystal | -1248 |
-| icicle | -1247 |
+| [ice_crystal](https://github.com/Mojang/bedrock-samples/blob/preview/behavior_pack/items/ice_crystal.json) | -1248 |
+| [icicle](https://github.com/Mojang/bedrock-samples/blob/preview/behavior_pack/items/icicle.json) | -1247 |
 | infested_chiseled_stone_bricks | -862 |
 | infested_cobblestone | -858 |
 | infested_cracked_stone_bricks | -861 |

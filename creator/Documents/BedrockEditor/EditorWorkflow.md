@@ -4,7 +4,7 @@ ms.author: ropoer
 title: Minecraft Bedrock Editor Workflow
 description: "A step-by-step guide for creating, importing and exporting projects and worlds in Minecraft Editor"
 ms.service: minecraft-bedrock-edition
-ms.date: 10/14/2026
+ms.date: 11/18/2026
 ---
 
 # Editor Workflow
@@ -22,7 +22,9 @@ In this guide you'll learn the following:
 > - How to use and navigate the export panel
 
 > [!NOTE]
-> Export, Test World, and Publish to Realms are local-project workflows. These commands aren't available while editing a project hosted on Realms or a Bedrock Dedicated Server.
+> **Test World** and **Publish to Realms** are local-project workflows. **Export** is also available on a Bedrock Dedicated Server when export is enabled for the editing session. These commands aren't available while editing a project hosted on Realms.
+
+For a Bedrock Dedicated Server, the server owner controls export availability with `editor-enable-export` in `server.properties`. It is disabled when the property isn't set.
 
 ## Create a project
 
@@ -49,7 +51,7 @@ Select **File** > **Export** and choose the output that matches your goal.
 The full app data path depends on the installed edition and platform. Use the output path reported when export completes rather than assuming a fixed Windows package path.
 
 > [!NOTE]
-> World exports convert a copy of the project for play and bake layout instances into that copy. Your working project's layouts remain linked. **Backup Editor Project** preserves the editable project without baking layouts or applying the playable-world settings.
+> World exports contain playable blocks for layout instances. Your working project's layouts remain linked after export. **Backup Editor Project** preserves the editable project without baking layouts or applying the playable-world settings.
 
 ## Export a playable world
 
@@ -185,7 +187,7 @@ To share your editable project or keep a separate backup, go to **File** > **Exp
 
 ## File types and locations
 
-For details about archive formats, see [Minecraft File Extensions](../MinecraftFileExtensions.md).
+For the output format and location of each export option, see [Choose an export type](#choose-an-export-type).
 
 - Import a shareable `.mcworld` into Minecraft to play it, or use Editor's import control to edit it.
 - Use a `.mcproject` backup to transfer an editable Editor project.

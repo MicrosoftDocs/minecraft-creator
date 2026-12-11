@@ -35,6 +35,7 @@ Tests for the presence of a damaged named item in the designated slot of the sub
 | feet | Feet | |
 | hand | Hand | |
 | head | Head | |
+| interaction_hand | Interaction Hand | |
 | inventory | Inventory | |
 | leg | Leg | |
 | main_hand | Main Hand | |

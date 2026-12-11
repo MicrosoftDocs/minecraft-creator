@@ -132,6 +132,8 @@
   href: is_moving.md
 - name: is_navigating
   href: is_navigating.md
+- name: is_owned_by_self
+  href: is_owned_by_self.md
 - name: is_owner
   href: is_owner.md
 - name: is_panicking

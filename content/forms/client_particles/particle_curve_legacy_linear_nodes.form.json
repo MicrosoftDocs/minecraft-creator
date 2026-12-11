@@ -1,0 +1,30 @@
+{
+  "id": "particle_curve_legacy_linear_nodes",
+  "fields": [],
+  "generatedFromSchema_doNotEdit": {
+    "id": "particle_curve_legacy_linear_nodes",
+    "title": "Client Particles Particle Curve Legacy Linear Nodes",
+    "fields": [
+      {
+        "id": "legacy",
+        "title": "Legacy",
+        "description": "Control nodes retained verbatim after pre-1.27.0 append-zero repair",
+        "dataType": "keyedStringCollection",
+        "minLength": 101,
+        "alternates": [
+          {
+            "id": "legacy",
+            "dataType": "keyedObjectCollection",
+            "subFormId": "legacy/molang_expression"
+          },
+          {
+            "id": "legacy",
+            "dataType": "float"
+          }
+        ],
+        "isRequired": true
+      }
+    ],
+    "dataVersion": "1.27.0"
+  }
+}

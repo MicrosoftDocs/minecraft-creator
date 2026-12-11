@@ -4,7 +4,7 @@ ms.author: ropoer
 title: Minecraft Bedrock Editor Pencil Tool
 description: "An overview of the Pencil Tool in Minecraft Bedrock Editor"
 ms.service: minecraft-bedrock-edition
-ms.date: 10/14/2026
+ms.date: 11/18/2026
 ---
 
 # Pencil Tool
@@ -99,6 +99,8 @@ Use the Pencil to place or erase single blocks or objects with the proper orient
 
 > [!NOTE]
 > Cursor movement, targeting, and fixed‑distance toggles follow the standard Cursor Settings shortcuts documented in the Selection tool page.
+
+When **Pencil** is active, its **Shift+E** binding toggles **Draw** and **Erase**. Tool-specific bindings are handled before viewport bindings, so don't use this key combination to increase movement speed while Pencil handles it. To change speed without switching tools, select **File** > **Settings** > **Control** and adjust **Move Speed Multiplier**.
 
 
 ## Pencil settings

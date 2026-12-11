@@ -496,10 +496,14 @@ Controls particle position and rotation using Molang expressions evaluated each 
 | input | *not set* | Keyed set of strings |  | 
 | input (as Named set of objects) | *not set* | Key/item pairs of [Input (Legacy Molang Expression)](#legacy-molang-expression) items |  | 
 | input (as Decimal number) | *not set* | Decimal number |  | 
-| nodes | *not set* | Keyed set of strings |  | 
-| nodes (as Named set of objects) | *not set* | Key/item pairs of [Nodes (Legacy Molang Expression)](#legacy-molang-expression) items |  | 
-| nodes (as Decimal number) | *not set* | Decimal number |  | 
-| type | *not set* | String |  | 
+| nodes | *not set* | Object |  | 
+| type | *not set* | [Type](#type-choices) choices |  | 
+
+### Type choices
+
+|Value       |Title |Description |
+|:-----------|:-----|:-----------|
+| linear | Linear | |
 
 ### Client Particles Particle Effect Description
 The description MUST contain an identifier and basic_render_parameters.

@@ -204,11 +204,11 @@
       {
         "id": "presets",
         "title": "Presets",
-        "description": "Defines how this entity behaves when leashed to another entity. The first preset which \"filter\" conditions are met will be applied; if none match, a default configuration is used instead.",
+        "description": "Defines how this entity behaves when leashed to another entity. The server selects the first preset whose \"filter\" conditions are met when the entity is leashed; if none match, a default configuration is used instead. The selection is retained until the entity is unleashed, including when transferring the leash to another holder.",
         "dataType": "objectArray",
         "subForm": {
           "id": "",
-          "description": "Defines how this entity behaves when leashed to another entity. The first preset which \"filter\" conditions are met will be applied; if none match, a default configuration is used instead.",
+          "description": "Defines how this entity behaves when leashed to another entity. The server selects the first preset whose \"filter\" conditions are met when the entity is leashed; if none match, a default configuration is used instead. The selection is retained until the entity is unleashed, including when transferring the leash to another holder.",
           "fields": [
             {
               "id": "filter",
@@ -307,12 +307,6 @@
       }
     ],
     "samples": {
-      "/vanilla/behavior_pack/entities/allay.json": [
-        {
-          "path": "/minecraft:entity/components/minecraft:leashable/",
-          "content": {}
-        }
-      ],
       "/vanilla/behavior_pack/entities/boat.json": [
         {
           "path": "/minecraft:entity/components/minecraft:leashable/",
@@ -371,6 +365,21 @@
         {
           "path": "/minecraft:entity/components/minecraft:leashable/",
           "content": {}
+        }
+      ],
+      "/vanilla/behavior_pack/entities/dolphin.json": [
+        {
+          "path": "/minecraft:entity/components/minecraft:leashable/",
+          "content": {
+            "presets": [
+              {
+                "soft_distance": 4,
+                "hard_distance": 6,
+                "max_distance": 10
+              }
+            ],
+            "unleash_on_removal": false
+          }
         }
       ]
     }

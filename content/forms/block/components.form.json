@@ -326,7 +326,7 @@
                 {
                   "id": "lava_flammable",
                   "title": "Lava Flammable",
-                  "description": "Determines lava fire consideration. \"always\" includes this block when lava attempts to spread fire\"\n\t\t\t\t\t\" (triggered by adjacent block changes), but normal fire-placement rules still apply. \"never\" excludes\"\n\t\t\t\t\t\" this block from that check.",
+                  "description": "Determines lava fire consideration. \"always\" includes this block when lava attempts to spread fire\"\n\t\t\t\t\t\" (triggered by adjacent block changes), but normal fire-placement rules still apply. \"never\" excludes\"\n\t\t\t\t\t\" this block from that check. The default is \"never\".",
                   "dataType": "stringEnum",
                   "defaultValue": "never",
                   "choices": [
@@ -847,7 +847,7 @@
         "subFormId": "block/vibration_properties"
       }
     ],
-    "dataVersion": "1.26.70"
+    "dataVersion": "1.27.0"
   },
   "description": "Container for all components that define custom block behavior and properties. Components control collision, selection boxes, destruction time, light emission, flammability, placement rules, crafting table functionality, and more. Combine components to create unique blocks with specific gameplay characteristics."
 }

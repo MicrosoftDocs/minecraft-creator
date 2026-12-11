@@ -1,0 +1,64 @@
+{
+  "id": "particle_curve_catmull_rom",
+  "fields": [],
+  "generatedFromSchema_doNotEdit": {
+    "id": "particle_curve_catmull_rom",
+    "title": "Client Particles Particle Curve Catmull Rom",
+    "fields": [
+      {
+        "id": "horizontal_range",
+        "title": "Horizontal Range",
+        "dataType": "keyedStringCollection",
+        "defaultValue": 1,
+        "alternates": [
+          {
+            "id": "horizontal_range",
+            "dataType": "keyedObjectCollection",
+            "subFormId": "legacy/molang_expression"
+          },
+          {
+            "id": "horizontal_range",
+            "dataType": "float"
+          }
+        ]
+      },
+      {
+        "id": "input",
+        "title": "Input",
+        "dataType": "keyedStringCollection",
+        "alternates": [
+          {
+            "id": "input",
+            "dataType": "keyedObjectCollection",
+            "subFormId": "legacy/molang_expression"
+          },
+          {
+            "id": "input",
+            "dataType": "float"
+          }
+        ],
+        "isRequired": true
+      },
+      {
+        "id": "nodes",
+        "title": "Nodes",
+        "dataType": "object",
+        "isRequired": true
+      },
+      {
+        "id": "type",
+        "title": "Type",
+        "dataType": "stringEnum",
+        "choices": [
+          {
+            "id": "catmull_rom",
+            "title": "Catmull rom"
+          }
+        ],
+        "mustMatchChoices": true,
+        "isRequired": true
+      }
+    ],
+    "dataVersion": "1.27.0"
+  }
+}

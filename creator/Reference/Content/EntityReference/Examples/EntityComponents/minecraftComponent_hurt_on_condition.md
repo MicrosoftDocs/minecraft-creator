@@ -17,7 +17,7 @@ Defines a set of conditions under which an entity should take damage.
 
 |Name       |Default Value |Type |Description |Example Values |
 |:----------|:-------------|:----|:-----------|:------------- |
-| damage_conditions | *not set* | Array of [Damage Conditions](#damage-conditions) items | List of damage conditions that when met can cause damage to the entity. | Allay: `[{"cause":"lava","damage_per_tick":4,"filters":{"subject":"self","test":"in_lava"}}]`, Armor Stand: `[{"cause":"lava","damage_per_tick":4,"filters":{"operator":"==","test":"in_lava","subject":"self","value":true}}]` | 
+| damage_conditions | *not set* | Array of [Damage Conditions](#damage-conditions) items | List of damage conditions that when met can cause damage to the entity. | Armor Stand: `[{"cause":"lava","damage_per_tick":4,"filters":{"operator":"==","test":"in_lava","subject":"self","value":true}}]`, Arrow: `[{"cause":"lava","damage_per_tick":4,"filters":{"test":"in_lava"}}]` | 
 
 ### Damage Conditions
 List of damage conditions that when met can cause damage to the entity.
@@ -34,24 +34,6 @@ List of damage conditions that when met can cause damage to the entity.
 | filters | *not set* | Minecraft filter | The set of conditions that must be satisfied before the entity takes the defined damage. | 
 
 ## Samples
-
-#### [Allay](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json)
-
-
-```json
-"minecraft:hurt_on_condition": {
-  "damage_conditions": [
-    {
-      "cause": "lava",
-      "damage_per_tick": 4,
-      "filters": {
-        "subject": "self",
-        "test": "in_lava"
-      }
-    }
-  ]
-}
-```
 
 #### [Armor Stand](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/armor_stand.json)
 
@@ -101,6 +83,24 @@ List of damage conditions that when met can cause damage to the entity.
       "damage_per_tick": 1,
       "filters": {
         "test": "in_contact_with_water"
+      }
+    }
+  ]
+}
+```
+
+#### [Boat](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/boat.json)
+
+
+```json
+"minecraft:hurt_on_condition": {
+  "damage_conditions": [
+    {
+      "cause": "lava",
+      "damage_per_tick": 4,
+      "filters": {
+        "subject": "self",
+        "test": "in_lava"
       }
     }
   ]

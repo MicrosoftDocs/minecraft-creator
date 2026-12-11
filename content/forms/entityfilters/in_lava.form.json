@@ -141,13 +141,13 @@
           }
         ],
         "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
+          "/vanilla/behavior_pack/entities/armor_stand.json": [
             {
               "path": "/minecraft:entity/components/minecraft:hurt_on_condition/damage_conditions[0]/filters/",
               "content": "self"
             }
           ],
-          "/vanilla/behavior_pack/entities/armor_stand.json": [
+          "/vanilla/behavior_pack/entities/bat.json": [
             {
               "path": "/minecraft:entity/components/minecraft:hurt_on_condition/damage_conditions[0]/filters/",
               "content": "self"
@@ -181,13 +181,13 @@
         "title": "Test",
         "dataType": "string",
         "samples": {
-          "/vanilla/behavior_pack/entities/allay.json": [
+          "/vanilla/behavior_pack/entities/armor_stand.json": [
             {
               "path": "/minecraft:entity/components/minecraft:hurt_on_condition/damage_conditions[0]/filters/",
               "content": "in_lava"
             }
           ],
-          "/vanilla/behavior_pack/entities/armor_stand.json": [
+          "/vanilla/behavior_pack/entities/arrow.json": [
             {
               "path": "/minecraft:entity/components/minecraft:hurt_on_condition/damage_conditions[0]/filters/",
               "content": "in_lava"
@@ -205,15 +205,6 @@
         {
           "path": "Short (using Defaults)..",
           "content": "{ \"test\": \"in_lava\" }"
-        }
-      ],
-      "/vanilla/behavior_pack/entities/allay.json": [
-        {
-          "path": "/minecraft:entity/components/minecraft:hurt_on_condition/damage_conditions[0]/filters/",
-          "content": {
-            "subject": "self",
-            "test": "in_lava"
-          }
         }
       ],
       "/vanilla/behavior_pack/entities/armor_stand.json": [
@@ -252,6 +243,17 @@
           "content": {
             "subject": "self",
             "test": "in_lava"
+          }
+        }
+      ],
+      "/vanilla/behavior_pack/entities/bogged.json": [
+        {
+          "path": "/minecraft:entity/components/minecraft:hurt_on_condition/damage_conditions[0]/filters/",
+          "content": {
+            "operator": "==",
+            "test": "in_lava",
+            "subject": "self",
+            "value": true
           }
         }
       ]

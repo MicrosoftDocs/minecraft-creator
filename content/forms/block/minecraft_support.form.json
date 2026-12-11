@@ -24,9 +24,52 @@
   },
   "id": "minecraft:support",
   "versionIntroduced": "1.21.130",
-  "note": "Defines how this block provides structural support. Currently accepts shape `fence` or `stair`. Pair with the `minecraft:placement_direction` trait (and `minecraft:vertical_half`) for custom stair-shaped supports.",
-  "note2": "Available without the Upcoming Creator Features experimental toggle for block format versions 1.26.0 or higher.",
-  "fields": [],
+  "description": "Defines where this block gives support to neighboring blocks. Use `shape` for a vanilla fence or stair shape, or the experimental `voxel_shape` field for a custom shape. Custom blocks without this component give unit cube support.",
+  "note": "Available without the Upcoming Creator Features experimental toggle for block format versions 1.26.0 or higher.",
+  "fields": [
+    {
+      "id": "shape",
+      "description": "The type of support shape for this block. The options are `fence` and `stair`. For a custom stair, add the `minecraft:vertical_half` state with the `minecraft:placement_position` trait, and the `minecraft:cardinal_direction` or `minecraft:facing_direction` state with the `minecraft:placement_direction` trait. Required, unless the block sets the experimental `voxel_shape` field instead. You can't set `shape` inside `permutations`."
+    },
+    {
+      "id": "voxel_shape",
+      "title": "Voxel Shape",
+      "dataType": "string",
+      "isExperimental": true,
+      "requiredExperiment": "Voxel Shapes",
+      "description": "Experimental. The voxel shape that defines where this block gives support to neighboring blocks. Set it to the identifier of a voxel shape from your own pack, `minecraft:empty`, or `minecraft:unit_cube`. Other `minecraft:` shapes aren't allowed. If the identifier doesn't match a loaded shape, the block gives unit cube support. To learn how to define a voxel shape, see [Voxel Shapes](https://learn.microsoft.com/minecraft/creator/documents/voxelshapes).",
+      "note": "Only available in the Beta block format (`\"format_version\": \"beta\"`), with the Beta APIs and Voxel Shapes experiments turned on.",
+      "note2": "Set exactly one of `shape` or `voxel_shape`. Inside `permutations`, only `voxel_shape` is allowed. If you set `voxel_shape` only in a permutation, the block gives unit cube support the rest of the time. `minecraft:transformation` rotates, scales, and moves the support shape. If the shape is moved fully outside the block, the block gives no support.",
+      "note3": "Some vanilla blocks, such as ladders, banners, item frames, and kelp, ignore custom support shapes and use their own checks. This can cause unexpected behavior when these blocks are placed against a block that uses `voxel_shape`. This is expected to change in a future update.",
+      "samples": {
+        "samples": [
+          {
+            "path": "Example1",
+            "content": {
+              "minecraft:support": {
+                "voxel_shape": "mypack:slab_bottom"
+              }
+            }
+          },
+          {
+            "path": "Example2",
+            "content": {
+              "permutations": [
+                {
+                  "condition": "q.block_state('mypack:half') == 'top'",
+                  "components": {
+                    "minecraft:support": {
+                      "voxel_shape": "mypack:slab_top"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
   "generated_doNotEdit": {
     "id": "minecraft:support",
     "title": "Support",
@@ -36,65 +79,10 @@
         "id": "shape",
         "title": "Shape",
         "description": "Required field. The type of support shape for this block. Currently, the options are: `fence` and `stair`.",
-        "dataType": "string",
-        "samples": {
-          "/vanilla/behavior_pack/blocks/black_concrete_stairs.block.json": [
-            {
-              "path": "/minecraft:block/components/minecraft:support/",
-              "content": "stair"
-            }
-          ],
-          "/vanilla/behavior_pack/blocks/black_wool_stairs.block.json": [
-            {
-              "path": "/minecraft:block/components/minecraft:support/",
-              "content": "stair"
-            }
-          ]
-        }
+        "dataType": "string"
       }
     ],
-    "samples": {
-      "/vanilla/behavior_pack/blocks/black_concrete_stairs.block.json": [
-        {
-          "path": "/minecraft:block/components/minecraft:support/",
-          "content": {
-            "shape": "stair"
-          }
-        }
-      ],
-      "/vanilla/behavior_pack/blocks/black_wool_stairs.block.json": [
-        {
-          "path": "/minecraft:block/components/minecraft:support/",
-          "content": {
-            "shape": "stair"
-          }
-        }
-      ],
-      "/vanilla/behavior_pack/blocks/blue_concrete_stairs.block.json": [
-        {
-          "path": "/minecraft:block/components/minecraft:support/",
-          "content": {
-            "shape": "stair"
-          }
-        }
-      ],
-      "/vanilla/behavior_pack/blocks/blue_wool_stairs.block.json": [
-        {
-          "path": "/minecraft:block/components/minecraft:support/",
-          "content": {
-            "shape": "stair"
-          }
-        }
-      ],
-      "/vanilla/behavior_pack/blocks/brown_concrete_stairs.block.json": [
-        {
-          "path": "/minecraft:block/components/minecraft:support/",
-          "content": {
-            "shape": "stair"
-          }
-        }
-      ]
-    }
+    "samples": {}
   },
   "generatedFromSchema_doNotEdit": {
     "id": "Support",

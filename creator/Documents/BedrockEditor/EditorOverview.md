@@ -4,7 +4,7 @@ ms.author: brisch
 title: Minecraft Bedrock Editor Overview
 description: "An overview of the parts of Minecraft Bedrock Editor"
 ms.service: minecraft-bedrock-edition
-ms.date: 10/14/2026
+ms.date: 11/18/2026
 ---
 
 # Editor Overview
@@ -23,7 +23,7 @@ In this manual, you will learn the following:
 > [!div class="checklist"]
 >
 > - What the difference is between a project and a world
-> - How to create a project
+> - How to create a local project
 > - How to adjust the Editor interface
 > - How to navigate in Editor
 > - Where to learn about exporting a playable world and backing up a project
@@ -32,7 +32,7 @@ In this manual, you will learn the following:
 
 To get started, you need the following:
 
-- A Windows 10 (or higher) computer with Minecraft Bedrock Editor
+- A Windows 10 (or higher) computer with Minecraft Bedrock Editor for local projects, or Minecraft: Bedrock Edition for PC for editing on Realms Pro
 - Keyboard and mouse
 
 > [!IMPORTANT]
@@ -44,13 +44,17 @@ It's recommended that the following be completed before beginning this tutorial.
 
 ## Editor projects and playable worlds
 
-An **Editor project** is a world you work on in Editor. It contains the world you're building as well as Editor-specific data, such as data used by Editor extensions. Projects appear in Editor rather than in the usual list of playable Minecraft worlds.
+An **Editor project** is a world you work on in Editor. It contains the world you're building as well as Editor-specific data, such as data used by Editor extensions. Local Editor projects appear in Editor rather than in the usual list of playable Minecraft worlds.
 
-To play your work as a regular Minecraft world, export the project as **Playable World** to create a local playable copy. To share it, choose **Shareable World (.mcworld)** to create an archive. Exporting creates a separate world for gameplay; it doesn't replace your Editor project. The playable export does not include Editor-specific data or Editor extensions, so keep the project if you want to continue editing with those features. To share or back up an editable project, choose **Backup Editor Project** to create an `.mcproject` archive instead. See [Editor Workflow](EditorWorkflow.md) for import and export steps.
+To play a local Editor project as a regular Minecraft world, export the project as **Playable World** to create a local playable copy. To share it, choose **Shareable World (.mcworld)** to create an archive. Exporting creates a separate world for gameplay; it doesn't replace your Editor project. The playable export does not include Editor-specific data or Editor extensions, so keep the project if you want to continue editing with those features. To share or back up an editable project, choose **Backup Editor Project** to create an `.mcproject` archive instead. See [Editor Workflow](EditorWorkflow.md) for import and export steps.
+
+When you upload a world to a Realm on **Realms Pro**, it is converted to an Editor project but remains playable. For details, see [Understanding Minecraft Editor Integration in Realms Pro](https://help.minecraft.net/hc/en-us/articles/50080470855437-Understanding-Minecraft-Editor-Integration-in-Realms-Pro).
 
 ## Creating an Editor project
 
-After you launch Editor, you get a screen that says "Create New Project."
+The following instructions are for creating a **local project**. If you want to edit on **Realms Pro**, create the world on Realms Pro instead. See [Understanding Minecraft Editor Integration in Realms Pro](https://help.minecraft.net/hc/en-us/articles/50080470855437-Understanding-Minecraft-Editor-Integration-in-Realms-Pro) for that workflow.
+
+After you launch Editor, you get a screen that says **Create New Project**.
 
 ![Image of the Minecraft Editor starting page](Media/editor_install_new_project.png)
 
@@ -93,7 +97,7 @@ If you do want to close the window, click the X in the corner. Some windows can 
 
 ## What's New
 
-Open **Help** > **What's New** to learn about Editor updates. The U6 update introduces [Layouts](EditorLayouts.md), which lets you arrange saved structures into reusable groups and place linked instances throughout your project.
+Open **Help** > **What's New** to learn about Editor updates. The U7 update adds [Annotations](EditorAnnotations.md) for shared text, drawings, and comments, and [Guide Planes](EditorGuidePlanes.md) for building against reference surfaces. You can also use [Layouts](EditorLayouts.md) to arrange saved structures into reusable groups and place linked instances throughout your project.
 
 Tools are on the left tool rail. Open a tool's information panel to learn how to use it, or press **F1** for [Control Help](EditorControlHelp.md). Use the **+** buttons to customize your [Action Bar](EditorActionBar.md).
 
@@ -109,7 +113,7 @@ Before we dive into the Tool Mode UI, you might want to take a moment to familia
 
 - Moving around: In Tool Mode, hold the right mouse button and use **W**, **A**, **S**, and **D** to move horizontally, **E** to move up, and **Q** to move down. Crosshair Mode uses Minecraft's gameplay controls instead; review them in **Settings** > **Controls** > **Keyboard & Mouse**.
 
-- Movement speed: Select **File** > **Settings** > **Control** and adjust **Move Speed Multiplier**. In the viewport, **Shift+E** increases speed and **Shift+Q** decreases it. See [Editor Settings](EditorSettings.md).
+- Movement speed: Select **File** > **Settings** > **Control** and adjust **Move Speed Multiplier**. In the viewport, **Shift+E** increases speed and **Shift+Q** decreases it unless the active tool handles the same shortcut. See [Editor Settings](EditorSettings.md).
 
 - Look-to-teleport: In Tool Mode, point your cursor at a block in the distance, and hit `G` on your keyboard. You will be "Grapple teleported" there. This function does not work in Crosshair Mode.
 

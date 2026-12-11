@@ -36,13 +36,21 @@ The list of subsensors which sense for entities and emit events when all their c
 | event_filters | *not set* | Minecraft filter | The set of conditions that must be satisfied to fire the event. | 
 | maximum_count | -1 | Integer number | The maximum number of entities that must pass the filter conditions for the event to send. | 
 | minimum_count | 1 | Integer number | The minimum number of entities that must pass the filter conditions for the event to send. | 
-| range | [10, 10] | a, b coordinate array | The maximum horizontal and vertical distance another entity can be from this and have the filters checked against it. | 
+| range | *not set* | String |  | 
+| range_max | [10, 10] | a, b coordinate array | The maximum horizontal and vertical distance another entity can be from this and have the filters checked against it. | 
+| range_min | [0, 0] | a, b coordinate array | The minimum horizontal and vertical distance another entity has to be from this and have the filters checked against it. | 
 | require_all | false | Boolean true/false | If true requires all nearby entities to pass the filter conditions for the events to send. | 
+| shape | box | String | Shape of the area around the entity: `box`, `sphere`, `cylinder` or `ellipsoid`. | 
+| trigger_for_each_entity | false | Boolean true/false | Trigger the event for each entity that meets the conditions. | 
 | y_offset | 0 | Decimal number | Vertical offset applied to the entity's position when computing the distance from other entities. | 
 
 #### cooldown
 
 How many seconds should elapse before the subsensor can once again sense for entities. The cooldown is applied on top of the base 1 tick (0.05 seconds) delay. Negative values will result in no cooldown being used.
+
+#### shape
+
+Shape of the area around the entity: `box`, `sphere`, `cylinder` or `ellipsoid`. For `box`, `cylinder` and `ellipsoid`, the ranges are horizontal and vertical distances; `sphere` uses only the horizontal distance as its radius.
 
 
 ## Samples

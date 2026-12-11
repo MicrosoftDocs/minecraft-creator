@@ -15,7 +15,7 @@ Marks the entity as being able to fly, the pathfinder won't be restricted to pat
 
 ## Samples
 
-#### [Allay](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json)
+#### [Bat](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/bat.json)
 
 
 ```json

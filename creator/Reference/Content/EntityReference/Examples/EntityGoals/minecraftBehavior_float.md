@@ -19,7 +19,7 @@ Allows the mob to stay afloat while swimming. Passengers will be kicked out the 
 |:----------|:-------------|:----|:-----------|:------------- |
 | chance_per_tick_to_float | 0.8 | Decimal number | Probability per tick (0-1) that the entity will attempt to float when in water. |  | 
 | control_flags | [] | [Control Flags](#control-flags-choices) choices |  |  | 
-| priority | 0 | Integer number | As priority approaches 0, the priority is increased. The higher the priority, the sooner this behavior will be executed as a goal. | Allay: `7`, Cave Spider: `1` | 
+| priority | 0 | Integer number | As priority approaches 0, the priority is increased. The higher the priority, the sooner this behavior will be executed as a goal. | Cave Spider: `1` | 
 | sink_with_passengers | false | Boolean true/false | If true, the mob will keep sinking as long as it has passengers. |  | 
 | time_under_water_to_dismount_passengers | 0 | Decimal number | Time in seconds the entity must spend with its head underwater before any passengers are dismounted. |  | 
 
@@ -41,15 +41,6 @@ Time in seconds the entity must spend with its head underwater before any passen
 | move | Move | |
 
 ## Samples
-
-#### [Allay](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json)
-
-
-```json
-"minecraft:behavior.float": {
-  "priority": 7
-}
-```
 
 #### [Bat](https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/bat.json)
 
