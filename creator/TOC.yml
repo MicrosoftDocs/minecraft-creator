@@ -296,6 +296,8 @@
           href: Documents/IntroductionToSound.md
         - name: Creating and Adding Custom Sounds
           href: Documents/AddCustomSounds.md
+        - name: Introduction to Marketplace Music
+          href: Documents/MarketplaceMusic.md
         - name: "Create a Skin Pack"
           href: Documents/SkinPack.md
         - name: Skin Pack JSON Formatting and Localization Reference
@@ -426,8 +428,6 @@
               href: Documents/CreateTradeTable.md
         - name: Introduction to Particles
           href: Reference/Content/ParticlesReference/ParticlesIntroduction.md
-        - name: Particle Effects
-          href: Documents/ParticleEffects.md
         - name: Materials and Material Files
           href: Documents/material-files.md
     - name: "Rendering and Vibrant Visuals"

@@ -20,7 +20,7 @@ We strongly recommend that you read through these guides and can confidently com
 - [Custom Behaviors and Render Controllers](../Documents/behaviorrendercontrollers.md)
 - [Animation Documentation](../Documents/Animations/index.yml)
 - [Animations vs. Animation Controllers](../Documents/AnimationsVsControllers.md)
-- [Particle Effects](../Documents/ParticleEffects.md)
+- [Particle Effects](../Documents/SnowstormOverview.md)
 
 ## Customizing mob sounds
 
