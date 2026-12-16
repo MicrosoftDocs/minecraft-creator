@@ -76,7 +76,7 @@ Within our animation file, we simply define a 5 second timeline that runs a comm
 
 I then re-used a custom smoke particle effect from the [particle samples](https://github.com/microsoft/minecraft-samples/tree/main/particles_examples_1.19) to design the smoke effect.
 
-With particles, it's worth thinking about them as actually two things: a _particle emitter_ where you configure the parameters of how small particles are generated, and the _particles_ themselves: the actual look and feel and motion (this case, swirling smoke puffs). I tweaked some of the emitter variables and particle effect articles. You can read more about how to build particle effects - in part using a tool called Snowstorm - [from this article](../Documents/ParticleEffects.md).
+With particles, it's worth thinking about them as actually two things: a _particle emitter_ where you configure the parameters of how small particles are generated, and the _particles_ themselves: the actual look and feel and motion (this case, swirling smoke puffs). I tweaked some of the emitter variables and particle effect articles. You can read more about how to build particle effects - in part using a tool called Snowstorm - [from this article](../Documents/SnowstormOverview.md).
 
 Be careful not to get too carried away with many entities with many animations that run commands... they could slow down the players' experience.
 

@@ -20,7 +20,7 @@ We continue to work on bringing the Holiday Creator Features out of experimental
 
 ## Particle Effects ##
 
-- Added support for mixed color blending on [particle effects](./ParticleEffects.md).
+- Added support for mixed color blending on [particle effects](./SnowstormOverview.md).
 
 ## Molang ##
 

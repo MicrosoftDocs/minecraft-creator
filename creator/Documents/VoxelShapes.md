@@ -159,7 +159,7 @@ Collision shapes have a range constraint of `[0,0,0]` to `[16,24,16]`. A voxel s
 
 > [!IMPORTANT]
 >
-> Using a voxel shape ID in the [`minecraft:collision_box`](../Reference/Content/BlockReference/Examples/BlockComponents/minecraftBlock_collision_box.md) component requires a format version of at least 1.26.70 and the Voxel Shapes experiment.
+> Using a voxel shape ID in the [`minecraft:collision_box`](../Reference/Content/BlockReference/Examples/BlockComponents/minecraftBlock_collision_box.md) component requires a format version of at least 1.26.70.
 
 ## Culling
 

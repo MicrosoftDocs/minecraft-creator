@@ -63,7 +63,7 @@ Blockbench is a free entity-modeling application for creating working Bedrock Ed
 
 ### [Snowstorm](https://snowstorm.app/)
 
-Snowstorm is a small application for Bedrock Edition created by the developer of Blockbench that can be used to create custom particle effects that are usable in-game. To get started with [Snowstorm](./SnowstormOverview.md), visit a [tutorial](./ParticleEffects.md) on building particle effects with Snowstorm.
+Snowstorm is a small application for Bedrock Edition created by the developer of Blockbench that can be used to create custom particle effects that are usable in-game. Get started with [Snowstorm](./SnowstormOverview.md) with this introduction and tutorial.
 
 ## Project and JSON definition editing
 
