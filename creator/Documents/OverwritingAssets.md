@@ -68,7 +68,7 @@ As a creator, there are three ways to overwrite vanilla assets. Each method has 
 
     - sound_definitions.json
 
-    > ![Note]
+    > [!NOTE]
     > Don’t copy the contents of the entire file directly into your custom packs. Instead, use the files as a reference or to copy specific JSON snippets into your custom pack.
 
     ### Overwriting Blocks
@@ -86,5 +86,5 @@ As a creator, there are three ways to overwrite vanilla assets. Each method has 
     ### Overwriting Items
     Some vanilla items are data-driven and can therefore be overwritten like compatible blocks, by adjusting the assets’ JSON values. You can find a list of overwritable items in [BP/items/](https://github.com/Mojang/bedrock-samples/tree/main/behavior_pack/items) on the Mojang public GitHub repository.
 
-    > ![Note]
+    > [!NOTE]
     > Items defined with version 1.10 may have implicit behaviors not shown in the file, so these items can only be overwritten by other items defined by version 1.10.
