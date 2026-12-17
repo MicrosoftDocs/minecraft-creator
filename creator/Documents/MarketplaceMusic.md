@@ -21,7 +21,7 @@ We recommend completing the following before beginning this guide:
 - [Introduction to Scripting](scripting/introduction.md)
 - [Introduction to Sound](IntroductionToSound.md)
 
-In addition, ensure you are working with Minecraft Bedrock version 1.26.70 or above. 
+In addition, ensure you are working with Minecraft Preview 1.26.70.24 or above. 
 
 ## Sound Blocks and Items
 
