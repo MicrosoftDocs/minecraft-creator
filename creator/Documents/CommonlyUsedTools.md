@@ -22,6 +22,10 @@ Map creation is one of the largest and most time-consuming components of content
 
 Chunker is a Java-based tool for Minecraft: Bedrock Edition worlds. It's specifically useful for converting worlds between Minecraft: Java Edition and Bedrock Edition, as well as easily configuring world settings. Conversion includes level settings, chunk data (such as blocks and biomes), dimensions, and more. To learn more about using Chunker, you can begin with the [Chunker Overview](ChunkerOverview.md) guide, which goes over the steps needed to do simple conversions and leads to more advanced features of the tool.
 
+### [WorldSwitch](https://worldswitchapp.com/en)
+
+WorldSwitch is a browser-based tool that converts worlds between Java Edition and Bedrock Edition in both directions. Conversion runs on a server, so it can be used from devices that can't run a desktop converter, such as phones and tablets. It also converts entities and player inventories. Worlds up to 70 MB are free; larger worlds require a one-time payment.
+
 ### [Amulet](https://www.amuletmc.com/)
 
 Amulet is a utility tool designed to edit Minecraft maps. It can come in handy for world development, having helpful abilities such as replacing blocks in a selected area and the ability to create and remove chunks within a world. There's also a massive variety of community-made custom plugins referred to as "operations" that allow creators to perform a wide variety of tasks. Included below is a list of operations that can be useful for map creation:
